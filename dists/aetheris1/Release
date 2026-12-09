@@ -1,0 +1,100 @@
+Architectures: amd64 all
+Codename: aetheris1
+Components: main extra
+Date: Wed, 09 Dec 2026 11:54:07 +0000
+Description: Aetheris 1 packages by Seleste Technologies
+Label: Aetheris
+Origin: Aetheris
+Suite: aetheris1
+MD5Sum:
+ 340b9527af1fbc0ebf9c1e3b8f11ad71             7967 extra/binary-all/Packages
+ 271b3f002f8a5ba8ad884e5619e5feda             3799 extra/binary-all/Packages.gz
+ 0be4abe0a5af9cdc9db3e769f64b9540             3764 extra/binary-all/Packages.xz
+ 57c2582ec25f083643d943b1ecab6c31               87 extra/binary-all/Release
+ fbf5fe0c3720eb6625252b0381cfaf12            87552 extra/binary-amd64/Packages
+ 5ba997901a8921ab59076f49d0abdd97            28305 extra/binary-amd64/Packages.gz
+ 30e6878a95a3c4a9f46db24730a53994            24596 extra/binary-amd64/Packages.xz
+ dc17098484c96779808140561075978f               89 extra/binary-amd64/Release
+ 35a4be9f611d8e558b71cf14855da58c           103366 extra/source/Sources
+ a0ce31456fb32ac8c6818f56580e005f            36120 extra/source/Sources.gz
+ 33fa3dfaedd894930dde918e7b5006ce            31964 extra/source/Sources.xz
+ 908ad939dcfc1b504b9f07a6d406769c            18603 main/binary-all/Packages
+ db94049ea9196339dde86e00bded8b71             7685 main/binary-all/Packages.gz
+ 12735e6de2063250e14b4fd379f9a54d             7240 main/binary-all/Packages.xz
+ 7c317ee2e18cf3a10e96125261ccd6df               86 main/binary-all/Release
+ f25c0317bcff4dce8b5b4a466c8b7e18            19292 main/binary-amd64/Packages
+ ae4eaea3bfcb2f218e550f3360748895             7964 main/binary-amd64/Packages.gz
+ d42230ba4288ac87398d32402425b3c6             7480 main/binary-amd64/Packages.xz
+ 4d496025e68a7afc28fb287b3c78db22               88 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e                0 main/source/Sources
+ 4a4dd3598707603b3f76a2378a4504aa               20 main/source/Sources.gz
+ 8dc5aea5b03dff8595f096f9e368e888               32 main/source/Sources.xz
+SHA1:
+ 2a64bb1ed162f5f4ffa795972aa84ada13e9c395             7967 extra/binary-all/Packages
+ aa93ee9cb83c5cd120a459c7a432186d8f7159a5             3799 extra/binary-all/Packages.gz
+ 947ce9c6ca2b395b36b1961f0353568e40997c90             3764 extra/binary-all/Packages.xz
+ 939cc93d6cc24b220922131b3cdded5a38a7c6ef               87 extra/binary-all/Release
+ 9abb93341e1b24a3b0d31e23ec2ee650fe073d54            87552 extra/binary-amd64/Packages
+ 7a42bb4316de8102a4e9da6195b520281eafb6c4            28305 extra/binary-amd64/Packages.gz
+ 97a86714a906fd56ad4599e8439d157d9b6ea953            24596 extra/binary-amd64/Packages.xz
+ f1854479b5d128e651d1d8789d43a70980dbd7ba               89 extra/binary-amd64/Release
+ caaa06321313fdbbfd8f5ed9e59e080a19d02a3f           103366 extra/source/Sources
+ 871077ddf5dc5523d2c723f6ee51a44e771176ee            36120 extra/source/Sources.gz
+ 25c8130f640592b0ec39bb6b4fda2be2a57a315f            31964 extra/source/Sources.xz
+ dde6a52ecd59e9e16e3c72569fc08c8225a57bed            18603 main/binary-all/Packages
+ 938c5084bedcdcb04a11e870089acf87abd04ead             7685 main/binary-all/Packages.gz
+ d63bd55b747eb27133c007b74fb4a7476b5e213a             7240 main/binary-all/Packages.xz
+ 43bcb2a19a3583538dac2bec4baf2fc813a05593               86 main/binary-all/Release
+ 8b941b6abd72a30be800789e588e5fdfbc008d21            19292 main/binary-amd64/Packages
+ 1c0c57fc5b91fca6982ae5cff8a6d1e6aaaef12b             7964 main/binary-amd64/Packages.gz
+ 2c410d3e1abc08e131abe74be97692ce7368a03f             7480 main/binary-amd64/Packages.xz
+ b1958f21776bdd952d8f8193fa17d94ffc8c3fcc               88 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/source/Sources
+ a0fddd5458378c1bf3c10dd2f5c060d1347741ed               20 main/source/Sources.gz
+ 9746882f4236fa1c3a8f86be2f1d9c46680c0b10               32 main/source/Sources.xz
+SHA256:
+ eef08718a45e48547c09cea52633acd86ce3265c7db4652ff0f9ba9d50622c25             7967 extra/binary-all/Packages
+ 270475536e5d057e55c081d1cd8fff5eec3335d94efd719c54a8e12e711ba049             3799 extra/binary-all/Packages.gz
+ fdb0d3ee74132ed17dc82fb06f5e9770cd77e88af73cb93b43cf6454c4699d59             3764 extra/binary-all/Packages.xz
+ 99cea561fa5a38699c542009f9c7404ea484f02aaf15e621cc04d7ee6cb86df0               87 extra/binary-all/Release
+ 0fa7bb3bc506b48cdf799bbc5e534a0ed4de3ce08573475addc19095004f6414            87552 extra/binary-amd64/Packages
+ 4271f7d7171f1622fca6e06c424b15825ffc505f240380bcfc2eb3d9d2326418            28305 extra/binary-amd64/Packages.gz
+ c9c1cdcb38da451043283779c750175d51d1d74f5b636c3cafd8be84e04130ca            24596 extra/binary-amd64/Packages.xz
+ d6ae56c570361c4567cd1560e7009768d94450a88d3b915ed763d7d59cc9f244               89 extra/binary-amd64/Release
+ 7adb551d43a11cddf752f9be8fc5b6038ab63be6aa4be6c03d0a7d73ec2ff592           103366 extra/source/Sources
+ 11ce8af1ac12240f84daf3a7fb448cf82a042eef35814e582d1fe4c49b1c5b90            36120 extra/source/Sources.gz
+ 8f9969ba8440e5d60377af4c60fd1d8cf946e27fc882716ff89debd3c13d01cc            31964 extra/source/Sources.xz
+ 23a3be2c118e069e64bc49339631bb5c7944428131ec2527d265cffc95bdf412            18603 main/binary-all/Packages
+ 5030f6c9319ce830db6c92386a618caa9fcdbc5e656deb0c0b2faaa5281e5c75             7685 main/binary-all/Packages.gz
+ 518ffaf6bb83f6bd214e6eaf588ace4548db6ce0fd1db4ee49c2a822dcf4c8f0             7240 main/binary-all/Packages.xz
+ 408c7d7799ca3c8d57c0c93be65d20e742f42866771bd944d3cd121d65633b7c               86 main/binary-all/Release
+ d2809a3f25953f6cfa70196ec6761091d8f5b11e37cc65560a003d1314cdf121            19292 main/binary-amd64/Packages
+ 5f2e63cbaa217c8a773103ac5d80c5352aa43a24d0be88cbdc6c305d8b6eed19             7964 main/binary-amd64/Packages.gz
+ 1767fc575717838c8ad83e037a611f3929f11dd4bb55a2269e1a7e4e026bf250             7480 main/binary-amd64/Packages.xz
+ c74ce94813466aeaf3434c0d6640009605351f2e607b7bfc7d2274618a41397c               88 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/source/Sources
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec               20 main/source/Sources.gz
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275               32 main/source/Sources.xz
+SHA512:
+ 446ee54bdda49aedf8bcd62a20ad4d5c7a5de26ce776eae6138d1e5f9f7a7e8fb74565ac549a915fa6ac04aad0549f36b0b411bbe39d01bbb5bac5c5bbf19d05             7967 extra/binary-all/Packages
+ d58e0ea1e2bb1e742355372b9c7367360094b6e85cf118cc6c71eaf70cada1f59b7fab1c13926978920df1e112e51801af1e2af7336f6824e1d4e2f504788b77             3799 extra/binary-all/Packages.gz
+ 8b7ef3da44fecfabc3a238ebb43eac3a8a26ba545ea5e65287e2ae02c4467380d02d44bbdbb3988cb64887def26ca289af7587a3cccae3490dc41feb2c2c97de             3764 extra/binary-all/Packages.xz
+ 22127c3161a2b1e0f9493740a60d787aac660ff2d5422ab3b297075c5858df848f68d843d58973bbc11ac12a4b765b8222a1a607cbf2b714a862f7e6c061e879               87 extra/binary-all/Release
+ d1e501cf228a25117f97b57536e7642c76739c861d4185b5b5693f8a75173bbcdbebdd1e26bfb7cf60354b343853d560899c2569710459b2d801cae6d86c6287            87552 extra/binary-amd64/Packages
+ 4756e6cc45a4cb1ddbf3ea9b435f3fd42b59bb4b51ffe2034016c4b7bf3321c87db4933300f38162313062653905d39a0c450755124951cb0b821963b06d9d15            28305 extra/binary-amd64/Packages.gz
+ 5b797953827b841144f1f72226b862b9666d34c30cb36f642499f987b39f9c65590ef2da1ae521b956b4ca55cd6163e669641f851ac92dd4d4ac4264da907378            24596 extra/binary-amd64/Packages.xz
+ 69073a70a4663b501cf8ed19d8d04c7cb1cc16dcca787a30b2e3a17846e51bf0a40f9e3927edbfe5b0e0bd1a91e8f6f63ebbde3d50140f482c09ebf1cd9acd1d               89 extra/binary-amd64/Release
+ 57a8ae06c5cce6aa3a0efb9bb6d10814ec55c585299457b4ad99c9f8636fe695a894c075cdbd1fac26e5598b56dece3464ede796aa37d74cdc5c0f6c4c139c4e           103366 extra/source/Sources
+ 03fd6ede29f764c5a03878b5f2d9c808ce9bede9cf05e58e252758efbdf5b60f1aae5ab08cde882755ff5ecf721149467e998cc9cce7043027beab3eabe0d486            36120 extra/source/Sources.gz
+ 7c0cd5767cdbe150760420d41c0a65502b8b8f9b47f9dec69a46b422a02fac8790afc32399abd32c9ef0ddb9fe9773b667f31960afe991903a3c5ca04b0ef7d0            31964 extra/source/Sources.xz
+ 8b850f154edfbb1a2c34f9b174b5b0dc7903f09fd68a33115959aa2edda45859a90461cbc2f176075e91d51314b8a3f24bb3643bfee409d4a77464a34b895dca            18603 main/binary-all/Packages
+ 3f8fbab6b44c39c93de4b5f0954ad8be35de21bccca3478ee29d52e9ecd70d10d3bb135f894cdb3fc5deac5adae8bd74d1882c5e5f98671fef68d712737a8a66             7685 main/binary-all/Packages.gz
+ 9193e0150c78e5efc6c832994bbb0b7e3f2ec9298b89375d7c2119ebae15e0d4484afd48c0ca3ccfbc4aedfff52163166d461a0a41a1406c284a44bb81e4d75c             7240 main/binary-all/Packages.xz
+ 2ca72b39b3549ac5f17e5925a4f1f8a9032cc3190a6b393dbdc21d8a9668e4991a393817e7a0818da5690febd1f52739ad698b014d3beaaeb7d6e375e4a02a6a               86 main/binary-all/Release
+ 485181e7116f4ba639c58d5260f36fd627aab5e408e25c5eb0b2b5b74be6dd15df3a98317853d3e6f26abe663df2156df56b10903798c38b8f3ed0ef0a95eaa4            19292 main/binary-amd64/Packages
+ 88d321d95664c5be309316d12be11abba1c9bc35579b1445bc5add2052478abc2255d677ff1257c575bd63a43f70aa62be3e14b76fa9677ac765f24c8abecd98             7964 main/binary-amd64/Packages.gz
+ 01e3383386cc68210accf246d212178b175c77aab46f5d740dee68a6ec049743d2e15f9ca98d3a0db7e9bd40ea581d0ce9b4ecd6e9b627b17679055b0fec277b             7480 main/binary-amd64/Packages.xz
+ d3bbbc71513c48e75bf3d9329e6eb7b110bc47ef807aa587a3d46a07b31c0aaa43e17875940f3a7935b982054be2753e4112c1c5be05d3034dccf23ec946765f               88 main/binary-amd64/Release
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/source/Sources
+ 1b46b9b08d5b338be9d732a1724795b2eab63daffde377218727c90857b79fe6a47bceed495117fcde60f7339812ef75ef4c69f82dd79fb69b6cbf8006b521f2               20 main/source/Sources.gz
+ 034b32f1138322638c7a5b7949a3b184c6a4cdfd003360a496c08c56c2cc645c94fbe9cdf9d84c963af6dda6c442717cd61d7e1cecf7024bd463f6f5196c5527               32 main/source/Sources.xz
