@@ -1,0 +1,1206 @@
+Package: aria2
+Architecture: amd64
+Version: 1.37.0+debian-3
+Priority: optional
+Section: net
+Maintainer: Patrick Ruckstuhl <patrick@ch.tario.org>
+Installed-Size: 1985
+Depends: libaria2-0 (>= 1.37.0+debian), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Recommends: ca-certificates
+Filename: pool/extra/a/aria2/aria2_1.37.0+debian-3_amd64.deb
+Size: 369980
+MD5sum: f9863bbb6de1369c99959d52972df70f
+SHA1: 8dc8f4761a62781567ebf461d0b6354dd60b4ff1
+SHA256: e8898ce04a1555165d27f34c9b6212d7087caf5efe62d875fe04bc81042e7da1
+SHA512: d3a19d7aca279f4d467beb0a6beb3759f5956d88270dcc48f2236688f0ae53c5f8eba6d5f6d20c5a69da6b82c13d15ec4f16e2c293454f041375fee7fc27731b
+Homepage: https://aria2.github.io/
+Description: High speed download utility
+ Aria2 is a command line download client with resuming and
+ segmented downloading. Supported protocols are HTTP/HTTPS/
+ SFTP/FTP/BitTorrent and it also supports Metalink.
+
+Package: asciinema
+Architecture: all
+Version: 2.4.0-1
+Priority: optional
+Section: utils
+Maintainer: gustavo panizzo <gfa@zumbi.com.ar>
+Installed-Size: 185
+Depends: python3:any, python3-pkg-resources
+Filename: pool/extra/a/asciinema/asciinema_2.4.0-1_all.deb
+Size: 74388
+MD5sum: 5f114800c3a737a13ef6822958a155de
+SHA1: 42d4ad172955a86680e68b40043c79adf3d8cdc4
+SHA256: 7f069e3dcf93c41c13835aa2423a220688c95a91ac0a972c4335dad3c43afb8e
+SHA512: 094eb39cc48f3ee7c89dabebd89a7ad44fc2ecc102fd0880ba5331dcf5027a18ec8021861c92d1f3674a17976cdc90b857a0e3e08f6261e3a45f42e691b9f3fe
+Homepage: https://asciinema.org
+Description: Record and share your terminal sessions, the right way
+ Forget screen recording apps and blurry video. Enjoy a lightweight,
+ purely text based approach to terminal recording.
+ .
+ This package provides a command line recorder for asciinema.org service
+ or other instance of asciinema server.
+
+Package: bmon
+Architecture: amd64
+Version: 1:4.0-10
+Priority: optional
+Section: net
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Installed-Size: 144
+Depends: libc6 (>= 2.34), libconfuse2 (>= 3.2.1~), libncursesw6 (>= 6), libnl-3-200 (>= 3.2.7), libnl-route-3-200 (>= 3.2.7), libtinfo6 (>= 6)
+Filename: pool/extra/b/bmon/bmon_1%3a4.0-10_amd64.deb
+Size: 45704
+MD5sum: 2184e5e6a6ed4e741e1b9aac9c940596
+SHA1: ef906f043ea67fe6508731c57b837b33dce56a84
+SHA256: 0414441879085adfe7741abd33b1deaf19c38435e0f59f970f08047a13998c72
+SHA512: 28537f3e257f09b5ded5896a18a931d4bb6e1d6366be74312c70d3dd67fb72f35803a6c63692c2bb070f25d31d6bd667e2ba4de14d99e0ad62e798de223c630f
+Homepage: http://www.infradead.org/~tgr/bmon/
+Description: portable bandwidth monitor and rate estimator
+ bmon is a commandline bandwidth monitor which supports various output
+ methods including an interactive curses interface, lightweight HTML output but
+ also simple ASCII output.
+ .
+ Statistics may be distributed over a network using multicast or unicast and
+ collected at some point to generate a summary of statistics for a set of
+ nodes.
+
+Package: cmatrix
+Architecture: amd64
+Version: 2.0-6
+Priority: optional
+Section: misc
+Maintainer: Guilherme de Paula Xavier Segundo <guilherme.lnx@gmail.com>
+Installed-Size: 75
+Depends: libc6 (>= 2.34), libncurses6 (>= 6), libtinfo6 (>= 6)
+Recommends: kbd
+Suggests: cmatrix-xfont
+Filename: pool/extra/c/cmatrix/cmatrix_2.0-6_amd64.deb
+Size: 33880
+MD5sum: 034cfcc63ba79839b3d92587ac1370c1
+SHA1: 155f99482193a044a27d4c6613d8f81d8acbd625
+SHA256: efda72bdcef52b079f9eb67d52dd8d95bd753e8311fd07ccaf66f71528467b3a
+SHA512: 8b40166c56077ecab9e1377bccc8cf1088a00d22e58f8d65834e10cfc7d5df4714c188c651d13ac0ee06779c5de87193eceb73bfa334d9460344c51702a7058b
+Homepage: https://github.com/abishekvashok/cmatrix
+Description: simulates the display from "The Matrix"
+ Screen saver for the terminal based in the movie "The Matrix". It works in
+ terminals of all dimensions and have the following features:
+  * Support terminal resize.
+  * Screen saver mode: any key closes it.
+  * Selectable color.
+  * Change text scroll rate.
+
+Package: duf
+Architecture: amd64
+Version: 0.8.1-2+b9
+Built-Using: golang-1.24 (= 1.24.4-1), golang-github-aymanbagabas-go-osc52-v2 (= 2.0.1-1), golang-github-iglou-eu-go-wildcard (= 2.0.2-1), golang-github-jedib0t-go-pretty (= 6.5.9-1), golang-github-lucasb-eyer-go-colorful (= 1.2.0-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.16-1), golang-github-muesli-termenv (= 0.15.2-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-term (= 0.22.0-1)
+Priority: optional
+Section: utils
+Source: duf (0.8.1-2)
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 2549
+Filename: pool/extra/d/duf/duf_0.8.1-2+b9_amd64.deb
+Size: 904768
+MD5sum: 1a6c5fed05cc44cec67b02d053a469c1
+SHA1: ec29fc120fbcd9b912c237e24d0e075f0fe18c79
+SHA256: 18ab4e33dd6b8a3397ecd68b963b380a3c7292f7e3973059c93974eff86a04cb
+SHA512: 9baf73196b0f9ad6e868b968cd3029d471948922801c0a3dc5c5fc39e29d09e63ede3f15c0a01fb4a601c50c1babee62b2ba5b5642cfd725d95b9a25e39a6f24
+Homepage: https://github.com/muesli/duf
+Description: Disk Usage/Free Utility
+ Simple Disk Usage/Free Utility.
+ .
+ Features:
+  - User-friendly, colorful output.
+  - Adjusts to your terminal's theme & width.
+  - Sort the results according to your needs.
+  - Groups & filters devices.
+  - Can conveniently output JSON.
+
+Package: entr
+Architecture: amd64
+Version: 5.7-1
+Priority: optional
+Section: misc
+Maintainer: Otto Kekäläinen <otto@debian.org>
+Installed-Size: 56
+Depends: libc6 (>= 2.38)
+Filename: pool/extra/e/entr/entr_5.7-1_amd64.deb
+Size: 22440
+MD5sum: 26cd5077a82263b9cea044238b287823
+SHA1: 93df6854b49652b7b775bff8be33198c0581cfb6
+SHA256: 363c2fb9a1a39ebc5d33c67f8f136bde056a63f398a1ad9ec88921f354127ad1
+SHA512: 42c781a838f4c33fa6868404a0e73a790c400e87cf408fe69a7f708baca46fe144a5844a8636ec44226250e73ca0122e810be90295e9513709d4f2c90736ef6a
+Homepage: https://eradman.com/entrproject/
+Description: Run arbitrary commands when files change
+ The Event Notify Test Runner (entr) runs arbitrary commands when
+ files change. Changes are detected through the kqueue/inotify
+ kernel interface.
+
+Package: figlet
+Architecture: amd64
+Version: 2.2.5-3+b2
+Priority: optional
+Section: text
+Source: figlet (2.2.5-3)
+Maintainer: Carlos Laviola <claviola@debian.org>
+Installed-Size: 745
+Depends: libc6 (>= 2.34)
+Filename: pool/extra/f/figlet/figlet_2.2.5-3+b2_amd64.deb
+Size: 136188
+MD5sum: f9621003523daf22937f9f11a106a8f5
+SHA1: b4f01fcf79f51f95292f9558a302c69956cea69c
+SHA256: e5a2122732c423809560be1a6aeff77ee276fdc4f10b81bd70306c3aac91c8e5
+SHA512: cf60a3cf9295c1dc240faf0364ac68f7dd327cae3871d3521b12a3c28c0a1d3e7f72afe65770152c937e88df2300b884eb18695e6c984d0476be042ccd0097c0
+Homepage: http://www.figlet.org/
+Description: Make large character ASCII banners out of ordinary text
+ FIGlet (Frank, Ian & Glenn's Letters) is a program that creates large
+ characters out of ordinary screen characters.
+ .
+ It can create characters in many different styles and can
+ kern and "smush" these characters together in various ways.  FIGlet
+ output is generally reminiscent of the sort of "signatures" many people
+ like to put at the end of e-mail, Usenet and MOTD messages.
+
+Package: fzf
+Architecture: amd64
+Version: 0.60.3-1+b2
+Built-Using: golang-1.24 (= 1.24.4-1), golang-github-charlievieth-fastwalk (= 1.0.9-1), golang-github-junegunn-go-shellwords (= 0.0~git20240813.a62c48c-2), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-term (= 0.22.0-1)
+Priority: optional
+Section: utils
+Source: fzf (0.60.3-1)
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 4458
+Depends: libc6 (>= 2.34)
+Filename: pool/extra/f/fzf/fzf_0.60.3-1+b2_amd64.deb
+Size: 1473536
+MD5sum: fe3ddf89c81f619d916d2761ebe7d1ad
+SHA1: 07be1fba6646467bc358d05e413df7110b6e5284
+SHA256: 51624b9176ab3f5cebbca7329efd74240bfa8a079b9d24953dee8d4cd352b3f5
+SHA512: 90afef75c7c7688164bc1810b64ef365cec272cff0e0271d34b012697262a07cbdc97a31a7d620c961680d1be75060525165e5fe95ab95e3776e83378e84aa99
+Homepage: https://github.com/junegunn/fzf
+Description: general-purpose command-line fuzzy finder
+ It's an interactive Unix filter for command-line that can be used with
+ any list; files, command history, processes, hostnames, bookmarks, git
+ commits, etc.
+ .
+ Refer /usr/share/doc/fzf/README.Debian for quick instructions on how to
+ add keybindings for Bash, Zsh, Fish to call fzf.
+
+Package: gdu
+Architecture: amd64
+Version: 5.25.0-1+b8
+Built-Using: golang-1.24 (= 1.24.4-1), golang-github-fatih-color (= 1.17.0-1), golang-github-gdamore-encoding (= 1.0.1-1), golang-github-gdamore-tcell.v2 (= 2.7.4-1), golang-github-lucasb-eyer-go-colorful (= 1.2.0-1), golang-github-maruel-natural (= 1.1.0-3), golang-github-mattn-go-colorable (= 0.1.13-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.16-1), golang-github-pbnjay-memory (= 0.0~git20210728.7b4eea6-2), golang-github-rivo-tview (= 0.0~git20230530.8bd761d-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-github-spf13-cobra (= 1.8.1-1), golang-github-spf13-pflag (= 1.0.6~git20210604-d5e0c0615ace-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-term (= 0.22.0-1), golang-golang-x-text (= 0.22.0-1), golang-gopkg-yaml.v3 (= 3.0.1-3), golang-logrus (= 1.9.0-1)
+Priority: optional
+Section: admin
+Source: gdu (5.25.0-1)
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 11348
+Depends: libc6 (>= 2.34)
+Filename: pool/extra/g/gdu/gdu_5.25.0-1+b8_amd64.deb
+Size: 3419904
+MD5sum: cf67f895ecd4c9e933ac62e18301e113
+SHA1: 9c1e0bb2e1af15b76ce8df46615af665cfc2f367
+SHA256: dfcc795c1fa70a46f1943ba51f2aa17119b8525b7e57d80912b9bc0af3d3c762
+SHA512: 801baf1612433ac3b8eda37589157150ba137d351e62be4742d59bb8c30902b67f59bff056648fad2301bf8d3f80c4667d968acfa7906f58dc206d68ef054c2d
+Homepage: https://github.com/dundee/gdu
+Description: Pretty fast disk usage analyzer
+ Disk usage analyzer with console interface written in Go.
+ Intended primarily for SSD disks where it can fully
+ utilize parallel processing. However HDDs work as well, but
+ the performance gain is not so huge.
+
+Package: git-delta
+Architecture: amd64
+Version: 0.18.2-4+b1
+Built-Using: rust-ahash (= 0.8.11-9), rust-ansi-colours (= 1.2.3-1), rust-fast-srgb8 (= 1.0.0-7), rust-futures-timer (= 3.0.3-4), rust-nix (= 0.29.0-2), rust-onig-sys (= 69.8.1-1), rust-option-ext (= 0.2.0-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-adler (= 1.0.2-2), rust-ahash (= 0.8.11-9), rust-aho-corasick (= 1.1.3-1), rust-allocator-api2 (= 0.2.16-2), rust-ansi-colours (= 1.2.3-1), rust-ansi-term (= 0.12.1-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-approx (= 0.5.1-1), rust-arraydeque (= 0.5.1-1), rust-base64 (= 0.22.1-1), rust-bat (= 0.25.0-2), rust-bincode (= 1.3.3-1), rust-bitflags (= 2.8.0-1), rust-bitflags-1 (= 1.3.2-7), rust-box-drawing (= 0.1.2-1), rust-bstr (= 1.11.3-1), rust-bytelines (= 2.4.0-1), rust-bytemuck (= 1.21.0-1), rust-bytes (= 1.9.0-1), rust-bytesize (= 1.3.0-2), rust-cfg-if (= 1.0.0-1), rust-chrono (= 0.4.39-2), rust-chrono-humanize (= 0.2.2-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-complete (= 4.5.40-1), rust-clap-lex (= 0.7.4-1), rust-clircle (= 0.6.1-3), rust-colorchoice (= 1.0.0-1), rust-console (= 0.15.10-1), rust-content-inspector (= 0.2.4-1), rust-crc32fast (= 1.4.2-1), rust-ctrlc (= 3.4.5-3), rust-deranged (= 0.3.11-1), rust-dirs (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-either (= 1.13.0-1), rust-encoding-rs (= 0.8.35-1), rust-equivalent (= 1.0.1-1), rust-etcetera (= 0.8.0-1), rust-fast-srgb8 (= 1.0.0-7), rust-flate2 (= 1.1.0-1), rust-fnv (= 1.0.7-1), rust-form-urlencoded (= 1.2.1-1), rust-futures (= 0.3.31-2), rust-futures-channel (= 0.3.31-1), rust-futures-core (= 0.3.31-1), rust-futures-executor (= 0.3.31-1), rust-futures-io (= 0.3.31-1), rust-futures-sink (= 0.3.31-1), rust-futures-task (= 0.3.31-3), rust-futures-timer (= 3.0.3-4), rust-futures-util (= 0.3.31-1), rust-git2 (= 0.20.1-1), rust-globset (= 0.4.15-1), rust-grep-cli (= 0.1.11-1), rust-hashbrown (= 0.14.5-5), rust-hashlink (= 0.8.4-1), rust-home (= 0.5.9-1), rust-iana-time-zone (= 0.1.63-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-indexmap (= 2.7.0-1), rust-insta (= 1.39.0-1), rust-itertools (= 0.13.0-3), rust-itoa (= 1.0.14-1), rust-lazy-static (= 1.5.0-1), rust-libc (= 0.2.169-1), rust-libgit2-sys (= 0.18.1-1), rust-libz-sys (= 1.1.20-1), rust-linked-hash-map (= 0.5.6-1), rust-linux-raw-sys (= 0.4.14-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-miniz-oxide (= 0.7.1-2), rust-nix (= 0.29.0-2), rust-nu-ansi-term (= 0.50.1-1), rust-num-conv (= 0.1.0-1), rust-num-traits (= 0.2.19-2), rust-once-cell (= 1.20.2-1), rust-onig (= 6.3.2-1), rust-onig-sys (= 69.8.1-1), rust-option-ext (= 0.2.0-1), rust-palette (= 0.7.6-1), rust-path-abs (= 0.5.1-1), rust-pathdiff (= 0.2.3-1), rust-percent-encoding (= 2.3.1-1), rust-phf (= 0.11.2-1), rust-phf-shared (= 0.11.2-2), rust-pin-project-lite (= 0.2.13-1), rust-pin-utils (= 0.1.0-1), rust-plist (= 1.7.0-1), rust-powerfmt (= 0.2.0-1), rust-quick-xml (= 0.36.1-2), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rgb (= 0.8.50-1), rust-rstest (= 0.17.0-1), rust-rustix (= 0.38.37-1), rust-ryu (= 1.0.19-1), rust-same-file (= 1.0.6-1), rust-semver (= 1.0.23-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-serde-yaml (= 0.9.34-1), rust-shell-words (= 1.1.0-1), rust-similar (= 2.7.0-1), rust-siphasher (= 1.0.1-1), rust-slab (= 0.4.9-1), rust-smallvec (= 1.13.2-1), rust-smol-str (= 0.2.0-1), rust-std-prelude (= 0.2.12-1), rust-strsim (= 0.11.1-1), rust-syntect (= 5.2.0-2), rust-sysinfo (= 0.30.13-7), rust-termcolor (= 1.4.1-1), rust-terminal-size (= 0.4.1-2), rust-thiserror-1 (= 1.0.69-1), rust-time (= 0.3.37-1), rust-time-core (= 0.1.2-1), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-tokio (= 1.43.1-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-unicode-segmentation (= 1.12.0-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-unsafe-libyaml (= 0.2.11-1), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-utf8parse (= 0.2.1-1), rust-walkdir (= 2.5.0-1), rust-wild (= 2.2.1-1), rust-xdg (= 2.5.2-3), rust-yaml-rust2 (= 0.10.1-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
+Priority: optional
+Section: vcs
+Source: git-delta (0.18.2-4)
+Maintainer: Jonas Smedegaard <dr@jones.dk>
+Installed-Size: 6743
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgit2-1.9 (>= 1.9.0)
+Recommends: git
+Suggests: bash-completion
+Filename: pool/extra/g/git-delta/git-delta_0.18.2-4+b1_amd64.deb
+Size: 2438232
+MD5sum: 0b4fc5a92e5622d866c764cc66f2727a
+SHA1: 1bf5ccdebba2b37bae654b9d69aa205dc0c4c381
+SHA256: 58f37e3bf025c6112bfce7ba458d4890f46783649fccfb45cae7c8409b34b2c3
+SHA512: 801564ccdf6fd9c18cd120273638f4073499b9631ad606d5feface4ef278a0f0582ab1de4ae9a17f18d912947dd2f62be5b36b989391561ea4f0377f8d022802
+Homepage: https://dandavison.github.io/delta/
+Description: syntax-highlighting pager for git, diff, and grep output
+ Code evolves, and we all spend time studying diffs.
+ Delta aims to make this both efficient and enjoyable:
+ it allows you to make extensive changes
+ to the layout and styling of diffs,
+ as well as allowing you to stay arbitrarily close
+ to the default git/diff output.
+ .
+ This package provides the executable binary /usr/bin/delta.
+ .
+ (Unrelated executable binary /usr/bin/git-delta
+ is in the package git-extras,
+ and unrelated executable binaries
+ /usr/bin/multidelta and /usr/bin/singledelta
+ are in the package delta.)
+
+Package: glances
+Architecture: all
+Version: 4.3.1+dfsg-1
+Priority: optional
+Section: utils
+Maintainer: Daniel Echeverri <epsilon@debian.org>
+Installed-Size: 1847
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: adduser, sysvinit-utils (>= 3.05-4~), python3-orjson, python3-fastapi, python3-defusedxml, python3-packaging, python3-psutil (>= 2.0.0), python3:any
+Recommends: lm-sensors, python3-docker, python3-influxdb, python3-matplotlib, python3-netifaces, python3-pysnmp4, python3-pystache, python-fastapi, python3-uvicorn, python3-jinja2
+Suggests: glances-doc, python3-pynvml, python3-paho-mqtt
+Filename: pool/extra/g/glances/glances_4.3.1+dfsg-1_all.deb
+Size: 343200
+MD5sum: 09347360f4459a4a1b6ada3a81d53970
+SHA1: 4b8b78142b121b6b88c52ae261223a233dd6996a
+SHA256: 1e9962adc51351147c4d399056eb2b919bd9ec9ff16d69864a3fd0c062f38435
+SHA512: e63ae4852090812d5ead2f9b3fe566859873dd0088ff65bb32f56f88fa802c3c9b14661a0bc8df457a58376fc3cefbe8ab9c6a9a02a51209c289dde9ca7e1aac
+Homepage: https://github.com/nicolargo/glances
+Description: Curses-based monitoring tool
+ Glances is a curses-based monitoring tool for GNU/Linux or BSD OS.
+ Glances uses the PsUtil library to get information from your system.
+ .
+ It monitors CPU, load, memory, network bandwidth, disk I/O, disk use, process.
+
+Package: httpie
+Architecture: all
+Version: 3.2.4-3
+Priority: optional
+Section: web
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 404
+Depends: python3-charset-normalizer, python3-defusedxml, python3-multidict, python3-pip, python3-pygments, python3-requests (>= 2.5.2), python3-requests-toolbelt, python3-rich, python3:any, python3-socks
+Filename: pool/extra/h/httpie/httpie_3.2.4-3_all.deb
+Size: 101996
+MD5sum: 5f3cdbe1aaffa8d59567aaeb6e7c1dc0
+SHA1: 9e02e689137c3cc4bd3a2d58ae581f978bb582b3
+SHA256: a54e254d2de3e953935d89ecc766d82b5c934c9b4b7d8d478fd6a0ce92f616fc
+SHA512: 6b6a523753d7d85b07982c3118d1e8b2d862c71909b04ee6728a71dde132abf40df9182a8c372cb20440f394a5893a7900a42c31d1023e382dab3fd068f7be68
+Homepage: https://httpie.io
+Description: CLI, cURL-like tool for humans
+ HTTPie is a CLI HTTP utility that makes CLI interaction with HTTP-based
+ services as human-friendly as possible.
+ .
+ HTTPie does so by providing an http command that allows for issuing
+ arbitrary HTTP requests using a simple and natural syntax and
+ displaying colorized responses.
+
+Package: iftop
+Architecture: amd64
+Version: 1.0~pre4-9+b1
+Priority: optional
+Section: net
+Source: iftop (1.0~pre4-9)
+Maintainer: Markus Koschany <apo@debian.org>
+Installed-Size: 94
+Depends: libc6 (>= 2.34), libncurses6 (>= 6), libpcap0.8t64 (>= 0.9.8), libtinfo6 (>= 6)
+Filename: pool/extra/i/iftop/iftop_1.0~pre4-9+b1_amd64.deb
+Size: 38860
+MD5sum: 1aae8b9ca8bca62d9d10b74348ccc563
+SHA1: 883e4e5c36baf7b0c5b22c8d38db64b0d1188e76
+SHA256: b441393aca7ec3d7cfa13c966301f5b2427bf8ee1dfb31164e5b0d3c3277b3d2
+SHA512: eb4f6034310a7de917d9ec30e90bffc1495ffbf1430d0a56ad46b88e34ad62b40f1bede588b6d0c167bcecd8fd12ecfd517e7d13e5358c30e67f9f35c5b971ee
+Homepage: http://www.ex-parrot.com/~pdw/iftop/
+Description: displays bandwidth usage information on an network interface
+ iftop does for network usage what top(1) does for CPU usage. It listens to
+ network traffic on a named interface and displays a table of current bandwidth
+ usage by pairs of hosts. Handy for answering the question "Why is my Internet
+ link so slow?".
+
+Package: inxi
+Architecture: all
+Version: 3.3.38-1-1
+Multi-Arch: foreign
+Priority: optional
+Section: misc
+Maintainer: Unit 193 <unit193@debian.org>
+Installed-Size: 1662
+Depends: pciutils, procps, perl:any
+Recommends: bind9-dnsutils, dmidecode, file, iproute2 | net-tools, kmod, lm-sensors, mesa-utils, sudo | doas, tree, usbutils, x11-utils, x11-xserver-utils
+Suggests: libxml-dumper-perl, wget | curl | libhttp-tiny-perl
+Filename: pool/extra/i/inxi/inxi_3.3.38-1-1_all.deb
+Size: 622660
+MD5sum: 8e1cbf89f6a789c204039edded15bcfb
+SHA1: fcbf3c815bf090359ca694c5b0331b04ec7ff80d
+SHA256: cb64fd7d430eea519eab0c46effd52f08ae2a54c5183d85094bd31a1d2d93dca
+SHA512: f71518c7dd10fd809fa446bd24634b63eb889bc40df4df211e9f91f524c499316683e14524a1cfd28ad8bff51f71eabb38603c67085ab0e4776505678e432a78
+Homepage: https://smxi.org/docs/inxi.htm
+Description: full featured system information script
+ Inxi is a system information script that can display various things about
+ your hardware and software to users in an IRC chatroom or support forum.
+ It runs with the /exec command in most IRC clients.
+
+Package: iperf3
+Architecture: amd64
+Version: 3.18-2+deb13u2
+Priority: optional
+Section: net
+Maintainer: Roberto Lumbreras <rover@debian.org>
+Installed-Size: 90
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: debconf, adduser, libc6 (>= 2.34), libiperf0 (>= 3.1.3), debconf (>= 0.5) | debconf-2.0
+Filename: pool/extra/i/iperf3/iperf3_3.18-2+deb13u2_amd64.deb
+Size: 37328
+MD5sum: 7afe367cdee466935e627561228cbaab
+SHA1: 9ccb4c53fc121e941d858a44739c2f6c2225f908
+SHA256: 0e7a5240d63aa18c2eaea35b86be2d1e81b5c4a63d778cd009c0773ad2719c4f
+SHA512: 49ab44e3c4b20e5d0fa25e18a8eda37dcf5673d61151fdf9addc21b94efd7516ba1df4765ec89041b3ed6118953a94a1c8335d8ff1707b03ec6fa5c0eeacdded
+Homepage: http://software.es.net/iperf/
+Description: Internet Protocol bandwidth measuring tool
+ Iperf3 is a tool for performing network throughput measurements. It can
+ test either TCP or UDP throughput.
+ .
+ This is a new implementation that shares no code with the original
+ iperf from NLANR/DAST and also is not backwards compatible.
+ .
+ This package contains the command line utility.
+
+Package: lazygit
+Architecture: amd64
+Version: 0.50.0+ds1-1+b2
+Built-Using: golang-1.24 (= 1.24.4-1), golang-github-adrg-xdg (= 0.5.3-1), golang-github-atotto-clipboard (= 0.1.4-1), golang-github-bahlo-generic-list-go (= 0.2.0-2), golang-github-buger-jsonparser (= 1.1.1-2), golang-github-cloudflare-circl (= 1.6.1-1), golang-github-cloudfoundry-jibber-jabber (= 0.0~git20151120.bcc4c83-2), golang-github-creack-pty (= 1.1.21-1), golang-github-cyphar-filepath-securejoin (= 0.3.4-3), golang-github-emirpasic-gods (= 1.12.0-2), golang-github-fatih-color (= 1.17.0-1), golang-github-fsmiamoto-git-todo-parser (= 0.0.5+git20240618.3061a9b-1), golang-github-gdamore-encoding (= 1.0.1-1), golang-github-gdamore-tcell.v2 (= 2.7.4-1), golang-github-go-errors-errors (= 1.5.1-1), golang-github-go-git-go-billy (= 5.5.0-1), golang-github-go-git-go-git (= 5.14.0-1), golang-github-go-logfmt-logfmt (= 0.5.0-2), golang-github-gobwas-glob (= 0.2.3+git20181002.e7a84e9-1), golang-github-golang-groupcache (= 0.0~git20210331.41bb18b-1), golang-github-gookit-color (= 1.5.4-3), golang-github-humanlogio-humanlog (= 0.7.6+really0.7.5+git20231011.deb0543+ds1-1), golang-github-imdario-mergo (= 1.0.1-2), golang-github-integrii-flaggy (= 1.4.0-1), golang-github-invopop-jsonschema (= 0.13.0-2), golang-github-jbenet-go-context (= 0.0~git20150711.d14ea06-4), golang-github-jesseduffield-generics (= 0.0~git20250406.4f541cb-1), golang-github-jesseduffield-gocui (= 0.4+git20250220.b376cb0+dfsg-1.1), golang-github-jesseduffield-kill (= 0.0~git20250101.e216ddb-2), golang-github-jesseduffield-lazycore (= 0.0~git20221023.718a4ca-2), golang-github-jesseduffield-minimal (= 0.0~git20211018.9cde264-1.1), golang-github-kardianos-osext (= 0.0~git20190222.2bc1f35-3), golang-github-kevinburke-ssh-config (= 1.2.0-1), golang-github-kr-logfmt (= 0.0~git20210122.19f9bcb-2), golang-github-kyokomi-emoji (= 2.2.13-1), golang-github-lucasb-eyer-go-colorful (= 1.2.0-1), golang-github-mailru-easyjson (= 0.7.7-1), golang-github-mattn-go-colorable (= 0.1.13-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.16-1), golang-github-mgutz-str (= 1.2.0-4), golang-github-ozeidan-fuzzy-patricia (= 3.0.0-4), golang-github-petermattis-goid (= 0.0~git20240813.4fcff4a-1), golang-github-pjbgf-sha1cd (= 0.3.0-2), golang-github-protonmail-go-crypto (= 1.2.0-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-github-sahilm-fuzzy (= 0.1.1-1), golang-github-samber-lo (= 1.38.1-1), golang-github-sasha-s-go-deadlock (= 0.3.3-1), golang-github-sergi-go-diff (= 1.2.0-2), golang-github-skeema-knownhosts (= 1.3.0-1), golang-github-spf13-afero (= 1.11.0-1), golang-github-spkg-bom (= 0.0~git20160624.59b7046-3), golang-github-src-d-gcfg (= 1.4.0-3), golang-github-wk8-go-ordered-map (= 2.1.8-2), golang-github-xanzy-ssh-agent (= 0.3.2-1), golang-github-xo-terminfo (= 0.0~git20220910.abceb7e-1), golang-go.crypto (= 1:0.25.0-1), golang-golang-x-exp (= 0.0~git20231006.7918f67-2), golang-golang-x-net (= 1:0.27.0-2), golang-golang-x-sync (= 0.7.0-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-term (= 0.22.0-1), golang-golang-x-text (= 0.22.0-1), golang-gopkg-warnings.v0 (= 0.1.2-1.1), golang-gopkg-yaml.v3 (= 3.0.1-3), golang-logrus (= 1.9.0-1)
+Static-Built-Using: golang-1.24 (= 1.24.4-1), golang-github-adrg-xdg (= 0.5.3-1), golang-github-atotto-clipboard (= 0.1.4-1), golang-github-bahlo-generic-list-go (= 0.2.0-2), golang-github-buger-jsonparser (= 1.1.1-2), golang-github-cloudflare-circl (= 1.6.1-1), golang-github-cloudfoundry-jibber-jabber (= 0.0~git20151120.bcc4c83-2), golang-github-creack-pty (= 1.1.21-1), golang-github-cyphar-filepath-securejoin (= 0.3.4-3), golang-github-emirpasic-gods (= 1.12.0-2), golang-github-fatih-color (= 1.17.0-1), golang-github-fsmiamoto-git-todo-parser (= 0.0.5+git20240618.3061a9b-1), golang-github-gdamore-encoding (= 1.0.1-1), golang-github-gdamore-tcell.v2 (= 2.7.4-1), golang-github-go-errors-errors (= 1.5.1-1), golang-github-go-git-go-billy (= 5.5.0-1), golang-github-go-git-go-git (= 5.14.0-1), golang-github-go-logfmt-logfmt (= 0.5.0-2), golang-github-gobwas-glob (= 0.2.3+git20181002.e7a84e9-1), golang-github-golang-groupcache (= 0.0~git20210331.41bb18b-1), golang-github-gookit-color (= 1.5.4-3), golang-github-humanlogio-humanlog (= 0.7.6+really0.7.5+git20231011.deb0543+ds1-1), golang-github-imdario-mergo (= 1.0.1-2), golang-github-integrii-flaggy (= 1.4.0-1), golang-github-invopop-jsonschema (= 0.13.0-2), golang-github-jbenet-go-context (= 0.0~git20150711.d14ea06-4), golang-github-jesseduffield-generics (= 0.0~git20250406.4f541cb-1), golang-github-jesseduffield-gocui (= 0.4+git20250220.b376cb0+dfsg-1.1), golang-github-jesseduffield-kill (= 0.0~git20250101.e216ddb-2), golang-github-jesseduffield-lazycore (= 0.0~git20221023.718a4ca-2), golang-github-jesseduffield-minimal (= 0.0~git20211018.9cde264-1.1), golang-github-kardianos-osext (= 0.0~git20190222.2bc1f35-3), golang-github-kevinburke-ssh-config (= 1.2.0-1), golang-github-kr-logfmt (= 0.0~git20210122.19f9bcb-2), golang-github-kyokomi-emoji (= 2.2.13-1), golang-github-lucasb-eyer-go-colorful (= 1.2.0-1), golang-github-mailru-easyjson (= 0.7.7-1), golang-github-mattn-go-colorable (= 0.1.13-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.16-1), golang-github-mgutz-str (= 1.2.0-4), golang-github-ozeidan-fuzzy-patricia (= 3.0.0-4), golang-github-petermattis-goid (= 0.0~git20240813.4fcff4a-1), golang-github-pjbgf-sha1cd (= 0.3.0-2), golang-github-protonmail-go-crypto (= 1.2.0-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-github-sahilm-fuzzy (= 0.1.1-1), golang-github-samber-lo (= 1.38.1-1), golang-github-sasha-s-go-deadlock (= 0.3.3-1), golang-github-sergi-go-diff (= 1.2.0-2), golang-github-skeema-knownhosts (= 1.3.0-1), golang-github-spf13-afero (= 1.11.0-1), golang-github-spkg-bom (= 0.0~git20160624.59b7046-3), golang-github-src-d-gcfg (= 1.4.0-3), golang-github-wk8-go-ordered-map (= 2.1.8-2), golang-github-xanzy-ssh-agent (= 0.3.2-1), golang-github-xo-terminfo (= 0.0~git20220910.abceb7e-1), golang-go.crypto (= 1:0.25.0-1), golang-golang-x-exp (= 0.0~git20231006.7918f67-2), golang-golang-x-net (= 1:0.27.0-2), golang-golang-x-sync (= 0.7.0-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-term (= 0.22.0-1), golang-golang-x-text (= 0.22.0-1), golang-gopkg-warnings.v0 (= 0.1.2-1.1), golang-gopkg-yaml.v3 (= 3.0.1-3), golang-logrus (= 1.9.0-1)
+Priority: optional
+Section: vcs
+Source: lazygit (0.50.0+ds1-1)
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Installed-Size: 23725
+Depends: git, libc6 (>= 2.34)
+Filename: pool/extra/l/lazygit/lazygit_0.50.0+ds1-1+b2_amd64.deb
+Size: 6102796
+MD5sum: 4ac5fe5e9266e3462ee89ea5656e30f4
+SHA1: d01f6c2809faf0c92cb2f57f94d5cdaf83d2ae57
+SHA256: 5387b173c0e17ff7ed61a56710485df740322320e3f0ee9955f5823264ceed33
+SHA512: 5b02ba5e8fb70085c7d4a5ceaacf63d5cab393b400d1b791ead4e18e1e38f53415c9676b1ed8c13d6c0f762de22f49bccdacf016aca257bd5e065a475c3be2f4
+Homepage: https://github.com/jesseduffield/lazygit
+Description: Simple terminal UI for git commands
+ lazygit is a simple terminal UI for git commands that makes git easier
+ to use.
+ .
+ It provides an interactive interface to perform common git operations
+ such as:
+ .
+   * Viewing and staging files
+   * Committing changes
+   * Browsing logs and diffs
+   * Managing branches and remotes
+   * Handling stashes
+ .
+ All features of lazygit can be easily accessed using arrow keys and
+ intuitive keystrokes.
+
+Package: lm-sensors
+Architecture: amd64
+Version: 1:3.6.2-2
+Priority: optional
+Section: utils
+Maintainer: Aurelien Jarno <aurel32@debian.org>
+Installed-Size: 398
+Depends: libc6 (>= 2.34), libsensors5 (>= 1:3.6.2)
+Suggests: fancontrol, i2c-tools, read-edid
+Filename: pool/extra/l/lm-sensors/lm-sensors_1%3a3.6.2-2_amd64.deb
+Size: 101092
+MD5sum: 6e22e31a0db82af510de89fc29d57fff
+SHA1: ec8518e4d27ea59ec8d1c2e5322665aaee1eb7fe
+SHA256: 6533dd2054a51d3fbb67df31fd1339d10395f2e38675e78ddbd513876abe06b4
+SHA512: a81849f614ae02dab27c00dc3fd2fe64313fedb1e1b5dadf771f7f64c67a81840e0337e5c088056c83e7c5365637ff554ef4a72b154c20d1b2c0f1724269ee34
+Homepage: https://github.com/hramrach/lm-sensors
+Description: utilities to read temperature/voltage/fan sensors
+ Lm-sensors is a hardware health monitoring package for Linux. It allows you
+ to access information from temperature, voltage, and fan speed sensors. It
+ works with most newer systems.
+ .
+ This package contains programs to help you set up and read data from
+ lm-sensors.
+
+Package: micro
+Architecture: amd64
+Version: 2.0.14-1+b6
+Built-Using: golang-1.24 (= 1.24.4-1), golang-github-blang-semver (= 4.0.0-1), golang-github-creack-pty (= 1.1.21-1), golang-github-dustin-go-humanize (= 1.0.1-1), golang-github-flynn-json5 (= 0.0~git20160717.7620272-2), golang-github-gdamore-encoding (= 1.0.1-1), golang-github-go-errors-errors (= 1.5.1-1), golang-github-kballard-go-shellquote (= 0.0~git20180428.95032a8-2), golang-github-lucasb-eyer-go-colorful (= 1.2.0-1), golang-github-mattn-go-isatty (= 0.0.20-1), golang-github-mattn-go-runewidth (= 0.0.16-1), golang-github-mitchellh-go-homedir (= 1.1.0-1), golang-github-rivo-uniseg (= 0.4.7-1), golang-github-sergi-go-diff (= 1.2.0-2), golang-github-xo-terminfo (= 0.0~git20220910.abceb7e-1), golang-github-yuin-gopher-lua (= 0.0~git20170915.0.eb1c729-5), golang-github-zyedidia-clipper (= 0.1.1-2), golang-github-zyedidia-glob (= 0.0~git20170209.dd4023a-1.1), golang-github-zyedidia-tcell (= 2.0.10-1), golang-github-zyedidia-terminal (= 0.0~git20230315.4b3bcf6-1), golang-golang-x-sys (= 0.22.0-1), golang-golang-x-text (= 0.22.0-1), golang-layeh-gopher-luar (= 1.0.4-1.1), golang-yaml.v2 (= 2.4.0-5)
+Priority: optional
+Section: editors
+Source: micro (2.0.14-1)
+Maintainer: Utkarsh Gupta <utkarsh@debian.org>
+Installed-Size: 14556
+Depends: libc6 (>= 2.34)
+Recommends: xclip
+Filename: pool/extra/m/micro/micro_2.0.14-1+b6_amd64.deb
+Size: 4198404
+MD5sum: ca7aa0c1827b24270ca03faeb19d1db9
+SHA1: f788c71550268200348cd29c2a8f6810dfafd74c
+SHA256: b1a1c49ae7774aff5b23ace1cd6cb08f9feb1ba4377dbc7137e96dcd89cef067
+SHA512: 325ffbe59c5483d846631c96ed72782c69a989a8892b75759ff654e3da52ef6825080be7954008235ade748e4e43c1ee80bc453444ba240fb4c5f38b7a2e9725
+Homepage: https://micro-editor.github.io
+Description: modern and intuitive terminal-based text editor
+ micro is a terminal-based text editor that aims to be easy to use and
+ intuitive, while also taking advantage of the full capabilities of
+ modern terminals.
+ .
+ As the name indicates, micro aims to be somewhat of a successor to the
+ nano editor by being easy to install and use.
+
+Package: mosh
+Architecture: amd64
+Version: 1.4.0-1+b2
+Priority: optional
+Section: net
+Source: mosh (1.4.0-1)
+Maintainer: Keith Winstein <keithw@mit.edu>
+Installed-Size: 841
+Pre-Depends: dpkg (>= 1.15.7.2)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libprotobuf32t64 (>= 3.21.12), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libtinfo6 (>= 6), libutempter0 (>= 1.1.5), zlib1g (>= 1:1.1.4), openssh-client
+Recommends: libio-socket-ip-perl
+Filename: pool/extra/m/mosh/mosh_1.4.0-1+b2_amd64.deb
+Size: 209036
+MD5sum: d19e4c69f802a7c1008fdfb20975b108
+SHA1: 75aa23d554fde40338c8168abab9a98e99aa0efe
+SHA256: 65626810cf1f9bee557cde09f4df9dca77a0e6c4e1846c83ee9c8c9b7e517795
+SHA512: 0715421f2f5df271f644323c672d617362557c0b3bf11e21450aac914f3a341dbf12d5b689a858201f8d017c3dbb5fb2947d785c01d29b1e8c854e4547c296d2
+Homepage: https://mosh.org
+Description: Mobile shell that supports roaming and intelligent local echo
+ Mosh is a remote terminal application that supports:
+   - intermittent network connectivity,
+   - roaming to different IP address without dropping the connection, and
+   - intelligent local echo and line editing to reduce the effects
+     of "network lag" on high-latency connections.
+
+Package: mtr-tiny
+Architecture: amd64
+Version: 0.95-1.1+b1
+Priority: optional
+Section: net
+Source: mtr (0.95-1.1)
+Maintainer: Robert Woodcock <rcw@debian.org>
+Installed-Size: 157
+Depends: libc6 (>= 2.34), libjansson4 (>= 2.14), libncurses6 (>= 6), libtinfo6 (>= 6)
+Breaks: mtr, suidmanager (<< 0.50)
+Replaces: mtr
+Filename: pool/extra/m/mtr/mtr-tiny_0.95-1.1+b1_amd64.deb
+Size: 67668
+MD5sum: 1de0b043a84a683009a02b354e5ba168
+SHA1: 158a9cbc2570bb33cdfd673f4e031fbf76d4e47f
+SHA256: 4c1c39da74bbd1fa77ef7d5cb15dcf7ed28b5553ee620bc92c62b27c89269b1e
+SHA512: a70125ce4ace8c0b3ab31d8fce15ec6858da65473c868056eb5eb4fa3711b5d286f11132c9879095e4e49690dbbc0ffcee7050d5116ab31b0257755443be15b7
+Homepage: https://www.bitwizard.nl/mtr/
+Description: Full screen ncurses traceroute tool
+ mtr combines the functionality of the 'traceroute' and 'ping' programs
+ in a single network diagnostic tool.
+ .
+ As mtr starts, it investigates the network connection between the host
+ mtr runs on and a user-specified destination host.  After it
+ determines the address of each network hop between the machines,
+ it sends a sequence of ICMP ECHO requests to each one to determine the
+ quality of the link to each machine.  As it does this, it prints
+ running statistics about each machine.
+ .
+ mtr-tiny is compiled without support for X and conserves disk space.
+
+Package: ncdu
+Architecture: amd64
+Version: 1.22-1
+Priority: optional
+Section: admin
+Maintainer: Christian Göttsche <cgzones@googlemail.com>
+Installed-Size: 119
+Depends: libc6 (>= 2.34), libncursesw6 (>= 6), libtinfo6 (>= 6)
+Filename: pool/extra/n/ncdu/ncdu_1.22-1_amd64.deb
+Size: 51532
+MD5sum: 90b6d576b1b9afda3f5962b00e2a687c
+SHA1: 8128da1a343fadf0c8d09e8aea52c55ca124c812
+SHA256: 7cc760487cff9992532db1ec7cb6a028799bff08b230c4055f5babd81f95a87c
+SHA512: e3e2b4766a2f620aa3e3d554d73b4ce8d8723abec7ca05eb6acd616bc04f9e1b3b694534102648b9a343063dfea50707c0bfef42a6f4c8263f6212b31d21953d
+Homepage: https://dev.yorhel.nl/ncdu/
+Description: ncurses disk usage viewer
+ Ncdu is a ncurses-based du viewer. It provides a fast and easy-to-use interface
+ through famous du utility. It allows one to browse through the directories and
+ show percentages of disk usage with ncurses library.
+
+Package: nethogs
+Architecture: amd64
+Version: 0.8.8-1
+Priority: optional
+Section: net
+Maintainer: Paulo Roberto Alves de Oliveira (aka kretcheu) <kretcheu@gmail.com>
+Installed-Size: 101
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libpcap0.8t64 (>= 0.9.8), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Filename: pool/extra/n/nethogs/nethogs_0.8.8-1_amd64.deb
+Size: 36920
+MD5sum: 5c441a2c532efde1a78ecd488e26214b
+SHA1: d3014a17872b7ae300eb9f755edccd38672462fd
+SHA256: af546ab15c714e565b764dda791059d63b3b02707a501a6adec7504a34172f30
+SHA512: 4ed18c39ce0863f5154e7b4b5d4da0e4c17e800f9f9ad192b00c17df3bc84e2fb1acb34f38f3381668688a1a0a77f33baf63380e8465032408110d6963a27589
+Homepage: https://github.com/raboof/nethogs
+Description: Net top tool grouping bandwidth per process
+ NetHogs is a small 'net top' tool. Instead of breaking the traffic down per
+ protocol or per subnet, like most tools do, it groups bandwidth by process.
+ NetHogs does not rely on a special kernel module to be loaded.
+
+Package: nnn
+Architecture: amd64
+Version: 5.0-1
+Priority: optional
+Section: misc
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Installed-Size: 171
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libreadline8t64 (>= 6.3), libtinfo6 (>= 6), readline-common
+Suggests: mediainfo | exiftool, atool | patool, vlock, file, lftp, sshfs, xdg-utils
+Filename: pool/extra/n/nnn/nnn_5.0-1_amd64.deb
+Size: 87296
+MD5sum: c2bc01d583c93e4bf8dbcd2e00aa2872
+SHA1: 268eb5512b735d16c7a7ef595fbcb9b35fa7cdcf
+SHA256: a031fb577bcac9458d3ff117849a283c7854a5977a329b3c9c44ef1e5dc03ec1
+SHA512: 38a3f0e8cbe22f4e74d1c80273d1f8e9caa55854597de75ecbc4c1897d981a6c2ae5e7b1b9ceeba2095c751492404be1a005e0701240a69f90fc5e8990ca5048
+Homepage: https://github.com/jarun/nnn
+Description: Free, fast, friendly file manager
+ nnn is a fork of noice, a blazing-fast lightweight terminal file manager
+ with easy keyboard shortcuts for navigation, opening files and running tasks.
+ nnn toppings
+ .
+  - Show details of the currently selected file (stat, file)
+  - Disk usage analyzer mode (within the same fs, doesn't follow symlinks)
+  - Directories first (even with sorting)
+  - Sort numeric names in numeric order
+  - Case-insensitive alphabetic content listing instead of upper case first
+  - Key - to jump to last visited directory
+  - Roll over at the first and last entries of a directory
+  - Removed navigation restriction with relative paths
+  - Sort entries by file size (largest to smallest)
+  - Shortcut to invoke file name copier
+
+Package: nvtop
+Architecture: amd64
+Version: 3.2.0-1
+Priority: optional
+Section: utils
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Installed-Size: 223
+Depends: libc6 (>= 2.38), libncursesw6 (>= 6), libsystemd0 (>= 240), libtinfo6 (>= 6)
+Filename: pool/extra/n/nvtop/nvtop_3.2.0-1_amd64.deb
+Size: 76348
+MD5sum: dfac05ef2b0463de965b7409e3e50fc5
+SHA1: ee738f0095538799c3dcc7aefa4df68114aa152d
+SHA256: 805038ff92ce444bfe3a0c15a8e08a17e565fba011297c0c482152d7e6640901
+SHA512: ea357195e28bae36dbf475fd38a0889c02da350e9ac9a8d95678db6140e5935a365c81b2f51d7c60b9f1abdc16bf702b7c6c0eed94582fc438c1374a6e872164
+Homepage: https://github.com/Syllo/nvtop
+Description: Neat Videocard TOP
+ NVTOP stands for Neat Videocard TOP, a (h)top like task monitor for AMD, Intel
+ and NVIDIA GPUs. It can handle multiple GPUs and print information
+ about them in a htop-familiar way.
+
+Package: powertop
+Architecture: amd64
+Version: 2.15-4
+Priority: optional
+Section: utils
+Maintainer: Kan-Ru Chen (陳侃如) <koster@debian.org>
+Installed-Size: 701
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libncursesw6 (>= 6), libnl-3-200 (>= 3.2.7), libnl-genl-3-200 (>= 3.2.7), libpci3 (>= 1:3.5.1), libstdc++6 (>= 13.1), libtinfo6 (>= 6)
+Suggests: cpufrequtils, laptop-mode-tools
+Filename: pool/extra/p/powertop/powertop_2.15-4_amd64.deb
+Size: 220480
+MD5sum: b362e5aff88037b530660f45e9d91a33
+SHA1: 8ffad35ec6ea4ceeede28be0e4559e8f89d51ccd
+SHA256: 13dab91c694403e755566ec962b6524a0a02281229d1453bcf9d20a00e455b09
+SHA512: 1846176ce03e351c186f66c62693b482209bf0140c11f92ed75bc367f32a59d926c8dd2249e9d854f71bd542c75075699297dd9cfc89f04632234d2d179bda26
+Homepage: https://github.com/fenrus75/powertop
+Description: diagnose issues with power consumption and management
+ PowerTOP is a Linux tool to diagnose issues with power consumption and
+ power management. In addition to being a diagnostic tool, PowerTOP also
+ has an interactive mode you can use to experiment with various power
+ management settings, for cases where the Linux distribution has not
+ enabled those settings.
+ .
+ PowerTOP reports which components in the system are most likely to blame
+ for higher-than-needed power consumption, ranging from software
+ applications to active components in the system. Detailed screens are
+ available for CPU C and P states, device activity, and software activity.
+
+Package: pv
+Architecture: amd64
+Version: 1.9.31-1
+Priority: optional
+Section: utils
+Maintainer: Antoine Beaupré <anarcat@debian.org>
+Installed-Size: 267
+Depends: libc6 (>= 2.38)
+Suggests: doc-base
+Filename: pool/extra/p/pv/pv_1.9.31-1_amd64.deb
+Size: 106152
+MD5sum: cf599ce9c74b0acdb5a96650da7bde1a
+SHA1: 7a3132d3600bd373a25f710b1128b95a42a25812
+SHA256: 0511c9cab1bd89e8463bf0dcdf75d3aec20ded3a02f78ee90dbad220a9f80ce4
+SHA512: 54ed813fd06721c5744f00517717398c8c83594d343f4d368c9cb9ae59ab103f7f7a7ae23ea2fb98c2727b67117ca1b7f82497b660c12418b7a8908f0fa12fb7
+Homepage: https://www.ivarch.com/programs/pv.shtml
+Description: Shell pipeline element to meter data passing through
+ pv (Pipe Viewer) can be inserted into any normal pipeline between two
+ processes to give a visual indication of how quickly data is passing through,
+ how long it has taken, how near to completion it is, and an estimate of how
+ long it will be until completion.
+ .
+ To use it, insert it in a pipeline between two processes, with the
+ appropriate options. Its standard input will be passed through to its
+ standard output and progress will be shown on standard error.
+
+Package: qrencode
+Architecture: amd64
+Version: 4.1.1-2
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: NIIBE Yutaka <gniibe@fsij.org>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libpng16-16t64 (>= 1.6.2), libqrencode4 (>= 3.3.0)
+Filename: pool/extra/q/qrencode/qrencode_4.1.1-2_amd64.deb
+Size: 41908
+MD5sum: aa87881be9e2cffb19c50cd5501ff06c
+SHA1: 1a3fb4cac634b471417c00b54a0a7f91930644e9
+SHA256: ddbebcdc0fc9308bb53816ccd533f8014e1a9b3709f2d4e363c98a5b2b21a521
+SHA512: e8c8bab714947358c4988b00a9f13ea207bfa5b7c16a923fc0bc8115516e5968e792677992cc44d68008a29db27da3846c4c1237a1e9a16eb87188457c1f8163
+Homepage: https://fukuchi.org/works/qrencode/index.html.en
+Description: QR Code encoder into PNG image
+ Qrencode is a utility software using libqrencode to encode string data in
+ a QR Code and save as a PNG or an EPS image.
+
+Package: ranger
+Architecture: all
+Version: 1.9.4-2
+Priority: optional
+Section: utils
+Maintainer: Vern Sun <s5unty@gmail.com>
+Installed-Size: 1151
+Depends: sensible-utils, python3:any
+Recommends: file, less, python3-chardet, w3m-img
+Suggests: atool, caca-utils, elinks | elinks-lite | lynx | w3m, highlight | python3-pygments, mediainfo | exiftool, poppler-utils | mupdf-tools, sudo, unoconv
+Filename: pool/extra/r/ranger/ranger_1.9.4-2_all.deb
+Size: 237600
+MD5sum: 461caa9960cd8ecb159850ed80891e09
+SHA1: 0c4086bda2d61e4e63578d293fcc0f3f00f57bb3
+SHA256: 2676871600fa1385157c2c62d534890e3abf2feea4e92ab7969d9666e2b91ccc
+SHA512: f43d5552d59a2359eb973b0515788ef72afd60129912cb08681bc8a037cfabad997256d22d7702b4c0545e30f5ced34e03085be920e907f3067501e08406ad90
+Homepage: https://ranger.github.io
+Description: Console File Manager with VI Key Bindings
+ Ranger is a console file manager with VI key bindings.  It provides a
+ minimalistic and nice curses interface with a view on the directory hierarchy.
+ It ships with "rifle", a file launcher that is good at automatically finding
+ out which program to use for what file type.
+ .
+ Design Goals
+  * An easily maintainable file manager in a high level language
+  * A quick way to switch directories and browse the file system
+  * Keep it small but useful, do one thing and do it well
+  * Console based, with smooth integration into the unix shell
+
+Package: rsync
+Architecture: amd64
+Version: 3.5.0+ds1-0+deb13u2
+Multi-Arch: foreign
+Priority: optional
+Section: net
+Maintainer: Samuel Henrique <samueloph@debian.org>
+Installed-Size: 955
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: libacl1 (>= 2.2.23), libc6 (>= 2.38), liblz4-1 (>= 0.0~r130), libpopt0 (>= 1.14), libssl3t64 (>= 3.0.0), libxxhash0 (>= 0.8.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Suggests: openssh-client, openssh-server, python3, python3-braceexpand
+Filename: pool/extra/r/rsync/rsync_3.5.0+ds1-0+deb13u2_amd64.deb
+Size: 502168
+MD5sum: c2c51c5445793adad984ebcffc15f830
+SHA1: fae29085715eff585f8cdcc84eb56d9bab571c29
+SHA256: ae4136280d73f307f0908d9aa8e0f05d94b9ad8c35124ba9b83cb994c2f337e8
+SHA512: 96b0cd178041f8e888503521cff800373d3cc3f6840949e3535184bda278e16860c9d103d5e91368039069d525115ea8c12c131d173fdbb27f511b4ec4a44cf6
+Homepage: https://rsync.samba.org/
+Description: fast, versatile, remote (and local) file-copying tool
+ rsync is a fast and versatile file-copying tool which can copy locally
+ and to/from a remote host. It offers many options to control its behavior,
+ and its remote-update protocol can minimize network traffic to make
+ transferring updates between machines fast and efficient.
+ .
+ It is widely used for backups and mirroring and as an improved copy
+ command for everyday use.
+ .
+ This package provides both the rsync command line tool and optional
+ daemon functionality.
+
+Package: bat
+Architecture: amd64
+Version: 0.25.0-2+b2
+Built-Using: rust-ahash (= 0.8.11-9), rust-ansi-colours (= 1.2.3-1), rust-onig-sys (= 69.8.1-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-adler (= 1.0.2-2), rust-ahash (= 0.8.11-9), rust-aho-corasick (= 1.1.3-1), rust-allocator-api2 (= 0.2.16-2), rust-ansi-colours (= 1.2.3-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-arraydeque (= 0.5.1-1), rust-base64 (= 0.22.1-1), rust-bincode (= 1.3.3-1), rust-bitflags (= 2.8.0-1), rust-bitflags-1 (= 1.3.2-7), rust-bstr (= 1.11.3-1), rust-bytemuck (= 1.21.0-1), rust-bytesize (= 1.3.0-2), rust-cfg-if (= 1.0.0-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-clircle (= 0.6.1-3), rust-colorchoice (= 1.0.0-1), rust-console (= 0.15.10-1), rust-content-inspector (= 0.2.4-1), rust-crc32fast (= 1.4.2-1), rust-deranged (= 0.3.11-1), rust-encoding-rs (= 0.8.35-1), rust-equivalent (= 1.0.1-1), rust-etcetera (= 0.8.0-1), rust-flate2 (= 1.1.0-1), rust-fnv (= 1.0.7-1), rust-form-urlencoded (= 1.2.1-1), rust-git2 (= 0.20.1-1), rust-globset (= 0.4.15-1), rust-grep-cli (= 0.1.11-1), rust-hashbrown (= 0.14.5-5), rust-hashlink (= 0.8.4-1), rust-home (= 0.5.9-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-indexmap (= 2.7.0-1), rust-itoa (= 1.0.14-1), rust-lazy-static (= 1.5.0-1), rust-libc (= 0.2.169-1), rust-libgit2-sys (= 0.18.1-1), rust-libz-sys (= 1.1.20-1), rust-linux-raw-sys (= 0.4.14-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-miniz-oxide (= 0.7.1-2), rust-nu-ansi-term (= 0.50.1-1), rust-num-conv (= 0.1.0-1), rust-once-cell (= 1.20.2-1), rust-onig (= 6.3.2-1), rust-onig-sys (= 69.8.1-1), rust-path-abs (= 0.5.1-1), rust-percent-encoding (= 2.3.1-1), rust-plist (= 1.7.0-1), rust-powerfmt (= 0.2.0-1), rust-quick-xml (= 0.36.1-2), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rgb (= 0.8.50-1), rust-rustix (= 0.38.37-1), rust-ryu (= 1.0.19-1), rust-same-file (= 1.0.6-1), rust-semver (= 1.0.23-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-serde-yaml (= 0.9.34-1), rust-shell-words (= 1.1.0-1), rust-smallvec (= 1.13.2-1), rust-std-prelude (= 0.2.12-1), rust-strsim (= 0.11.1-1), rust-syntect (= 5.2.0-2), rust-termcolor (= 1.4.1-1), rust-terminal-size (= 0.4.1-2), rust-thiserror-1 (= 1.0.69-1), rust-time (= 0.3.37-1), rust-time-core (= 0.1.2-1), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-unsafe-libyaml (= 0.2.11-1), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-utf8parse (= 0.2.1-1), rust-walkdir (= 2.5.0-1), rust-wild (= 2.2.1-1), rust-yaml-rust2 (= 0.10.1-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-bat (0.25.0-2)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 5515
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libgit2-1.9 (>= 1.9.0)
+Filename: pool/extra/r/rust-bat/bat_0.25.0-2+b2_amd64.deb
+Size: 2338960
+MD5sum: dd791253bf878bf8227a78eb441a4c66
+SHA1: cd5e1e7ed55172d5c23001b05d1e62d1ad97c456
+SHA256: c9b07d62cc707253576f2ac3da2b2f625fe4b0be4812b7aa5dd7564f045fca70
+SHA512: dcb8b397e75d5c489f78fe08dcfe818052fb779a78abbf18b5b479a7b81bd2352b146a7d2c72a1e883c316691855d592aa80c1b88469cd720dde2ad9eb68998c
+Homepage: https://github.com/sharkdp/bat
+Description: cat(1) clone with syntax highlighting and git integration
+ bat is a drop-in cat(1) replacement featuring:
+ .
+  * syntax highlighting for a large number of languages;
+  * git integration;
+  * automatic paging;
+  * a user-friendly command-line interface.
+ .
+ In this package the executable and its manpage have been renamed from ‘bat’ to
+ ‘batcat’ because of a file name clash with another Debian package.
+
+Package: du-dust
+Architecture: amd64
+Version: 1.2.0-2
+Built-Using: rust-nix (= 0.29.0-2), rust-option-ext (= 0.2.0-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-aho-corasick (= 1.1.3-1), rust-ansi-term (= 0.12.1-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-bitflags (= 2.8.0-1), rust-cfg-if (= 1.0.0-1), rust-chrono (= 0.4.39-2), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-config-file (= 0.2.3-2), rust-crossbeam-deque (= 0.8.5-1), rust-crossbeam-epoch (= 0.9.18-1), rust-crossbeam-utils (= 0.8.19-1), rust-ctrlc (= 3.4.5-3), rust-directories (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-either (= 1.13.0-1), rust-iana-time-zone (= 0.1.63-1), rust-itoa (= 1.0.14-1), rust-lazy-static (= 1.5.0-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-lscolors (= 0.20.0-2), rust-memchr (= 2.7.4-1), rust-nix (= 0.29.0-2), rust-nu-ansi-term (= 0.50.1-1), rust-num-traits (= 0.2.19-2), rust-once-cell (= 1.20.2-1), rust-option-ext (= 0.2.0-1), rust-rayon (= 1.10.0-1), rust-rayon-core (= 1.12.1-1), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rustix (= 0.38.37-4), rust-ryu (= 1.0.19-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-stfu8 (= 0.2.6-2), rust-strsim-0.10 (= 0.10.0-4), rust-sysinfo (= 0.30.13-7), rust-terminal-size (= 0.4.1-2), rust-thiserror-1 (= 1.0.69-1), rust-thousands (= 0.2.0-1), rust-toml-0.5 (= 0.5.11-4), rust-unicode-width-0.1 (= 0.1.14-2), rust-utf8parse (= 0.2.1-1), rustc (= 1.85.0+dfsg3-1)
+Priority: optional
+Section: utils
+Source: rust-du-dust
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 2971
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-du-dust/du-dust_1.2.0-2_amd64.deb
+Size: 910576
+MD5sum: 4eb6f9dd3547a74647241f40820f16b0
+SHA1: 71d18c40584239056ef33e2538d2dc97f09d7f8a
+SHA256: 0ad6a6ed34bdd4ed46cdf9b4c00d0ca88d0a7d9d1617c5706ee916e4810c4389
+SHA512: 1fac1a6da92e9298eec13eeac4c8077ab8c7fad5973fa6fdc7d9dd4db2e91d5779e9f936857ea0816446b2685a2d5cd7d038957a5d9110c6a906cd225127a781
+Homepage: https://github.com/bootandy/dust
+Description: du + rust = dust. Like du but more intuitive.
+ dust is meant to give you an instant overview of which directories are using
+ disk space without requiring sort or head.
+ .
+ It will list a slightly-less-than-the-terminal-height number of the biggest
+ subdirectories or files and will smartly recurse down the tree to find the
+ larger ones. There is no need for a '-d' flag or a '-h' flag. The largest
+ subdirectories will be colored. Optionally it can print its output in JSON
+ format.
+
+Package: eza
+Architecture: amd64
+Version: 0.21.0-1+b1
+Built-Using: rust-fast-srgb8 (= 1.0.0-7), rust-option-ext (= 0.2.0-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-addr2line (= 0.24.2-2), rust-adler (= 1.0.2-2), rust-ansi-width (= 0.1.0-1), rust-backtrace (= 0.3.74-3), rust-base64 (= 0.22.1-1), rust-bitflags (= 2.8.0-1), rust-byteorder (= 1.5.0-1), rust-cfg-if (= 1.0.0-1), rust-chrono (= 0.4.39-2), rust-crossbeam-deque (= 0.8.5-1), rust-crossbeam-epoch (= 0.9.18-1), rust-crossbeam-utils (= 0.8.19-1), rust-datetime (= 0.5.2-7), rust-deranged (= 0.3.11-1), rust-dirs (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-either (= 1.13.0-1), rust-equivalent (= 1.0.1-1), rust-fast-srgb8 (= 1.0.0-7), rust-form-urlencoded (= 1.2.1-1), rust-gimli (= 0.31.1-2), rust-git2 (= 0.20.1-1), rust-glob (= 0.3.2-1), rust-hashbrown (= 0.14.5-5), rust-iana-time-zone (= 0.1.63-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-indexmap (= 2.7.0-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-libgit2-sys (= 0.18.1-1), rust-libz-sys (= 1.1.20-1), rust-linux-raw-sys (= 0.4.14-1), rust-locale (= 0.2.2-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-miniz-oxide (= 0.7.1-2), rust-natord-plus-plus (= 2.0.0-1), rust-nu-ansi-term (= 0.50.1-1), rust-num-conv (= 0.1.0-1), rust-num-traits (= 0.2.19-2), rust-number-prefix (= 0.4.0-1), rust-object (= 0.36.5-2), rust-once-cell (= 1.20.2-1), rust-option-ext (= 0.2.0-1), rust-palette (= 0.7.6-1), rust-partition-identity (= 0.3.0-1), rust-path-clean (= 1.0.1-1), rust-percent-encoding (= 2.3.1-1), rust-phf (= 0.11.2-1), rust-phf-shared (= 0.11.2-2), rust-plist (= 1.7.0-1), rust-powerfmt (= 0.2.0-1), rust-proc-mounts (= 0.3.0-1), rust-quick-xml (= 0.36.1-2), rust-rayon (= 1.10.0-1), rust-rayon-core (= 1.12.1-1), rust-rustc-demangle (= 0.1.24-1), rust-rustix (= 0.38.37-1), rust-ryu (= 1.0.19-1), rust-serde (= 1.0.217-1), rust-serde-norway (= 0.9.38-1), rust-siphasher (= 1.0.1-1), rust-smallvec (= 1.13.2-1), rust-terminal-size (= 0.4.1-2), rust-thiserror-1 (= 1.0.69-1), rust-time (= 0.3.37-1), rust-time-core (= 0.1.2-1), rust-timeago (= 0.4.1-1), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-unsafe-libyaml (= 0.2.11-1), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-uutils-term-grid (= 0.6.0-2), rust-uzers (= 0.12.1-2), rust-zoneinfo-compiled (= 0.5.1-2), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-eza (0.21.0-1)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 1603
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libgit2-1.9 (>= 1.9.0)
+Breaks: exa (<< 0.14.1-1)
+Replaces: exa (<< 0.14.1-1)
+Filename: pool/extra/r/rust-eza/eza_0.21.0-1+b1_amd64.deb
+Size: 580936
+MD5sum: db396a39fb197d690f09450d8d8d8804
+SHA1: 4b5e1daedcba746976ff75f39a15abd3cbc44497
+SHA256: dc438ba185af32588fe4105d4f57795f200e8247e0238ebd3402abea4e7aa06d
+SHA512: d0d30bb4543feb863de2d7592225e9cfc007bd93ef8db6f467d1cbcf68afb3d0ab71f911505d688e750b67657db73bfb38c34d742359749912c99c4abb13242b
+Homepage: https://github.com/eza-community/eza
+Description: Modern replacement for ls
+ eza is an improved file lister with more features and better defaults.
+ It uses colours to distinguish file types and metadata. It knows about
+ symlinks, extended attributes, and Git. And it’s small, fast, and just
+ one single binary.
+
+Package: gping
+Architecture: amd64
+Version: 1.19.0-3+b1
+Built-Using: rust-ahash (= 0.8.11-9), rust-lazy-regex (= 3.4.1+20241227-3), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-ahash (= 0.8.11-9), rust-aho-corasick (= 1.1.3-1), rust-allocator-api2 (= 0.2.16-2), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-bitflags (= 2.8.0-1), rust-cassowary (= 0.3.0-2), rust-castaway (= 0.2.3-1), rust-cfg-if (= 1.0.0-1), rust-chrono (= 0.4.39-2), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-clap-mangen (= 0.2.20-1), rust-colorchoice (= 1.0.0-1), rust-compact-str (= 0.8.1-1), rust-const-format (= 0.2.32-2), rust-crossterm (= 0.27.0-5), rust-deranged (= 0.3.11-1), rust-either (= 1.13.0-1), rust-form-urlencoded (= 1.2.1-1), rust-git2 (= 0.20.1-1), rust-hashbrown (= 0.14.5-5), rust-iana-time-zone (= 0.1.63-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-is-debug (= 1.0.1-1), rust-itertools (= 0.13.0-3), rust-itoa (= 1.0.14-1), rust-lazy-regex (= 3.4.1+20241227-3), rust-libc (= 0.2.169-1), rust-libgit2-sys (= 0.18.1-1), rust-libz-sys (= 1.1.20-1), rust-lock-api (= 0.4.12-1), rust-log (= 0.4.26-1), rust-lru (= 0.12.3-2), rust-memchr (= 2.7.4-1), rust-mio (= 1.0.2-3), rust-num-conv (= 0.1.0-1), rust-num-threads (= 0.1.7-1), rust-num-traits (= 0.2.19-2), rust-once-cell (= 1.20.2-1), rust-parking-lot (= 0.12.3-1), rust-parking-lot-core (= 0.9.10-1), rust-percent-encoding (= 2.3.1-1), rust-pinger (= 2.0.0-2), rust-powerfmt (= 0.2.0-1), rust-ratatui (= 0.28.1-9), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-roff (= 0.2.1-1), rust-ryu (= 1.0.19-1), rust-scopeguard (= 1.2.0-1), rust-shadow-rs (= 1.1.1-2), rust-signal-hook (= 0.3.17-1), rust-signal-hook-mio (= 0.2.4-2), rust-signal-hook-registry (= 1.4.0-1), rust-smallvec (= 1.13.2-1), rust-static-assertions (= 1.1.0-1), rust-strsim (= 0.11.1-1), rust-strum (= 0.26.3-2), rust-thiserror-1 (= 1.0.69-1), rust-time (= 0.3.37-1), rust-time-core (= 0.1.2-1), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-unicode-segmentation (= 1.12.0-1), rust-unicode-truncate (= 2.0.0-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-utf8parse (= 0.2.1-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-gping (1.19.0-3)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 3951
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-gping/gping_1.19.0-3+b1_amd64.deb
+Size: 1108712
+MD5sum: 5f1cfe5dbbf3cac3b59074a8c67c99be
+SHA1: 6d50611eb975519eb5c2b990975123efc3ad319d
+SHA256: 62cdbcd9c184c73634a1839bcf2144cc3a039573069cd7a5c8f588d336ca9a44
+SHA512: ff52bf4253c5d4155d3e3c60ca6cd8e3aafd64bc383e1aa3acff997dc4086ce1e97b99bcdffe7353b581bf3fdb1938ace7264b07b5a3a71c135530c8dda2792e
+Homepage: https://github.com/orf/gping
+Description: ping, but with a graph
+ gping is a graphical tui interface for the ping(1) command. It's completely
+ written in rust.
+ It comes with the following features:
+  - Graph the ping time for multiple hosts
+  - Graph the execution time for commands via the --cmd flag
+  - Custom colours
+
+Package: hexyl
+Architecture: amd64
+Version: 0.8.0-2+b13
+Built-Using: rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-hexyl (0.8.0-2)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 863
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-hexyl/hexyl_0.8.0-2+b13_amd64.deb
+Size: 329844
+MD5sum: d9cd4b028d3c708188ea64c77d0cf01a
+SHA1: 7bc5b3415cccf077871cc733671a10eeddc46685
+SHA256: ac8c7a59025422b7fe901688adcd9639184ae24b0fac37bc330ad83c90076c3b
+SHA512: d7b6c929993888ba17816388acf1a4ae4942104c7152bc16cc838268288850e5a89a5f588c148f4eb90ab9608bd3ef821bdad9df5a0bf904fce1bbabece44c05
+Homepage: https://github.com/sharkdp/hexyl
+Description: Command-line hex viewer with colored output
+ hexyl is a simple hex viewer for the terminal. It uses colored output to
+ distinguish different categories of bytes (NULL bytes, printable ASCII
+ characters, ASCII whitespace characters, other ASCII characters and non-ASCII).
+ .
+ This package contains the following binaries built from the Rust crate
+ "hexyl":
+  - hexyl
+X-Cargo-Built-Using: rust-ansi-term (= 0.12.1-1), rust-atty (= 0.2.14-2), rust-bitflags-1 (= 1.3.2-7), rust-bitflags (= 2.8.0-1), rust-clap-2 (= 2.34.0-6), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-rustix (= 0.38.37-1), rust-smawk (= 0.3.2-1), rust-strsim (= 0.11.1-1), rust-term-size (= 0.3.1-2), rust-terminal-size (= 0.4.1-2), rust-textwrap (= 0.16.1-1), rust-unicode-linebreak (= 0.1.4-2), rust-unicode-width-0.1 (= 0.1.14-2), rust-vec-map (= 0.8.1-2), rustc (= 1.85.0+dfsg3-1)
+
+Package: hyperfine
+Architecture: amd64
+Version: 1.19.0-1+b3
+Built-Using: rust-colored (= 2.2.0-1), rust-nix (= 0.29.0-2), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-arrayvec (= 0.7.6-1), rust-bitflags (= 2.8.0-1), rust-byteorder (= 1.5.0-1), rust-cfg-if (= 1.0.0-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-colored (= 2.2.0-1), rust-console (= 0.15.10-1), rust-csv (= 1.3.0-1), rust-csv-core (= 0.1.11-1), rust-getrandom (= 0.2.15-1), rust-indicatif (= 0.17.8-1), rust-itoa (= 1.0.14-1), rust-lazy-static (= 1.5.0-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-memchr (= 2.7.4-1), rust-nix (= 0.29.0-2), rust-num (= 0.4.0-1), rust-num-bigint (= 0.4.6-1), rust-num-complex (= 0.4.6-3), rust-num-integer (= 0.1.46-1), rust-num-iter (= 0.1.42-1), rust-num-rational (= 0.4.2-1), rust-num-traits (= 0.2.19-2), rust-number-prefix (= 0.4.0-1), rust-once-cell (= 1.20.2-1), rust-portable-atomic (= 1.10.0-3), rust-ppv-lite86 (= 0.2.20-1), rust-rand (= 0.8.5-1), rust-rand-chacha (= 0.3.1-2), rust-rand-core (= 0.6.4-2), rust-rust-decimal (= 1.36.0-2), rust-rustix (= 0.38.37-1), rust-ryu (= 1.0.19-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-shell-words (= 1.1.0-1), rust-statistical (= 1.0.0-3), rust-strsim-0.10 (= 0.10.0-4), rust-terminal-size (= 0.4.1-2), rust-thiserror-1 (= 1.0.69-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-utf8parse (= 0.2.1-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-hyperfine (1.19.0-1)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 1370
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-hyperfine/hyperfine_1.19.0-1+b3_amd64.deb
+Size: 516768
+MD5sum: 9506e373e7156b8a7b0615a46ff27e25
+SHA1: da161e50451cad198e44de115be93ad85e0f54f5
+SHA256: 7e3ddb719c3aaea3a2dc635acd5080afaacecf4258ff585d16d8c53c315fef11
+SHA512: 4c71f1d6ea5a2d20ce4db5779608037850721ebc89229a7f734696c9d2c327c8aa0f67b92231fdce9e71b4d6fca84f187da2d501e7a6162e2e33cced0db48859
+Homepage: https://github.com/sharkdp/hyperfine
+Description: Command-line benchmarking tool
+ Developed in Rust, hyperfine provides the following features:
+  * Statistical analysis across multiple runs.
+  * Support for arbitrary shell commands.
+  * Constant feedback about the benchmark progress and current estimates.
+  * Warmup runs can be executed before the actual benchmark.
+  * Cache-clearing commands can be set up before each timing run.
+  * Statistical outlier detection to detect interference from other programs and
+ caching effects.
+  * Export results to various formats: CSV, JSON, Markdown, AsciiDoc.
+  * Parameterized benchmarks (e.g. vary the number of threads).
+
+Package: procs
+Architecture: amd64
+Version: 0.14.10-2
+Built-Using: rust-nix (= 0.29.0-2), rust-option-ext (= 0.2.0-1), rust-procfs (= 0.17.0-2), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-adler (= 1.0.2-2), rust-aho-corasick (= 1.1.3-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-arrayvec (= 0.7.6-1), rust-async-stream (= 0.3.4-1), rust-base64 (= 0.22.1-1), rust-bitflags (= 2.8.0-1), rust-byte-unit (= 5.1.4-1), rust-byteorder (= 1.5.0-1), rust-bytes (= 1.9.0-1), rust-cfg-if (= 1.0.0-1), rust-chrono (= 0.4.39-2), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-complete (= 4.5.40-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-console (= 0.15.10-1), rust-crc32fast (= 1.4.2-1), rust-crossbeam-channel (= 0.5.15-1), rust-crossbeam-utils (= 0.8.19-1), rust-crossterm (= 0.27.0-5), rust-deranged (= 0.3.11-1), rust-directories (= 5.0.1-1), rust-dirs (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-dockworker (= 0.7.0-1), rust-downcast (= 0.11.0-1), rust-either (= 1.13.0-1), rust-equivalent (= 1.0.1-1), rust-errno (= 0.3.8-1), rust-filetime (= 0.2.24-1), rust-flate2 (= 1.1.0-1), rust-fnv (= 1.0.7-1), rust-form-urlencoded (= 1.2.1-1), rust-fragile (= 2.0.0-1), rust-futures (= 0.3.31-2), rust-futures-channel (= 0.3.31-1), rust-futures-core (= 0.3.31-1), rust-futures-io (= 0.3.31-1), rust-futures-sink (= 0.3.31-1), rust-futures-task (= 0.3.31-3), rust-futures-util (= 0.3.31-1), rust-getch (= 0.3.1-1), rust-hashbrown (= 0.14.5-5), rust-hex (= 0.4.3-2), rust-home (= 0.5.9-1), rust-http-0.2 (= 0.2.11-1), rust-http-body-0.4 (= 0.4.6-1), rust-httparse (= 1.8.0-1), rust-httpdate (= 1.0.2-1), rust-hyper-0.14 (= 0.14.32-2), rust-hyperlocal (= 0.8.0-1), rust-iana-time-zone (= 0.1.63-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-indexmap (= 2.7.0-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-lock-api (= 0.4.12-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-miniz-oxide (= 0.7.1-2), rust-minus (= 5.6.1-1), rust-mio (= 1.0.2-3), rust-mockall (= 0.13.0-1), rust-nix (= 0.29.0-2), rust-num-conv (= 0.1.0-1), rust-num-threads (= 0.1.7-1), rust-num-traits (= 0.2.19-2), rust-once-cell (= 1.20.2-1), rust-option-ext (= 0.2.0-1), rust-pager (= 0.16.1-2), rust-parking-lot (= 0.12.3-1), rust-parking-lot-core (= 0.9.10-1), rust-percent-encoding (= 2.3.1-1), rust-pin-project (= 1.1.3-1), rust-pin-project-lite (= 0.2.13-1), rust-pin-utils (= 0.1.0-1), rust-powerfmt (= 0.2.0-1), rust-predicates (= 3.1.0-1), rust-predicates-core (= 1.0.6-1), rust-predicates-tree (= 1.0.7-1), rust-procfs (= 0.17.0-2), rust-procfs-core (= 0.17.0-1), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rust-decimal (= 1.36.0-2), rust-rustix (= 0.38.37-4), rust-ryu (= 1.0.19-1), rust-scopeguard (= 1.2.0-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-serde-spanned (= 0.6.7-1), rust-signal-hook (= 0.3.17-1), rust-signal-hook-mio (= 0.2.4-2), rust-signal-hook-registry (= 1.4.0-1), rust-simplelog (= 0.12.2-1), rust-slab (= 0.4.9-1), rust-smallvec (= 1.13.2-1), rust-socket2 (= 0.5.8-1), rust-strsim-0.10 (= 0.10.0-4), rust-tar (= 0.4.43-4), rust-termbg (= 0.6.2-1), rust-termcolor (= 1.4.1-1), rust-termios (= 0.3.3-1), rust-termtree (= 0.4.1-1), rust-textwrap (= 0.16.1-1), rust-thiserror-1 (= 1.0.69-1), rust-time (= 0.3.37-1), rust-time-core (= 0.1.2-1), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-tokio (= 1.43.1-1), rust-tokio-stream (= 0.1.16-1), rust-tokio-util (= 0.7.10-1), rust-toml (= 0.8.19-1), rust-toml-datetime (= 0.6.8-1), rust-toml-edit (= 0.22.22-1), rust-tower-service (= 0.3.3-1), rust-tracing (= 0.1.40-1), rust-tracing-core (= 0.1.32-1), rust-try-lock (= 0.2.5-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-unicode-width (= 0.2.0-1), rust-unicode-width-0.1 (= 0.1.14-2), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-utf8-width (= 0.1.5-1), rust-utf8parse (= 0.2.1-1), rust-uzers (= 0.12.1-2), rust-want (= 0.3.0-1), rust-which (= 6.0.3-2), rust-winnow (= 0.6.26-1), rust-xattr (= 1.3.1-1), rustc (= 1.85.0+dfsg3-1)
+Priority: optional
+Section: utils
+Source: rust-procs
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 5542
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Recommends: less
+Filename: pool/extra/r/rust-procs/procs_0.14.10-2_amd64.deb
+Size: 1589416
+MD5sum: 7dfe95b95eaaa3aa2ae88a81bacbe853
+SHA1: f60f0fa8a2788778ad54914364cbe80db15e20a4
+SHA256: 79ac26f4d090e49dd9b2588512effe2d623b66d6af9eb5d4312a90f2294ea3a8
+SHA512: 5f31f451b8d61d444f773bcfdba88bae9d42bb601151d90efe0b178a560b1b2c71719d9e020c31809086a11faca1ddaecafa09345216613efe42c50505db45d5
+Homepage: https://github.com/dalance/procs
+Description: modern replacement for ps
+ procs lists processes and their stats, like ps but in a more
+ human-readable way.
+ .
+ It displays additional information like TCP/UDP ports being
+ listened on by the process, its read/write throughput and the
+ name of the Docker container in which it is running, if any.
+ .
+ It supports colorized output, automatic theme detection based
+ on terminal background, multi-column keyword search, paging,
+ watch mode and tree view. The output can be customized using
+ a configuration file.
+ .
+ Processes can be filtered by command, user or PID and the
+ filters can be combined using logical operators.
+
+Package: sd
+Architecture: amd64
+Version: 1.0.0-3+b6
+Built-Using: rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-sd (1.0.0-3)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 2490
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-sd/sd_1.0.0-3+b6_amd64.deb
+Size: 748248
+MD5sum: f6f0c3f8c4e98556bd380d4a89679e4f
+SHA1: 3774031c8d4bbc45759dd7aadf640d991f73879d
+SHA256: 653b22b05d91a1b9e1504d6a9dd7ab19cd79c986e617be3246d06e450fa70992
+SHA512: c36ae6a192821bdc6288ccda41b6d84aaf8e4f30291d8a4c563f7456725fa2e3848b3de26c27b34a8b4735e13d0ec2d0ee1b880fa175932c379aaa4b11b3a32f
+Homepage: https://github.com/chmln/sd
+Description: intuitive find and replace CLI
+ sd uses Python and JavaScript style regex syntax, without the quirks
+ of sed and awk. While sed can do many things, sd focuses on doing
+ one thing and doing it well, has common-sense defaults and a focus
+ on daily use. It's also faster.
+ .
+  - Find and replace expressions are separate, unlike sed:
+   sd before after
+   sed s/before/after/g
+  - Modify files in-place:
+   sd before after file.txt
+   sed -i'' 's/before/after/g' file.txt
+  - String-literal mode
+  - Named or unnamed catch groups
+X-Cargo-Built-Using: rust-aho-corasick (= 1.1.3-1), rust-ansi-term (= 0.12.1-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-bitflags (= 2.8.0-1), rust-cfg-if (= 1.0.0-1), rust-clap-builder (= 4.5.23-1), rust-clap (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-crossbeam-deque (= 0.8.5-1), rust-crossbeam-epoch (= 0.9.18-1), rust-crossbeam-utils (= 0.8.19-1), rust-either (= 1.13.0-1), rust-fastrand (= 2.1.1-1), rust-getrandom (= 0.2.15-1), rust-is-terminal (= 0.4.13-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-memchr (= 2.7.4-1), rust-memmap2 (= 0.9.5-1), rust-once-cell (= 1.20.2-1), rust-rayon-core (= 1.12.1-1), rust-rayon (= 1.10.0-1), rust-regex-automata (= 0.4.9-2), rust-regex (= 1.11.1-2), rust-regex-syntax (= 0.8.5-1), rust-rustix (= 0.38.37-1), rust-strsim-0.10 (= 0.10.0-4), rust-tempfile (= 3.15.0-1), rust-terminal-size (= 0.4.1-2), rust-thiserror (= 2.0.11-1), rust-unescape (= 0.1.0-1), rust-utf8parse (= 0.2.1-1), rustc (= 1.85.0+dfsg3-1)
+
+Package: tealdeer
+Architecture: amd64
+Version: 1.7.2-1+deb13u1
+Built-Using: rust-rustls-pki-types (= 1.11.0-2), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-adler (= 1.0.2-2), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-app-dirs2 (= 2.5.2-1), rust-base64 (= 0.22.1-1), rust-bitflags (= 2.8.0-1), rust-bumpalo (= 3.16.0-1), rust-bytes (= 1.9.0-1), rust-cfg-if (= 1.0.0-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-colorchoice (= 1.0.0-1), rust-crc32fast (= 1.4.2-1), rust-equivalent (= 1.0.1-1), rust-errno (= 0.3.8-1), rust-flate2 (= 1.1.0-1), rust-fnv (= 1.0.7-1), rust-foreign-types-0.3 (= 0.3.2-2), rust-foreign-types-shared-0.1 (= 0.1.1-2), rust-form-urlencoded (= 1.2.1-1), rust-futures-channel (= 0.3.31-1), rust-futures-core (= 0.3.31-1), rust-futures-io (= 0.3.31-1), rust-futures-sink (= 0.3.31-1), rust-futures-task (= 0.3.31-3), rust-futures-util (= 0.3.31-1), rust-hashbrown (= 0.14.5-5), rust-http (= 1.2.0-1), rust-http-body (= 1.0.1-1), rust-http-body-util (= 0.1.2-1), rust-httparse (= 1.8.0-1), rust-hyper (= 1.5.2-1), rust-hyper-tls (= 0.6.0-1), rust-hyper-util (= 0.1.10-1), rust-idna (= 1.0.3-2), rust-idna-adapter (= 1.1.0-1), rust-idna-mapping (= 1.0.0-1), rust-indexmap (= 2.7.0-1), rust-ipnet (= 2.11.0-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-lockfree-object-pool (= 0.1.6-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-mime (= 0.3.17-1), rust-miniz-oxide (= 0.7.1-2), rust-mio (= 1.0.2-3), rust-native-tls (= 0.2.13-1), rust-once-cell (= 1.20.2-1), rust-openssl (= 0.10.72-1), rust-openssl-probe (= 0.1.2-1), rust-openssl-sys (= 0.9.107-1), rust-pager (= 0.16.1-2), rust-percent-encoding (= 2.3.1-1), rust-pin-project-lite (= 0.2.13-1), rust-pin-utils (= 0.1.0-1), rust-reqwest (= 0.12.15-1), rust-rustix (= 0.38.37-4), rust-rustls-pemfile (= 2.2.0-3), rust-rustls-pki-types (= 1.11.0-2), rust-ryu (= 1.0.19-1), rust-same-file (= 1.0.6-1), rust-serde (= 1.0.217-1), rust-serde-spanned (= 0.6.7-1), rust-serde-urlencoded (= 0.7.1-1), rust-simd-adler32 (= 0.3.7-1), rust-slab (= 0.4.9-1), rust-smallvec (= 1.13.2-1), rust-socket2 (= 0.5.8-1), rust-sync-wrapper (= 1.0.2-1), rust-terminal-size (= 0.4.1-2), rust-tinyvec (= 1.6.0-2), rust-tinyvec-macros (= 0.1.0-1), rust-tokio (= 1.43.1-1), rust-tokio-native-tls (= 0.3.1-2), rust-toml (= 0.8.19-1), rust-toml-datetime (= 0.6.8-1), rust-toml-edit (= 0.22.22-1), rust-tower (= 0.5.2-2), rust-tower-layer (= 0.3.3-1), rust-tower-service (= 0.3.3-1), rust-tracing (= 0.1.40-1), rust-tracing-core (= 0.1.32-1), rust-try-lock (= 0.2.5-1), rust-unicode-bidi (= 0.3.17-1), rust-unicode-joining-type (= 1.0.0-1), rust-unicode-normalization (= 0.1.24-1), rust-url (= 2.5.4-3), rust-utf8-iter (= 1.0.4-1), rust-utf8parse (= 0.2.1-1), rust-walkdir (= 2.5.0-1), rust-want (= 0.3.0-1), rust-winnow (= 0.6.26-1), rust-xdg (= 2.5.2-3), rust-yansi (= 1.0.1-1), rust-zip (= 2.5.0-1), rust-zopfli (= 0.8.1-1), rustc (= 1.85.0+dfsg3-1)
+Priority: optional
+Section: utils
+Source: rust-tealdeer
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 2695
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.2), libssl3t64 (>= 3.0.0)
+Filename: pool/extra/r/rust-tealdeer/tealdeer_1.7.2-1+deb13u1_amd64.deb
+Size: 966940
+MD5sum: 1064da8fc31b8ade8bb48e03cacd8aa9
+SHA1: 52885d6cf35ee6b694a330b19bbc1e959067650c
+SHA256: 13671362ac69922f55009099d8364b73d6fc4e4d4f51b0b27a615804aaff4024
+SHA512: 15be87fbba97b5247432c7260d9a1b809809faec5f4a01ff6bc425bbed44beb01376459ba256339971957310c5cd7fac21389ea11c951735910b6619ccc77a04
+Homepage: https://github.com/tealdeer-rs/tealdeer/
+Description: simplified, example based and community-driven man pages
+ tealdeer is a very fast CLI implementation of tldr, the collaborative
+ cheatsheets of console commands.
+ .
+ The executable is named tldr.
+
+Package: tokei
+Architecture: amd64
+Version: 12.1.2-6+b1
+Built-Using: rust-ahash (= 0.8.11-9), rust-option-ext (= 0.2.0-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-ahash (= 0.8.11-9), rust-aho-corasick (= 1.1.3-1), rust-allocator-api2 (= 0.2.16-2), rust-ansi-term (= 0.12.1-1), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-arrayvec (= 0.7.6-1), rust-atty (= 0.2.14-2), rust-bitflags (= 2.8.0-1), rust-bitflags-1 (= 1.3.2-7), rust-bstr (= 1.11.3-1), rust-byteorder (= 1.5.0-1), rust-cfg-if (= 1.0.0-1), rust-clap-2 (= 2.34.0-6), rust-colorchoice (= 1.0.0-1), rust-crossbeam-channel (= 0.5.15-1), rust-crossbeam-deque (= 0.8.5-1), rust-crossbeam-epoch (= 0.9.18-1), rust-crossbeam-utils (= 0.8.19-1), rust-dashmap (= 6.1.0-1), rust-dirs (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-either (= 1.13.0-1), rust-encoding-rs (= 0.8.35-1), rust-encoding-rs-io (= 0.1.7-1), rust-env-filter (= 0.1.3-1), rust-env-logger (= 0.11.6-1), rust-globset (= 0.4.15-1), rust-grep-matcher (= 0.1.7-1), rust-grep-searcher (= 0.1.14-1), rust-hashbrown (= 0.14.5-5), rust-humantime (= 2.1.0-2), rust-ignore (= 0.4.23-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-linux-raw-sys (= 0.4.14-1), rust-lock-api (= 0.4.12-1), rust-log (= 0.4.26-1), rust-memchr (= 2.7.4-1), rust-memmap2 (= 0.9.5-1), rust-num-format (= 0.4.0-4), rust-once-cell (= 1.20.2-1), rust-option-ext (= 0.2.0-1), rust-parking-lot (= 0.12.3-1), rust-parking-lot-core (= 0.9.10-1), rust-rayon (= 1.10.0-1), rust-rayon-core (= 1.12.1-1), rust-regex (= 1.11.1-2), rust-regex-automata (= 0.4.9-2), rust-regex-syntax (= 0.8.5-1), rust-rustix (= 0.38.37-1), rust-ryu (= 1.0.19-1), rust-same-file (= 1.0.6-1), rust-scopeguard (= 1.2.0-1), rust-serde (= 1.0.217-1), rust-serde-json (= 1.0.139-1), rust-smallvec (= 1.13.2-1), rust-smawk (= 0.3.2-1), rust-strsim (= 0.11.1-1), rust-terminal-size (= 0.4.1-2), rust-textwrap (= 0.16.1-1), rust-toml-0.5 (= 0.5.11-4), rust-unicode-linebreak (= 0.1.4-2), rust-unicode-width-0.1 (= 0.1.14-2), rust-utf8parse (= 0.2.1-1), rust-vec-map (= 0.8.1-2), rust-walkdir (= 2.5.0-1), rust-zerocopy (= 0.7.34-1), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-tokei (12.1.2-6)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 4159
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-tokei/tokei_12.1.2-6+b1_amd64.deb
+Size: 1173232
+MD5sum: 0b1c99573856fb8c80b1ec629d5e2575
+SHA1: 43c528791e7ec239ef22f02aac0f2207dd6a6778
+SHA256: 2daab456bb9cff63f6561430e788b3f914d65f68987616592f613cc238d1b697
+SHA512: dd7365254f87f7c16513129b49b3f2c96cccfcd02e5332d0711e0d98564109678978ed669feffd9c8709a9fa40c30fecb9468a6a3a1acd3dc7a6d3c124c06904
+Homepage: https://tokei.rs
+Description: display statistics about your code
+ Tokei will show the number of files, total lines within those files
+ and code, comments, and blanks grouped by language.
+ .
+  - Very fast, able to count millions of code in seconds.
+  - Accurate, correctly handles multi-line comments, nested comments
+ and not counting comments that are in strings.
+  - Handles a huge range of over 150 languages and their various
+ extensions.
+  - Can output in multiple formats (CBOR, JSON, YAML).
+  - Cross-platform.
+  - Is also a library that's easy to integrate.
+  - Comes with and without color, with support for NO_COLOR.
+
+Package: zoxide
+Architecture: amd64
+Version: 0.9.7-1+b1
+Built-Using: rust-nix (= 0.29.0-2), rust-option-ext (= 0.2.0-1), rustc (= 1.85.0+dfsg3-1)
+Static-Built-Using: rust-aliasable (= 0.1.3-3), rust-anstream (= 0.6.15-1), rust-anstyle (= 1.0.8-1), rust-anstyle-parse (= 0.2.1-1), rust-anstyle-query (= 1.0.0-1), rust-anyhow (= 1.0.95-1), rust-bincode (= 1.3.3-1), rust-bitflags (= 2.8.0-1), rust-cfg-if (= 1.0.0-1), rust-clap (= 4.5.23-1), rust-clap-builder (= 4.5.23-1), rust-clap-lex (= 0.7.4-1), rust-color-print (= 0.3.7-1), rust-colorchoice (= 1.0.0-1), rust-dirs (= 5.0.1-1), rust-dirs-sys (= 0.4.1-1), rust-dunce (= 1.0.5-1), rust-fastrand (= 2.1.1-1), rust-glob (= 0.3.2-1), rust-itoa (= 1.0.14-1), rust-libc (= 0.2.169-1), rust-nix (= 0.29.0-2), rust-option-ext (= 0.2.0-1), rust-ouroboros (= 0.15.6-1), rust-rinja (= 0.3.5-2), rust-serde (= 1.0.217-1), rust-strsim-0.10 (= 0.10.0-4), rust-utf8parse (= 0.2.1-1), rustc (= 1.85.0+dfsg3-1)
+Multi-Arch: allowed
+Priority: optional
+Section: utils
+Source: rust-zoxide (0.9.7-1)
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Installed-Size: 1166
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/extra/r/rust-zoxide/zoxide_0.9.7-1+b1_amd64.deb
+Size: 424452
+MD5sum: 74e784fbf54305256fb21dcebc7c8c26
+SHA1: c30401283a34b61f707a12f69a809d75d355c1dd
+SHA256: 598f2bd9f44afd39d804afbb1aa254fbb5ef638c1ac2de015e8e1e8d6486cbd8
+SHA512: 4e9fce72a2fa841137dde436c2dcc6caed131e7548ce68ecf275d98abc665ec76d0358bdaa6a0c8b9dba6f84f60f3c82c02f1dce0d071b808a93d3b787075ab7
+Homepage: https://github.com/ajeetdsouza/zoxide
+Description: Smarter cd command for your terminal
+ This package contains the following binaries built from the Rust crate
+ "zoxide":
+  - zoxide
+
+Package: smartmontools
+Architecture: amd64
+Version: 7.4-3
+Priority: optional
+Section: utils
+Maintainer: Dmitry Smirnov <onlyjob@debian.org>
+Installed-Size: 2369
+Depends: debianutils (>= 2.2), sysvinit-utils (>= 3.05-4~), libc6 (>= 2.38), libcap-ng0 (>= 0.7.9), libgcc-s1 (>= 3.0), libselinux1 (>= 3.1~), libstdc++6 (>= 11), libsystemd0
+Suggests: gsmartcontrol, smart-notifier, mailx | mailutils, curl | wget | lynx, gpg
+Conflicts: smartsuite, ucsc-smartsuite
+Breaks: smart-notifier (<= 0.28-8)
+Filename: pool/extra/s/smartmontools/smartmontools_7.4-3_amd64.deb
+Size: 647680
+MD5sum: 5f119ed192512e5fae85264e04214473
+SHA1: 787ad498bf55b0873d03c9ffb7a95ce70c0598f9
+SHA256: 99996d0c8d821409b490c7bb896584336d733abe232160cc81ac89d9f7ed39d1
+SHA512: 4e1f2a0fe79ca6983d88e99e73e7779efd6ab221a90d852924871af8e07eea85447a61a6ab5f69c9868f5802f160bd78cb685dc88231bb5cd7492083e08da60f
+Homepage: https://www.smartmontools.org/
+Description: control and monitor storage systems using S.M.A.R.T.
+ The smartmontools package contains two utility programs (smartctl and smartd)
+ to control and monitor storage systems using the Self-Monitoring, Analysis and
+ Reporting Technology System (S.M.A.R.T.) built into most modern ATA and SCSI
+ hard disks. It is derived from the smartsuite package, and includes support
+ for ATA/ATAPI-5 disks. It should run on any modern Linux system.
+
+Package: speedtest-cli
+Architecture: all
+Version: 2.1.3-3
+Priority: optional
+Section: utils
+Maintainer: Jonathan Carter <jcc@debian.org>
+Installed-Size: 102
+Depends: python3:any, ca-certificates
+Filename: pool/extra/s/speedtest-cli/speedtest-cli_2.1.3-3_all.deb
+Size: 23820
+MD5sum: a5a5553428aa5683ba407be19fe45979
+SHA1: a801d48f064c345f4766b943cb7d0d496842fd9c
+SHA256: b633b7eea782464c1febac5476d14f79b37b391ea1a043d2fa61a37af86d7872
+SHA512: 0ce02224f8c01843c458c878d8d4f5fc17febf5d96eca7a7cdfb7f6ab9d7a4fac8bd913eb6018a70f0d41bd51ffa3391c48be17db488e33ba8dd6c88af3b3a0b
+Homepage: https://github.com/sivel/speedtest-cli/
+Description: Command line interface for testing internet bandwidth using speedtest.net
+ Speedtest.net is a webservice that allows you to test your broadband
+ connection by downloading a file from one of many Speedtest.net
+ servers from around the world.
+ .
+ This utility allows you to use the Speedtest.net service from the
+ command line.
+ .
+ Note: This tool accesses speedtest.net over http, while the web-based client
+ uses websockets. This tool has shown to become increasingly inacurate with
+ high-speed connections. For more information, see the readme on:
+ https://github.com/sivel/speedtest-cli
+
+Package: tree
+Architecture: amd64
+Version: 2.2.1-1
+Priority: optional
+Section: utils
+Maintainer: Florian Ernst <florian@debian.org>
+Installed-Size: 129
+Depends: libc6 (>= 2.38)
+Filename: pool/extra/t/tree/tree_2.2.1-1_amd64.deb
+Size: 59392
+MD5sum: 4b402685144f0c911899c95206f9ffd2
+SHA1: a7eaf5d692bec67430e4337b307dcb067dfab138
+SHA256: 123f5e15790fee551c52f56bb930e3eadd77f74af0819c8bec243e26521e98f5
+SHA512: 90e15775f4bb017ae7f9699e14fc9fab44e01a27cb03f6874c05fd1e961a203a60011d631cdd78536bc0f58071884e5c16659c9c4a1f781246c6681b30fb18c0
+Homepage: http://oldmanprogrammer.net/source.php?dir=projects/tree
+Description: displays an indented directory tree, in color
+ Tree is a recursive directory listing command that produces a depth indented
+ listing of files, which is colorized ala dircolors if the LS_COLORS environment
+ variable is set and output is to tty.
+
+Package: trippy
+Architecture: amd64
+Version: 0.12.2+dfsg-1
+Multi-Arch: allowed
+Priority: optional
+Section: net
+Maintainer: Blair Noctis <ncts@debian.org>
+Installed-Size: 6890
+Depends: libcap2-bin, libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Filename: pool/extra/t/trippy/trippy_0.12.2+dfsg-1_amd64.deb
+Size: 2232732
+MD5sum: 994b51c5ac7e16e8430e8f9d67b7f7ba
+SHA1: 83976bf28fcb89dc4b8107f4de664b51403d09a6
+SHA256: 803fa9df2cd6f82906d642b8ad008695f0f72db06a497495b2b92c568d759389
+SHA512: 6933d97520249a1e458d4041dee3bc24fae3b4c7fddf757f828e605d8d760fde5b690c57d15dc148cd36f47463a6df43267c4005b92d37ac95fea5552b519d61
+Homepage: https://github.com/fujiapple852/trippy
+Description: TUI network diagnostic tool
+ traceroute and ping in one, with a nice TUI, a chart, and a map
+ .
+  * Multiple protocols: ICMP/UDP/TCP, IPv4/v6
+  * Customizable tracing options:
+  ** Packet size, payload pattern
+  ** Start and max TTL
+  ** Min/max round duration
+  ** Source & destination port (TDP & UDP)
+  ** Source address and interface
+  ** And more
+  * classic, paris and dublin ECMP strategies
+  * RFC4884 ICMP Multi-Part Messages
+  * Unprivileged mode
+  * NAT detection
+  * Highly customizable TUI
+  * GeoIP from mmdb
+  * Generate tracing reports in JSON, CSV, tabular; flows, dot
+  * Capability aware
+ .
+ The installed binary is named trip.
+
+Package: vnstat
+Architecture: amd64
+Version: 2.13-1
+Priority: optional
+Section: net
+Maintainer: Christian Göttsche <cgzones@googlemail.com>
+Installed-Size: 345
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: adduser, libc6 (>= 2.34), libsqlite3-0 (>= 3.7.6.1)
+Suggests: vnstati
+Filename: pool/extra/v/vnstat/vnstat_2.13-1_amd64.deb
+Size: 124488
+MD5sum: 72325a9249f341380d539775e5548236
+SHA1: 65f223817984502803ddf70a00dc0941c1243a13
+SHA256: 3b0f1812102508ce5e503a3f5d2ea9548b5d543e26ef2e3cc6474cc4ea6d2e52
+SHA512: a896005976fb78035e732de992a28dbfc7fb6417d0926d39a6d404377ab43dade0ac7df6cb3d1e3cc3c07c4f424ae8fab46a1d036fee4557b8ea4ef1d10e7daa
+Homepage: https://humdi.net/vnstat/
+Description: console-based network traffic monitor
+ vnStat is a network traffic monitor for Linux. It keeps a log of
+ daily network traffic for the selected interface(s). vnStat is not
+ a packet sniffer. The traffic information is analyzed from the /proc
+ filesystem, so vnStat can be used without root permissions.
+
+Package: yq
+Architecture: all
+Version: 3.4.3-2
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 98
+Depends: jq, python3-argcomplete, python3-tomlkit, python3-xmltodict, python3-yaml, python3:any
+Filename: pool/extra/y/yq/yq_3.4.3-2_all.deb
+Size: 29832
+MD5sum: 4539fce25f2141bfba5bf988a73fc498
+SHA1: 7b01c6beb501eede3c165675b22d5667aa2befdb
+SHA256: fc4f0c724cbd7237402ed1ba899d30e36b2f7a1f617fa1b33d1a9ecb9b10ad12
+SHA512: a809185d2a680636b6f1c6a1c666105978c4fadab12eff2e0131b95cc625d8c10e862307980677e882a96d209c2a435333125a05539c17d1b98fdffe675fd3ce
+Homepage: https://github.com/kislyuk/yq
+Description: Command-line YAML processor - jq wrapper for YAML documents
+ yq transcodes YAML documents to JSON and passes them to jq. The
+ package also includes xq, which transcodes XML to JSON using
+ xmltodict and pipes it to jq, and tomlq, which uses the toml library
+ to transcode TOML to JSON, then pipes it to jq
+

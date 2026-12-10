@@ -1,0 +1,171 @@
+Package: asciinema
+Architecture: all
+Version: 2.4.0-1
+Priority: optional
+Section: utils
+Maintainer: gustavo panizzo <gfa@zumbi.com.ar>
+Installed-Size: 185
+Depends: python3:any, python3-pkg-resources
+Filename: pool/extra/a/asciinema/asciinema_2.4.0-1_all.deb
+Size: 74388
+MD5sum: 5f114800c3a737a13ef6822958a155de
+SHA1: 42d4ad172955a86680e68b40043c79adf3d8cdc4
+SHA256: 7f069e3dcf93c41c13835aa2423a220688c95a91ac0a972c4335dad3c43afb8e
+SHA512: 094eb39cc48f3ee7c89dabebd89a7ad44fc2ecc102fd0880ba5331dcf5027a18ec8021861c92d1f3674a17976cdc90b857a0e3e08f6261e3a45f42e691b9f3fe
+Homepage: https://asciinema.org
+Description: Record and share your terminal sessions, the right way
+ Forget screen recording apps and blurry video. Enjoy a lightweight,
+ purely text based approach to terminal recording.
+ .
+ This package provides a command line recorder for asciinema.org service
+ or other instance of asciinema server.
+
+Package: glances
+Architecture: all
+Version: 4.3.1+dfsg-1
+Priority: optional
+Section: utils
+Maintainer: Daniel Echeverri <epsilon@debian.org>
+Installed-Size: 1847
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: adduser, sysvinit-utils (>= 3.05-4~), python3-orjson, python3-fastapi, python3-defusedxml, python3-packaging, python3-psutil (>= 2.0.0), python3:any
+Recommends: lm-sensors, python3-docker, python3-influxdb, python3-matplotlib, python3-netifaces, python3-pysnmp4, python3-pystache, python-fastapi, python3-uvicorn, python3-jinja2
+Suggests: glances-doc, python3-pynvml, python3-paho-mqtt
+Filename: pool/extra/g/glances/glances_4.3.1+dfsg-1_all.deb
+Size: 343200
+MD5sum: 09347360f4459a4a1b6ada3a81d53970
+SHA1: 4b8b78142b121b6b88c52ae261223a233dd6996a
+SHA256: 1e9962adc51351147c4d399056eb2b919bd9ec9ff16d69864a3fd0c062f38435
+SHA512: e63ae4852090812d5ead2f9b3fe566859873dd0088ff65bb32f56f88fa802c3c9b14661a0bc8df457a58376fc3cefbe8ab9c6a9a02a51209c289dde9ca7e1aac
+Homepage: https://github.com/nicolargo/glances
+Description: Curses-based monitoring tool
+ Glances is a curses-based monitoring tool for GNU/Linux or BSD OS.
+ Glances uses the PsUtil library to get information from your system.
+ .
+ It monitors CPU, load, memory, network bandwidth, disk I/O, disk use, process.
+
+Package: httpie
+Architecture: all
+Version: 3.2.4-3
+Priority: optional
+Section: web
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 404
+Depends: python3-charset-normalizer, python3-defusedxml, python3-multidict, python3-pip, python3-pygments, python3-requests (>= 2.5.2), python3-requests-toolbelt, python3-rich, python3:any, python3-socks
+Filename: pool/extra/h/httpie/httpie_3.2.4-3_all.deb
+Size: 101996
+MD5sum: 5f3cdbe1aaffa8d59567aaeb6e7c1dc0
+SHA1: 9e02e689137c3cc4bd3a2d58ae581f978bb582b3
+SHA256: a54e254d2de3e953935d89ecc766d82b5c934c9b4b7d8d478fd6a0ce92f616fc
+SHA512: 6b6a523753d7d85b07982c3118d1e8b2d862c71909b04ee6728a71dde132abf40df9182a8c372cb20440f394a5893a7900a42c31d1023e382dab3fd068f7be68
+Homepage: https://httpie.io
+Description: CLI, cURL-like tool for humans
+ HTTPie is a CLI HTTP utility that makes CLI interaction with HTTP-based
+ services as human-friendly as possible.
+ .
+ HTTPie does so by providing an http command that allows for issuing
+ arbitrary HTTP requests using a simple and natural syntax and
+ displaying colorized responses.
+
+Package: inxi
+Architecture: all
+Version: 3.3.38-1-1
+Multi-Arch: foreign
+Priority: optional
+Section: misc
+Maintainer: Unit 193 <unit193@debian.org>
+Installed-Size: 1662
+Depends: pciutils, procps, perl:any
+Recommends: bind9-dnsutils, dmidecode, file, iproute2 | net-tools, kmod, lm-sensors, mesa-utils, sudo | doas, tree, usbutils, x11-utils, x11-xserver-utils
+Suggests: libxml-dumper-perl, wget | curl | libhttp-tiny-perl
+Filename: pool/extra/i/inxi/inxi_3.3.38-1-1_all.deb
+Size: 622660
+MD5sum: 8e1cbf89f6a789c204039edded15bcfb
+SHA1: fcbf3c815bf090359ca694c5b0331b04ec7ff80d
+SHA256: cb64fd7d430eea519eab0c46effd52f08ae2a54c5183d85094bd31a1d2d93dca
+SHA512: f71518c7dd10fd809fa446bd24634b63eb889bc40df4df211e9f91f524c499316683e14524a1cfd28ad8bff51f71eabb38603c67085ab0e4776505678e432a78
+Homepage: https://smxi.org/docs/inxi.htm
+Description: full featured system information script
+ Inxi is a system information script that can display various things about
+ your hardware and software to users in an IRC chatroom or support forum.
+ It runs with the /exec command in most IRC clients.
+
+Package: ranger
+Architecture: all
+Version: 1.9.4-2
+Priority: optional
+Section: utils
+Maintainer: Vern Sun <s5unty@gmail.com>
+Installed-Size: 1151
+Depends: sensible-utils, python3:any
+Recommends: file, less, python3-chardet, w3m-img
+Suggests: atool, caca-utils, elinks | elinks-lite | lynx | w3m, highlight | python3-pygments, mediainfo | exiftool, poppler-utils | mupdf-tools, sudo, unoconv
+Filename: pool/extra/r/ranger/ranger_1.9.4-2_all.deb
+Size: 237600
+MD5sum: 461caa9960cd8ecb159850ed80891e09
+SHA1: 0c4086bda2d61e4e63578d293fcc0f3f00f57bb3
+SHA256: 2676871600fa1385157c2c62d534890e3abf2feea4e92ab7969d9666e2b91ccc
+SHA512: f43d5552d59a2359eb973b0515788ef72afd60129912cb08681bc8a037cfabad997256d22d7702b4c0545e30f5ced34e03085be920e907f3067501e08406ad90
+Homepage: https://ranger.github.io
+Description: Console File Manager with VI Key Bindings
+ Ranger is a console file manager with VI key bindings.  It provides a
+ minimalistic and nice curses interface with a view on the directory hierarchy.
+ It ships with "rifle", a file launcher that is good at automatically finding
+ out which program to use for what file type.
+ .
+ Design Goals
+  * An easily maintainable file manager in a high level language
+  * A quick way to switch directories and browse the file system
+  * Keep it small but useful, do one thing and do it well
+  * Console based, with smooth integration into the unix shell
+
+Package: speedtest-cli
+Architecture: all
+Version: 2.1.3-3
+Priority: optional
+Section: utils
+Maintainer: Jonathan Carter <jcc@debian.org>
+Installed-Size: 102
+Depends: python3:any, ca-certificates
+Filename: pool/extra/s/speedtest-cli/speedtest-cli_2.1.3-3_all.deb
+Size: 23820
+MD5sum: a5a5553428aa5683ba407be19fe45979
+SHA1: a801d48f064c345f4766b943cb7d0d496842fd9c
+SHA256: b633b7eea782464c1febac5476d14f79b37b391ea1a043d2fa61a37af86d7872
+SHA512: 0ce02224f8c01843c458c878d8d4f5fc17febf5d96eca7a7cdfb7f6ab9d7a4fac8bd913eb6018a70f0d41bd51ffa3391c48be17db488e33ba8dd6c88af3b3a0b
+Homepage: https://github.com/sivel/speedtest-cli/
+Description: Command line interface for testing internet bandwidth using speedtest.net
+ Speedtest.net is a webservice that allows you to test your broadband
+ connection by downloading a file from one of many Speedtest.net
+ servers from around the world.
+ .
+ This utility allows you to use the Speedtest.net service from the
+ command line.
+ .
+ Note: This tool accesses speedtest.net over http, while the web-based client
+ uses websockets. This tool has shown to become increasingly inacurate with
+ high-speed connections. For more information, see the readme on:
+ https://github.com/sivel/speedtest-cli
+
+Package: yq
+Architecture: all
+Version: 3.4.3-2
+Multi-Arch: foreign
+Priority: optional
+Section: utils
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 98
+Depends: jq, python3-argcomplete, python3-tomlkit, python3-xmltodict, python3-yaml, python3:any
+Filename: pool/extra/y/yq/yq_3.4.3-2_all.deb
+Size: 29832
+MD5sum: 4539fce25f2141bfba5bf988a73fc498
+SHA1: 7b01c6beb501eede3c165675b22d5667aa2befdb
+SHA256: fc4f0c724cbd7237402ed1ba899d30e36b2f7a1f617fa1b33d1a9ecb9b10ad12
+SHA512: a809185d2a680636b6f1c6a1c666105978c4fadab12eff2e0131b95cc625d8c10e862307980677e882a96d209c2a435333125a05539c17d1b98fdffe675fd3ce
+Homepage: https://github.com/kislyuk/yq
+Description: Command-line YAML processor - jq wrapper for YAML documents
+ yq transcodes YAML documents to JSON and passes them to jq. The
+ package also includes xq, which transcodes XML to JSON using
+ xmltodict and pipes it to jq, and tomlq, which uses the toml library
+ to transcode TOML to JSON, then pipes it to jq
+

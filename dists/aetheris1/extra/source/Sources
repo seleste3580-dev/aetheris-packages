@@ -1,0 +1,1535 @@
+Package: aria2
+Format: 3.0 (quilt)
+Binary: aria2, libaria2-0, libaria2-0-dev
+Architecture: any
+Version: 1.37.0+debian-3
+Maintainer: Patrick Ruckstuhl <patrick@ch.tario.org>
+Uploaders: Kartik Mistry <kartik@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libc-ares-dev, libgnutls28-dev, libsqlite3-dev, libssh2-1-dev, libxml2-dev, pkgconf, python3-sphinx, zlib1g-dev | libz-dev
+Testsuite: autopkgtest
+Testsuite-Triggers: python3
+Homepage: https://aria2.github.io/
+Vcs-Browser: https://salsa.debian.org/debian/aria2
+Vcs-Git: https://salsa.debian.org/debian/aria2.git
+Directory: pool/extra/a/aria2
+Package-List:
+ aria2 deb net optional arch=any
+ libaria2-0 deb libs optional arch=any
+ libaria2-0-dev deb libdevel optional arch=any
+Files:
+ 0544abe5c1f810ba0e9decba40c44a8b 2177 aria2_1.37.0+debian-3.dsc
+ abffbd940917c1baa2bbb40b64915063 2565007 aria2_1.37.0+debian.orig.tar.gz
+ 1ae7d87de077bedbbcb180484a2c5edf 7120 aria2_1.37.0+debian-3.debian.tar.xz
+Checksums-Sha1:
+ fbca40ff1350a44bb66dff43e1b81492f0c0301f 2177 aria2_1.37.0+debian-3.dsc
+ 4e416eb36f692ba9fc294e072b485e3da0d7a735 2565007 aria2_1.37.0+debian.orig.tar.gz
+ 5f7a84a64415fee995dcd9ab5f1217663159ce2d 7120 aria2_1.37.0+debian-3.debian.tar.xz
+Checksums-Sha256:
+ 058540c13dc8497e3de250f60d98903d0f958d27d3dc7f8048b27f1639328f1f 2177 aria2_1.37.0+debian-3.dsc
+ 8e9b711c87d4defca05ec39377d2da37cace9c3f0cfad9c4e2e40105c1fce347 2565007 aria2_1.37.0+debian.orig.tar.gz
+ 57a1ae26374a3ff1dea82deb6ddf225ade3362616bb10ccb7162386ac759e663 7120 aria2_1.37.0+debian-3.debian.tar.xz
+Checksums-Sha512:
+ 7efb4e779f4bc1fdea1ed6e375bf9421c47dcb225b5ef318399c22972cc54b060fc467b57e4f7b6bb8614ea97b9811aaf317648bf86b15bc92bcb283e20102cf 2177 aria2_1.37.0+debian-3.dsc
+ ba2c732ea35721f1fdee33ba120daab3e5b4a67498c40ade20000cabc3ac131f78c8eb94c56851a7a4e07a6fa32178a54412630684e3efb02e96ce7202c7a9a3 2565007 aria2_1.37.0+debian.orig.tar.gz
+ 772e399ca4061968c6c96f69c69e1a57cdd7e52caa97c8f94cc210e2cf7c1f3d26d19b28114b7927ed0d7f98119fcba17b8fb59868c8cb4c29934d114315c766 7120 aria2_1.37.0+debian-3.debian.tar.xz
+
+Package: asciinema
+Format: 3.0 (quilt)
+Binary: asciinema
+Architecture: all
+Version: 2.4.0-1
+Maintainer: gustavo panizzo <gfa@zumbi.com.ar>
+Uploaders: Josue Ortega <josue@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), python3-setuptools, pybuild-plugin-pyproject, python3-all, dh-python, python3-pytest
+Homepage: https://asciinema.org
+Vcs-Browser: https://salsa.debian.org/debian/asciinema
+Vcs-Git: https://salsa.debian.org/debian/asciinema.git
+Directory: pool/extra/a/asciinema
+Package-List:
+ asciinema deb utils optional arch=all
+Files:
+ 80ce40e46fa9e9e350b1e52da1c365db 1369 asciinema_2.4.0-1.dsc
+ 7b1ac51ab75025bf28a5c85d2fc74749 158706 asciinema_2.4.0.orig.tar.gz
+ ce4213796cf9fd59bf37706778d66aa0 5136 asciinema_2.4.0-1.debian.tar.xz
+Checksums-Sha1:
+ 373cd89f5c1ecde0e1d3f2296b5083048fb7f3f9 1369 asciinema_2.4.0-1.dsc
+ d0adcd1aac8d978b7873b99b6a572c77844ddf84 158706 asciinema_2.4.0.orig.tar.gz
+ 3db5281f46ac271c1f24a52d746d091a2a87807a 5136 asciinema_2.4.0-1.debian.tar.xz
+Checksums-Sha256:
+ a11d4fce3e185747d54d9232dc94cc1a132b66b9e08d3e8b564418083b8b9976 1369 asciinema_2.4.0-1.dsc
+ 2db4fd159a4fedf7717fade88f47d58916f71f0452a0fcf5e6e893c723acfa78 158706 asciinema_2.4.0.orig.tar.gz
+ a077e53b969ca8cf1fc5cbdad854ab96eacb51283ebd38d48693bc6524c9a0bc 5136 asciinema_2.4.0-1.debian.tar.xz
+Checksums-Sha512:
+ d34a134964ac762ab05b562998b3f22b35738ed264ceef0ce0618d4f3a07c4875aadb25e2a9c0306e107c066b1fed2a2c96d690f52ab8b6b2eaf752b4797d962 1369 asciinema_2.4.0-1.dsc
+ 0d52ee6eca9448354348eabc6ff8622e38f213ef5b120d9e0b6f2e3c8105d14fe10b066bce340076cad540e91448946cec1caeed7b6d927d74d79fda5714811e 158706 asciinema_2.4.0.orig.tar.gz
+ b558335e24e3c0b3e04261f323335d1ae9914493f8b2f664b99de3718a61c53839afd121f11ad6f62631f46702944a50c750fd80ee8422d83ccfcffb25ac52ca 5136 asciinema_2.4.0-1.debian.tar.xz
+
+Package: bmon
+Format: 3.0 (quilt)
+Binary: bmon
+Architecture: any
+Version: 1:4.0-10
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), libconfuse-dev, libnl-3-dev [linux-any], libnl-route-3-dev [linux-any], libncurses5-dev, librrd-dev [linux-any kfreebsd-any], pkg-config
+Homepage: http://www.infradead.org/~tgr/bmon/
+Directory: pool/extra/b/bmon
+Package-List:
+ bmon deb net optional arch=any
+Files:
+ abe6d24d2570740b561295fa73108d55 1810 bmon_4.0-10.dsc
+ 676d9845adc29599a9123e060221f1f0 51856 bmon_4.0.orig.tar.xz
+ df3e387e2362bebae424aa147c87c0f4 4576 bmon_4.0-10.debian.tar.xz
+Checksums-Sha1:
+ 11092f06264155ee726b02af169baf7b1bbe8c9b 1810 bmon_4.0-10.dsc
+ 4dfe30bcc2c85ee2f43d1f863d7580e301e81473 51856 bmon_4.0.orig.tar.xz
+ 08d87d4e647270370cfcdc816b3f0ecb62484f50 4576 bmon_4.0-10.debian.tar.xz
+Checksums-Sha256:
+ 248357c10f2212c2d829cb1426fbe5bd05b32523df8665f3ff3a7e4c0040125a 1810 bmon_4.0-10.dsc
+ 2775524050091409d3805394786b0e5b8a41e71276a123b27186409b99bad957 51856 bmon_4.0.orig.tar.xz
+ 9978fa54e15f35dd1ac2e77c61a415fc4f6be34f7c536eaeeb5c69f763db0178 4576 bmon_4.0-10.debian.tar.xz
+Checksums-Sha512:
+ 2433ec53bf514fed2a1c0c73cdd663056164c8fc39a55263d356a13c87514bae408d6ee20fc041960a23e7c1d47972a018e7ee83a7a6eb1d22c06ab58807e97d 1810 bmon_4.0-10.dsc
+ 910d2b62021f1fc44e4ed99ee5eba95816e2f76076aac5bf5d87da908da3e21c57af7033cfc95bd8df8b480d58e79d218b0489bf6e685518e098e113278194ea 51856 bmon_4.0.orig.tar.xz
+ e7b2ff7e3c64f8fdb8d1d7b84c4dfd6b36d0f24818a5bcd23f84c75fe2e238b8b1b1da1e759c60b0ab9740108ecbdecaaa64cd6b11ef03b7c14a9e17a535beba 4576 bmon_4.0-10.debian.tar.xz
+
+Package: cmatrix
+Format: 3.0 (quilt)
+Binary: cmatrix, cmatrix-xfont
+Architecture: any all
+Version: 2.0-6
+Maintainer: Guilherme de Paula Xavier Segundo <guilherme.lnx@gmail.com>
+Standards-Version: 4.6.2
+Build-Depends: console-setup-linux, debhelper-compat (= 13), kbd, libncurses-dev
+Testsuite: autopkgtest
+Homepage: https://github.com/abishekvashok/cmatrix
+Vcs-Browser: https://salsa.debian.org/debian/cmatrix
+Vcs-Git: https://salsa.debian.org/debian/cmatrix.git
+Directory: pool/extra/c/cmatrix
+Package-List:
+ cmatrix deb misc optional arch=any
+ cmatrix-xfont deb x11 optional arch=all
+Files:
+ b985f65d104b48a9189516376daa01f2 1956 cmatrix_2.0-6.dsc
+ c2aee6d44c4d46df6f16dca2a3dc18ad 205640 cmatrix_2.0.orig.tar.gz
+ 30920bb179d3af522ea9eb66447df0d5 22076 cmatrix_2.0-6.debian.tar.xz
+Checksums-Sha1:
+ 009dab436d9b52c70a674ab9c1f6d630d7c2b157 1956 cmatrix_2.0-6.dsc
+ ff7f2a43d6be567480431bc00ded943a33c03b44 205640 cmatrix_2.0.orig.tar.gz
+ b7626fa0e14837ec090ec96a57fcd8c10e00e9df 22076 cmatrix_2.0-6.debian.tar.xz
+Checksums-Sha256:
+ 093e745095f1928bb7285b50a1fa757a24426dca8746f1ed7640861d5fb8670b 1956 cmatrix_2.0-6.dsc
+ ad93ba39acd383696ab6a9ebbed1259ecf2d3cf9f49d6b97038c66f80749e99a 205640 cmatrix_2.0.orig.tar.gz
+ 7ebcf276fc909e36bd2905dd59e4fb197ae64709cb65e5b0a1fa23848306ce68 22076 cmatrix_2.0-6.debian.tar.xz
+Checksums-Sha512:
+ 2637be976704f4f3e84cda4016c14b957a7aa9c0cea8b894d54fe88bf64cece9fcdb5fa86114537c9f88514fc3a6ca401177a068da547df040b19104896e8bd0 1956 cmatrix_2.0-6.dsc
+ 1aeecd8e8abb6f87fc54f88a8c25478f69d42d450af782e73c0fca7f051669a415c0505ca61c904f960b46bbddf98cfb3dd1f9b18917b0b39e95d8c899889530 205640 cmatrix_2.0.orig.tar.gz
+ d69c525e5da19a715ff7d7c5495f43271130b494f801a829b6dc0f8dd2aa4a7499c29c36a448073d6d22798c615e9523fb3c8db81c24abbdea169155ca172ea3 22076 cmatrix_2.0-6.debian.tar.xz
+
+Package: duf
+Format: 3.0 (quilt)
+Binary: duf
+Architecture: any
+Version: 0.8.1-2
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Uploaders: Francisco Vilmar Cardoso Ruviaro <vilmar@debian.org>
+Standards-Version: 4.6.0
+Build-Depends: debhelper-compat (= 13), dh-golang, golang-any, golang-github-iglou-eu-go-wildcard-dev, golang-github-jedib0t-go-pretty-dev, golang-github-mattn-go-runewidth-dev, golang-github-muesli-termenv-dev, golang-golang-x-crypto-dev, golang-golang-x-sys-dev
+Testsuite: autopkgtest, autopkgtest-pkg-go
+Homepage: https://github.com/muesli/duf
+Vcs-Browser: https://salsa.debian.org/go-team/packages/duf
+Vcs-Git: https://salsa.debian.org/go-team/packages/duf.git
+Directory: pool/extra/d/duf
+Package-List:
+ duf deb utils optional arch=any
+Files:
+ 467324ec3638f293205327b143299cdc 2201 duf_0.8.1-2.dsc
+ ddc25b4b6c4278de7e0056ddfabc3c46 138214 duf_0.8.1.orig.tar.gz
+ def4105786f56eee479e8867606c095e 3332 duf_0.8.1-2.debian.tar.xz
+Checksums-Sha1:
+ d5f865213106368bb2c5690b2cec1a25a192f2b6 2201 duf_0.8.1-2.dsc
+ bf3c8c8cc0d0bd1b78d2a0b8ffd8efd3fd3192a3 138214 duf_0.8.1.orig.tar.gz
+ 66f783a78bfdd7d09cbd5c3a444432ce159afe36 3332 duf_0.8.1-2.debian.tar.xz
+Checksums-Sha256:
+ c58106508c674778f56d3e8e1e6c416eb0f1b85175b1fb9c1345470f656f2271 2201 duf_0.8.1-2.dsc
+ ebc3880540b25186ace220c09af859f867251f4ecaef435525a141d98d71a27a 138214 duf_0.8.1.orig.tar.gz
+ b2437e4f7180f37171d6de696fd8187a777ba68ee2059426752268acf396582e 3332 duf_0.8.1-2.debian.tar.xz
+Checksums-Sha512:
+ b82aafc56e73ae4750c06a2725f39be229304c51d7720d8bc5743cd124ef6905221b3cba6e0d7813cfba5f99a692d2ba0ae8394240ed1020f6579494c721ef7d 2201 duf_0.8.1-2.dsc
+ 598318cd90e8a27bdc448cb84682f3846baa02bab0f527a26de42b8b3efd3ba258a76b6f7a74a41405e20b23ccff92db1b6ef7d3412fc8261942a8ccde4241dc 138214 duf_0.8.1.orig.tar.gz
+ d9408b36e6d706d8b5032f841a0f6aa4a29ab839adc0de74b35c6fc85c102a123b0c0880fe261bd7e12e1568df1d27cf747b690cc52af3cd2d6ddb514ffbb151 3332 duf_0.8.1-2.debian.tar.xz
+Go-Import-Path: github.com/muesli/duf
+
+Package: entr
+Format: 3.0 (quilt)
+Binary: entr
+Architecture: any
+Version: 5.7-1
+Maintainer: Otto Kekäläinen <otto@debian.org>
+Uploaders:  Otto Kekäläinen <otto@debian.org>,
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libbsd-dev, pkgconf
+Testsuite: autopkgtest
+Testsuite-Triggers: file, gawk, git, procps, tmux, vim
+Homepage: https://eradman.com/entrproject/
+Vcs-Browser: https://salsa.debian.org/debian/entr
+Vcs-Git: https://salsa.debian.org/debian/entr.git
+Directory: pool/extra/e/entr
+Package-List:
+ entr deb misc optional arch=any
+Files:
+ d86261b52f729b512556303230eb8d5c 2140 entr_5.7-1.dsc
+ 1d4beec1b5d3a5be0d34975a6cd948cc 23587 entr_5.7.orig.tar.gz
+ 962ee5ede20f7ac5f0674585eeb70f2d 833 entr_5.7.orig.tar.gz.asc
+ 1165259ee6f982660217f56a2bfd08d1 15248 entr_5.7-1.debian.tar.xz
+Checksums-Sha1:
+ 000fb508ee3c8f6709b9bee639c3409f518099ba 2140 entr_5.7-1.dsc
+ 5cec542ab82fd892605a484fdceba968ec5b7b4f 23587 entr_5.7.orig.tar.gz
+ 15be1a0e36b179109f708450aeb9a643ac6f3e72 833 entr_5.7.orig.tar.gz.asc
+ c8fd3f4edad91e855fb70405d555788d6eb1116f 15248 entr_5.7-1.debian.tar.xz
+Checksums-Sha256:
+ 262f24ff0aa2ef9da6d40118294c404074c93753998db692b852b978dddf6a98 2140 entr_5.7-1.dsc
+ 90c5d943820c70cef37eb41a382a6ea4f5dd7fd95efef13b2b5520d320f5d067 23587 entr_5.7.orig.tar.gz
+ b331b5652cbd6c944f3f99db618b9e1f6928c5db998920d1072be65c416ddcef 833 entr_5.7.orig.tar.gz.asc
+ 974e2a01c23493b399cd9c02f734ab5ccc5ba33182e98018ae08670e36335bc4 15248 entr_5.7-1.debian.tar.xz
+Checksums-Sha512:
+ 44ce85e1f052220b68d617a406d9b3872ff86f654f722b22dbebc9234acf1b410e97d3d5ad2d23b8fab853fb8f6c335c0262b8bbd194058f410aed4d4d95b889 2140 entr_5.7-1.dsc
+ a267fdc3a9aeb84823e14167a7aed32d682d200e72409f896e95aea3cb22e5185e1ee1c49726435d66953baae6444d49111e0c6a0af66895bdef0fccd3320446 23587 entr_5.7.orig.tar.gz
+ b9469436b6fae9d48564829c2a14ed7678e597726d086d6614e648b78abf1d8ee2d4a1e3bef5e8573b7f6c51e7f92408b80464f073444ab22158e63f8245824c 833 entr_5.7.orig.tar.gz.asc
+ 545fbdbbfe389b50ec8faa70083eebc18490ddde7bb0d3248a41867aaab5a17c65d8aa10689feeb0d95048ce67794dbc6a248dcb90b7726d0d23977335f713b6 15248 entr_5.7-1.debian.tar.xz
+
+Package: figlet
+Format: 3.0 (quilt)
+Binary: figlet
+Architecture: any
+Version: 2.2.5-3
+Maintainer: Carlos Laviola <claviola@debian.org>
+Uploaders: Jonathan McCrohan <jmccrohan@gmail.com>
+Standards-Version: 4.0.0
+Build-Depends: debhelper (>= 9)
+Testsuite: autopkgtest
+Homepage: http://www.figlet.org/
+Vcs-Browser: https://anonscm.debian.org/git/collab-maint/figlet.git
+Vcs-Git: https://anonscm.debian.org/git/collab-maint/figlet.git
+Directory: pool/extra/f/figlet
+Package-List:
+ figlet deb text optional arch=any
+Files:
+ a9a9c4b8689e83019d94cfa3e003769d 1922 figlet_2.2.5-3.dsc
+ d88cb33a14f1469fff975d021ae2858e 233201 figlet_2.2.5.orig.tar.gz
+ 71a8e26bd9a6764b31f611105237fdcb 8740 figlet_2.2.5-3.debian.tar.xz
+Checksums-Sha1:
+ ac34cee55230f452e04b0632c8c8a762a1ceec4b 1922 figlet_2.2.5-3.dsc
+ dda696958c161bd71d6590152c94c4f705415727 233201 figlet_2.2.5.orig.tar.gz
+ 02363f7d9e0f1cb1b5bbca34ca2b6827bf9e2497 8740 figlet_2.2.5-3.debian.tar.xz
+Checksums-Sha256:
+ f19663ee2437cac166f0d3c4c9bf0d33f0149a6e8f06d6ae80014fd4030bdc81 1922 figlet_2.2.5-3.dsc
+ bf88c40fd0f077dab2712f54f8d39ac952e4e9f2e1882f1195be9e5e4257417d 233201 figlet_2.2.5.orig.tar.gz
+ 38fe48441d93a8c379c73be792d9395f3e6a45c4841783832c7d4f068545e6fb 8740 figlet_2.2.5-3.debian.tar.xz
+Checksums-Sha512:
+ d9221a222c453cd221929587dd7b49e508da6c14e584b15d0970168a8b2d3cbc9578d885d93d9d714cb96cd1abb7ab6c076a856a7fad537cd2af6d2c715a4a86 1922 figlet_2.2.5-3.dsc
+ bb9610fd89a51dd3e65c485653fe1292f47dbca7cb9a05af4ce317f5d776bb346ae455aec07fc37c290f6658639920fd7c431c1135a0f4d456a21c0bd25f99fb 233201 figlet_2.2.5.orig.tar.gz
+ 55c0a0a9ce7b34e79594b1d401e1f9f2d3891b6d3badeebfdbef9d72ec2bd7bc2a8d438296ab06c2bf193668a72874daf4e1ab68dfc7ac7405b1c33a98389548 8740 figlet_2.2.5-3.debian.tar.xz
+
+Package: fzf
+Format: 3.0 (quilt)
+Binary: fzf
+Architecture: any
+Version: 0.60.3-1
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Uploaders: Mo Zhou <lumin@debian.org>, Jai Flack <jflack@disroot.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-exec, dh-golang, golang-github-charlievieth-fastwalk-dev, golang-github-gdamore-tcell.v2-dev, golang-github-junegunn-go-shellwords-dev, golang-github-mattn-go-isatty-dev, golang-github-rivo-uniseg-dev, golang-go, golang-golang-x-sys-dev, golang-golang-x-term-dev
+Testsuite: autopkgtest-pkg-go
+Homepage: https://github.com/junegunn/fzf
+Vcs-Browser: https://salsa.debian.org/go-team/packages/fzf
+Vcs-Git: https://salsa.debian.org/go-team/packages/fzf.git
+Directory: pool/extra/f/fzf
+Package-List:
+ fzf deb utils optional arch=any
+Files:
+ 4df4463abc88c170b7c62bfd1c22031c 2248 fzf_0.60.3-1.dsc
+ 65d614a1514a079ec93e94342e5bec5e 328951 fzf_0.60.3.orig.tar.gz
+ e2df3e94bc5f47b9905b791276cc1507 4864 fzf_0.60.3-1.debian.tar.xz
+Checksums-Sha1:
+ eb5f6a09e6daae0fe838ff14e3ef0ff5e5af1392 2248 fzf_0.60.3-1.dsc
+ 0fe912ff8c051ef896a39572656151f98f254d2f 328951 fzf_0.60.3.orig.tar.gz
+ d2e1fb4c06a656082bf342a44dfb20bac7eefac4 4864 fzf_0.60.3-1.debian.tar.xz
+Checksums-Sha256:
+ 4f4bbdac23e0fc9e7d0fe3f0a5fbce738134b3b58a9f89a9af9a2bac2e219a70 2248 fzf_0.60.3-1.dsc
+ bdef337774050c26c6c4a6f38bc4ccb0901450854cd7f667cb3a330166a9ada5 328951 fzf_0.60.3.orig.tar.gz
+ 5480a5af7f45975b0533843b27a60de039d3b436b82acedb9ff66399a15a66ca 4864 fzf_0.60.3-1.debian.tar.xz
+Checksums-Sha512:
+ 9de4a66ecfb1b54c2cc3a39b4405f797fd8f525c06f40018e2e2f8cc3a5f070eb1aa5e32ccdf378fecb6b6c50e5b2ed6a3ecce626144de719e2545892aae6575 2248 fzf_0.60.3-1.dsc
+ da34038bd9df735ba43ed834e593188b7242a46f9c7f9e1b5a7818f030eb97a6052c2a0a8161bccf1dbb918c4f891ac29d232c2bcb55f73f2c1dd1e86367463b 328951 fzf_0.60.3.orig.tar.gz
+ c425f7c295140dc0de1f061e2660b8661f772c876e3970af713645e6b34c8ecfeed4c8af04df6a71aa45aa0f2d13b15c6e9c00101615683ddc07a63af53a813d 4864 fzf_0.60.3-1.debian.tar.xz
+Go-Import-Path: github.com/junegunn/fzf
+
+Package: gdu
+Format: 3.0 (quilt)
+Binary: gdu
+Architecture: any
+Version: 5.25.0-1
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Uploaders: Daniel Milde <daniel@milde.cz>,
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), dh-golang, golang-github-fatih-color-dev, golang-github-gdamore-tcell.v2-dev (>= 2.6.0), golang-github-maruel-natural-dev, golang-github-mattn-go-isatty-dev, golang-github-pbnjay-memory-dev, golang-github-rivo-tview-dev (>= 0.0~git20230530.8bd761d), golang-github-sirupsen-logrus-dev, golang-github-spf13-cobra-dev, golang-github-stretchr-testify-dev, golang-go, golang-gopkg-yaml.v3-dev
+Testsuite: autopkgtest, autopkgtest-pkg-go
+Homepage: https://github.com/dundee/gdu
+Vcs-Browser: https://salsa.debian.org/go-team/packages/gdu
+Vcs-Git: https://salsa.debian.org/go-team/packages/gdu.git
+Directory: pool/extra/g/gdu
+Package-List:
+ gdu deb admin optional arch=any
+Files:
+ f76065d47bc85d1fe31301a730530437 2351 gdu_5.25.0-1.dsc
+ 2b6354d7646e0466f48931eee103988e 61990 gdu_5.25.0.orig.tar.gz
+ 3619f077cb91e3175cb157f42ae02ce0 6696 gdu_5.25.0-1.debian.tar.xz
+Checksums-Sha1:
+ 10dd1582c0746082430a3ddbf3b9747d28575edf 2351 gdu_5.25.0-1.dsc
+ 097067d9fab2b7a5e197e5749c242661e27b52e1 61990 gdu_5.25.0.orig.tar.gz
+ 652dc4eb8bc5619ed9728d08ccf449dafb84f54b 6696 gdu_5.25.0-1.debian.tar.xz
+Checksums-Sha256:
+ b3ed8f4df83366a06f413fa7883e59b01610a1bf6cadefdd45c9763d6bca3843 2351 gdu_5.25.0-1.dsc
+ 83fe876d953b4f2f7a856552e758aae4aa0cd9569dcf1aded61bdc834b834275 61990 gdu_5.25.0.orig.tar.gz
+ dd381d7ca3cc2f7ad63fb7ad16584cbc8bbeaf23addc45d759db9d7ebf3e2c24 6696 gdu_5.25.0-1.debian.tar.xz
+Checksums-Sha512:
+ 7945ecba76093b3279179df815081a251dbcc530057884fee8a1c5c7e200887603e861957319f092e00737257ae2ef5efc43ebf88f8109362ed293c8faa7017f 2351 gdu_5.25.0-1.dsc
+ 25d20304e9bfd805e0991e49b663666216d93865b91be84ef58a3b0c2ef44ed35fc59aa5a5ac15d31aea40cad3e2a920037d1a8ca75a889582ece7cff174c9dd 61990 gdu_5.25.0.orig.tar.gz
+ d36c9ac2d3b569adbf7230b06f9c6476fb054ef4c2faeaf60750ab84562141ae7e0a3befdc87a453abbb5660291a8c30c5fdf74f0b85e6636133c9cf459b8204 6696 gdu_5.25.0-1.debian.tar.xz
+Go-Import-Path: github.com/dundee/gdu/v5
+
+Package: git-delta
+Format: 3.0 (quilt)
+Binary: git-delta
+Architecture: any
+Version: 0.18.2-4
+Maintainer: Jonas Smedegaard <dr@jones.dk>
+Standards-Version: 4.7.0
+Build-Depends: cmark-gfm <!nodoc>, debhelper-compat (= 13), dh-sequence-bash-completion, dh-sequence-rust, git <!nocheck>, help2man <!nodoc>, librust-ansi-colours-1+default-dev, librust-ansi-term-0.12+default-dev, librust-anstyle-parse-0.2+default-dev, librust-anyhow-1+default-dev, librust-bat-0.25+minimal-application-dev, librust-bat-0.25+paging-dev, librust-bat-0.25+regex-onig-dev, librust-bitflags-2+default-dev, librust-box-drawing-0.1+default-dev, librust-bytelines-2-dev, librust-chrono-0.4+default-dev, librust-chrono-humanize-0.2+default-dev, librust-clap-4+default-dev, librust-clap-4+derive-dev, librust-clap-4+error-context-dev, librust-clap-4+help-dev, librust-clap-4+usage-dev, librust-clap-complete-4+default-dev, librust-console-0.15+default-dev, librust-ctrlc-3+default-dev, librust-dirs-5+default-dev, librust-git2-0.20-dev, librust-grep-cli-0.1+default-dev, librust-insta-1+colors-dev, librust-insta-1+default-dev, librust-insta-1+filters-dev, librust-itertools-0.13+default-dev, librust-lazy-static-1+default-dev, librust-palette-0.7+default-dev, librust-pathdiff-0.2+default-dev, librust-regex-1+default-dev, librust-rstest-dev (<< 0.21), librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-shell-words-1+default-dev, librust-smol-str-0.2+default-dev, librust-syntect-5+default-dev, librust-sysinfo-0.30-dev, librust-unicode-segmentation-1+default-dev, librust-unicode-width-0.1+default-dev, librust-xdg-2+default-dev
+Homepage: https://dandavison.github.io/delta/
+Vcs-Browser: https://salsa.debian.org/debian/git-delta
+Vcs-Git: https://salsa.debian.org/debian/git-delta.git
+Directory: pool/extra/g/git-delta
+Package-List:
+ git-delta deb vcs optional arch=any
+Files:
+ 62bb1cb7cd0df1cfdc82d1cc575be670 3384 git-delta_0.18.2-4.dsc
+ 6a89082f16446903edfe025d430d96dc 531261 git-delta_0.18.2.orig.tar.gz
+ 43267089686efd85a59402a19b81b465 9480 git-delta_0.18.2-4.debian.tar.xz
+Checksums-Sha1:
+ 811fa43228787eaa1d55b48c6f61fde4412cbf68 3384 git-delta_0.18.2-4.dsc
+ 77faf9614aed577038e761b133893447231fa7b7 531261 git-delta_0.18.2.orig.tar.gz
+ 96040ce021b4aeaa87e70e1b1785a949ba7d9186 9480 git-delta_0.18.2-4.debian.tar.xz
+Checksums-Sha256:
+ 013f8f4e415e7abc1d875f26f3f08f9382244cd9d8e68e0132464d16c9beb95c 3384 git-delta_0.18.2-4.dsc
+ 64717c3b3335b44a252b8e99713e080cbf7944308b96252bc175317b10004f02 531261 git-delta_0.18.2.orig.tar.gz
+ 4c43b135076b8e22434f041cb2497b2fdf325539e3ebbb8170a9a0f2790df569 9480 git-delta_0.18.2-4.debian.tar.xz
+Checksums-Sha512:
+ f999f43d7a46559e08c1e41e0ecb059906a2cbffd6fb769f10d0be66da1bca429838aea812049e5769f3e049849f9fb19a57a7b76e696d9606d7f5c2a7a23dfa 3384 git-delta_0.18.2-4.dsc
+ c096e22e07945f004f4ef8e805d6dfe45ae53a2e9bcb46736f9764d76fcfa556ce1622157ab66021b8fa36a1e322f80fee217e7f3d9d3489ec4df1f8fc61ca67 531261 git-delta_0.18.2.orig.tar.gz
+ ca9b5e93db3d9098694b4d0df3a111686eafe591093d3a510748b9f2f5cd650875b4e657f47296e360ed152057f165f7bcf604cd3a25ba6a95f9ee2fcafe88ff 9480 git-delta_0.18.2-4.debian.tar.xz
+
+Package: glances
+Format: 3.0 (quilt)
+Binary: glances, glances-doc
+Architecture: all
+Version: 4.3.1+dfsg-1
+Maintainer: Daniel Echeverri <epsilon@debian.org>
+Uploaders: Sebastien Badia <sbadia@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-psutil, python3-setuptools, python3-sphinx, python3-defusedxml, python3-sphinx-rtd-theme, python3-ujson, python3-orjson, pybuild-plugin-pyproject
+Testsuite: autopkgtest
+Testsuite-Triggers: curl
+Homepage: https://github.com/nicolargo/glances
+Vcs-Browser: https://salsa.debian.org/debian/glances
+Vcs-Git: https://salsa.debian.org/debian/glances.git
+Directory: pool/extra/g/glances
+Package-List:
+ glances deb utils optional arch=all
+ glances-doc deb doc optional arch=all
+Files:
+ e2a1c8ebdac5050bea07cbccec9e96e6 2213 glances_4.3.1+dfsg-1.dsc
+ 97dfd7f9fb51ec193912e4317e803733 6714591 glances_4.3.1+dfsg.orig.tar.gz
+ 420de331f8583280439b4cd948d945ae 13164 glances_4.3.1+dfsg-1.debian.tar.xz
+Checksums-Sha1:
+ f15873dc9d9397d68a3a47ae4c7567eb5ec0df0e 2213 glances_4.3.1+dfsg-1.dsc
+ d6d3ea6369ece4d3e15b6ec1d6619dd606fc006b 6714591 glances_4.3.1+dfsg.orig.tar.gz
+ 2ab54d0ce27e866f1ff4fa99d95b26397cc4840f 13164 glances_4.3.1+dfsg-1.debian.tar.xz
+Checksums-Sha256:
+ 68123ba1d8f70c9cb9a6e99dc37d2cc0122124ed9a3469df50ed431b6a409bd2 2213 glances_4.3.1+dfsg-1.dsc
+ 76aecf88d2e95e18a2a13ccad82ed1538b1301f155239e4044ea3ee2ce9c7dfd 6714591 glances_4.3.1+dfsg.orig.tar.gz
+ af667e294aad74cf7274a1c57462b13dacde77d172543c87d14677db2d0ac3fb 13164 glances_4.3.1+dfsg-1.debian.tar.xz
+Checksums-Sha512:
+ 19357fee7d0d45116325532ae6c306a0c4dd9e809e889d4d52685040c703f9ca777c55f12da4dabd5a6b40b476a37abd3e6b220cd25a9fa35cdbbab9b689e286 2213 glances_4.3.1+dfsg-1.dsc
+ 8cf2452e0f3daa318eb4ded1418193fc5e6e23b28b3b7e47efa6ee6b0408e249c42c186f4974b325856367f4efee47d8b6fae174cf16b984551b7433362b8c18 6714591 glances_4.3.1+dfsg.orig.tar.gz
+ 9964f49449174dd57b3102ebc2bdb641ba39f107c5c4137573f3507354e3578e88b2226cee5780fefca92851dc69c360da10b932def4e36d85d793362b4fd055 13164 glances_4.3.1+dfsg-1.debian.tar.xz
+
+Package: httpie
+Format: 3.0 (quilt)
+Binary: httpie
+Architecture: all
+Version: 3.2.4-3
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Bartosz Fenski <fenio@debian.org>, Arthur Diniz <arthurbdiniz@gmail.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, python3-setuptools, python3-pygments, python3-requests (>= 2.5.2), python3-charset-normalizer, python3-all
+Homepage: https://httpie.io
+Vcs-Browser: https://salsa.debian.org/python-team/packages/httpie
+Vcs-Git: https://salsa.debian.org/python-team/packages/httpie.git
+Directory: pool/extra/h/httpie
+Package-List:
+ httpie deb web optional arch=all
+Files:
+ c2d9e19fefe040fde5ff5fe88988c80a 2068 httpie_3.2.4-3.dsc
+ 37a855dae5f45ce0a4a1cdacc60c861e 1279875 httpie_3.2.4.orig.tar.gz
+ 78c9cbe64ae234704ba5e80d61358951 7536 httpie_3.2.4-3.debian.tar.xz
+Checksums-Sha1:
+ 32bd08bcf774644fa3ee3290d9d02f9134f6431c 2068 httpie_3.2.4-3.dsc
+ 7798939df8d888152bde99975bf2d9f82c5d1d11 1279875 httpie_3.2.4.orig.tar.gz
+ 79ae7f2aec2819b8026416dfe2c5446d0f42099b 7536 httpie_3.2.4-3.debian.tar.xz
+Checksums-Sha256:
+ 3fe5c7f8a8cafc450227093530f897c75096fffa6b435235fb192e4b7f9a6f6b 2068 httpie_3.2.4-3.dsc
+ b185cd8d81325f97c773582e50f1c5e047c2d8575b53d676469c9daf2a52f341 1279875 httpie_3.2.4.orig.tar.gz
+ cdb1aff0fcca4c0dca969da2691387e9d13de2d9a6a90bed6d7c38540392ed34 7536 httpie_3.2.4-3.debian.tar.xz
+Checksums-Sha512:
+ 71becf746b05a3b0baa3964d9da2298801ad089e529815207f385caa89b8a17d9b3db2bbeec2c653b0d2ddc9f19756dccbbea36b97767ccd10b7794f40dace4e 2068 httpie_3.2.4-3.dsc
+ eac0a2a9f1386cf514b9038677d5c231d890b1bd3e1cf243abc06ce12dd84c0b9a52e6d33d70650268fe9a9750dbee5c3e6b8d36b4432b1520cf1b09a37d0e98 1279875 httpie_3.2.4.orig.tar.gz
+ 515c3485efd4e4564c7ab3805c4d2c2371726f3463c2b9b04aaed1a205f1c57951904129bf9cc0f24fcf270c81ad469fce6aaae8613fda3a2823e3be08b0afa8 7536 httpie_3.2.4-3.debian.tar.xz
+
+Package: iftop
+Format: 3.0 (quilt)
+Binary: iftop
+Architecture: any
+Version: 1.0~pre4-9
+Maintainer: Markus Koschany <apo@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), libncurses5-dev, libpcap0.8-dev
+Homepage: http://www.ex-parrot.com/~pdw/iftop/
+Vcs-Browser: https://salsa.debian.org/debian/iftop
+Vcs-Git: https://salsa.debian.org/debian/iftop.git
+Directory: pool/extra/i/iftop
+Package-List:
+ iftop deb net optional arch=any
+Files:
+ 3cf78927aff93092341dfdcad6fddd49 1993 iftop_1.0~pre4-9.dsc
+ 7e6decb4958e8a4890cccac335239f24 204665 iftop_1.0~pre4.orig.tar.gz
+ 833e36282775db6540779171ae947691 8632 iftop_1.0~pre4-9.debian.tar.xz
+Checksums-Sha1:
+ a66a2ba86e738010aea11baca1661876f9f22dc5 1993 iftop_1.0~pre4-9.dsc
+ 7f8e16ea26a0dee37ec9d1cbcef7b27692036572 204665 iftop_1.0~pre4.orig.tar.gz
+ 4a6b52fd9e39ba85fc0d3bf57764a21c5c65139a 8632 iftop_1.0~pre4-9.debian.tar.xz
+Checksums-Sha256:
+ 9e71dd5cbb75789b8fa567f0a5cd4ea7d6256851b73dac2bd7711608bd5e8745 1993 iftop_1.0~pre4-9.dsc
+ f733eeea371a7577f8fe353d86dd88d16f5b2a2e702bd96f5ffb2c197d9b4f97 204665 iftop_1.0~pre4.orig.tar.gz
+ 31dc3d682aa89ada75b9b30df7b57ef179c4ae14074c7f7f694eead1b7a221b6 8632 iftop_1.0~pre4-9.debian.tar.xz
+Checksums-Sha512:
+ be2d954da629b1656d2b4daf119905f27cd335627a50b5e78a98fc362285306528b9e27d1692b634339954c9a0e3ac2704989136d36657e10e50025223b22951 1993 iftop_1.0~pre4-9.dsc
+ abd74e8025bb82fef9ebab4997b1d018201a523d47c0128128ca37797490046538d74758dc4471735c22b890e5bd238ad6b2a30776d465138ede367cdd263d22 204665 iftop_1.0~pre4.orig.tar.gz
+ d387d807b83f8c7cc438fb27884d1fd6bc85aa4c25fce150d9af22db19f2bd9a21491325a3162fd0b686c02a39298180d90c22974560ffd5641e719c2327b549 8632 iftop_1.0~pre4-9.debian.tar.xz
+
+Package: inxi
+Format: 3.0 (quilt)
+Binary: inxi
+Architecture: all
+Version: 3.3.38-1-1
+Maintainer: Unit 193 <unit193@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Testsuite: autopkgtest
+Testsuite-Triggers: libtest-script-perl
+Homepage: https://smxi.org/docs/inxi.htm
+Vcs-Browser: https://git.unit193.net/cgit/users/unit193/inxi.git
+Vcs-Git: https://git.unit193.net/cgit/users/unit193/inxi.git
+Directory: pool/extra/i/inxi
+Package-List:
+ inxi deb misc optional arch=all
+Files:
+ dfd4af267f5c4f3ed2935946bb3ee679 1879 inxi_3.3.38-1-1.dsc
+ 59f7e4bb9b774f3247995746a2925c6d 708107 inxi_3.3.38-1.orig.tar.gz
+ 3bec54828b72371a3076313c6db0824f 5740 inxi_3.3.38-1-1.debian.tar.xz
+Checksums-Sha1:
+ 919e51f5d1aff829fa0a4175e145e7b967efe7b4 1879 inxi_3.3.38-1-1.dsc
+ ad2b5b934bdd9a2e9e48b1d7fccb82204a670336 708107 inxi_3.3.38-1.orig.tar.gz
+ 6a8c82cc100ea5a52a15d551a21e48e191c9c7ee 5740 inxi_3.3.38-1-1.debian.tar.xz
+Checksums-Sha256:
+ fed0149e2d1290fbdd4832b6e1aadd77763f092baada7c6964ffbae991132fb1 1879 inxi_3.3.38-1-1.dsc
+ 9601b5d6287a2508a2e3c2652ce44190636dfe48371dc658e48ffc74af500b1b 708107 inxi_3.3.38-1.orig.tar.gz
+ 1de43a0a78af2888450ed3fe078a821217180f2cbd578683e23ba45aba629d79 5740 inxi_3.3.38-1-1.debian.tar.xz
+Checksums-Sha512:
+ 7ec8dca424b4b532ae7b60d045627f66a801c3580b6838aaba3367b04c7bebc9636eda5651161f4270c884154d9e8211de2120b1f0d9a035d5ded8eb8d0d1866 1879 inxi_3.3.38-1-1.dsc
+ 6a312959c684486d101b9cf5e8ff62789f834121a718497e5c420a9979479487566708c78e28f7b9026b486d7c89824456a6268bbe86c16e567c188ead2b296c 708107 inxi_3.3.38-1.orig.tar.gz
+ b4eed182729d8f17ec059c86fde8f30b6c095bdb00d70a391275f152eca47e5dfd0aa0080cd8fcc30d9899e3c9f1f55f25ba759f784d97da23415859cb3c6530 5740 inxi_3.3.38-1-1.debian.tar.xz
+
+Package: iperf3
+Format: 3.0 (quilt)
+Binary: iperf3, libiperf0, libiperf-dev
+Architecture: any
+Version: 3.18-2+deb13u2
+Maintainer: Roberto Lumbreras <rover@debian.org>
+Standards-Version: 4.7.1
+Build-Depends: debhelper-compat (= 13), libssl-dev, libsctp-dev [linux-any], po-debconf
+Homepage: http://software.es.net/iperf/
+Directory: pool/extra/i/iperf3
+Package-List:
+ iperf3 deb net optional arch=any
+ libiperf-dev deb libdevel optional arch=any
+ libiperf0 deb libs optional arch=any
+Files:
+ bf17d914784008c4e905e1fa6d74c869 1902 iperf3_3.18-2+deb13u2.dsc
+ 585d4392667f1a9ae6c2106fbfb64667 688037 iperf3_3.18.orig.tar.gz
+ 40359893b24c711f3c0419948ce3441a 16152 iperf3_3.18-2+deb13u2.debian.tar.xz
+Checksums-Sha1:
+ bb7360f5e2c567e81b54f0a38a1bcb52c85a6c3c 1902 iperf3_3.18-2+deb13u2.dsc
+ 2684585871c147ff2fd4f683aa079b89396b3078 688037 iperf3_3.18.orig.tar.gz
+ 56bb686f8f90b9ae54b8e40c2109a49c47b2a8b9 16152 iperf3_3.18-2+deb13u2.debian.tar.xz
+Checksums-Sha256:
+ 4b71bdb72c39aab1ebdf13484fcf886e986aef40de0aab352fa7037a5b4708b1 1902 iperf3_3.18-2+deb13u2.dsc
+ c0618175514331e766522500e20c94bfb293b4424eb27d7207fb427b88d20bab 688037 iperf3_3.18.orig.tar.gz
+ e1cfa0e872186f6ca5151ecb4025c665ea31735cb50c4e7486d2fe955d9e8ed5 16152 iperf3_3.18-2+deb13u2.debian.tar.xz
+Checksums-Sha512:
+ 3caf41c185de691844e4fd74b7688c358ec34aefdf9bb03b450ca782aade139e54d260832675f13bc6c299b13d5132e86297b5c17fd2d3d1ca19e8bac1994403 1902 iperf3_3.18-2+deb13u2.dsc
+ a458292c34c29a60cce60eb6be4afd15220d4cf29f225a1c1be9ec8ef86baa85fa4e174e747cacfa5711c6957ad16d448c2d3d4029b6bfd58db9c39269f30caa 688037 iperf3_3.18.orig.tar.gz
+ 82941d846e6ec600c232c13c91293efb432e21d9b1e5b765d09f6e64a03cead3382ef27315cc90ed22d17bbaed79038f27c2d1efc75287eb814f6dd0c678535a 16152 iperf3_3.18-2+deb13u2.debian.tar.xz
+
+Package: lazygit
+Format: 3.0 (quilt)
+Binary: lazygit
+Architecture: any
+Version: 0.50.0+ds1-1
+Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
+Uploaders: Jongmin Kim <jmkim@debian.org>, Ananthu C V <weepingclown@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-golang, golang-any, golang-github-adrg-xdg-dev, golang-github-atotto-clipboard-dev, golang-github-cloudfoundry-jibber-jabber-dev, golang-github-creack-pty-dev, golang-github-fsmiamoto-git-todo-parser-dev, golang-github-gdamore-tcell.v2-dev, golang-github-go-errors-errors-dev, golang-github-go-git-go-git-dev, golang-github-gobwas-glob-dev, golang-github-gookit-color-dev, golang-github-humanlogio-humanlog-dev, golang-dario-mergo-dev, golang-github-integrii-flaggy-dev, golang-github-invopop-jsonschema-dev, golang-github-jesseduffield-generics-dev (>= 0.0~git20250406.4f541cb), golang-github-jesseduffield-gocui-dev, golang-github-jesseduffield-kill-dev, golang-github-jesseduffield-lazycore-dev, golang-github-jesseduffield-minimal-dev, golang-github-kardianos-osext-dev, golang-github-kyokomi-emoji-dev, golang-github-lucasb-eyer-go-colorful-dev, golang-github-mattn-go-runewidth-dev, golang-github-mgutz-str-dev, golang-github-mitchellh-go-ps-dev, golang-github-ozeidan-fuzzy-patricia-dev, golang-github-sahilm-fuzzy-dev, golang-github-samber-lo-dev, golang-github-sanity-io-litter-dev, golang-github-sasha-s-go-deadlock-dev, golang-github-sirupsen-logrus-dev, golang-github-spf13-afero-dev, golang-github-spkg-bom-dev, golang-github-stretchr-testify-dev, golang-github-xo-terminfo-dev, golang-golang-x-exp-dev, golang-golang-x-sync-dev, golang-gopkg-yaml.v3-dev
+Testsuite: autopkgtest-pkg-go
+Homepage: https://github.com/jesseduffield/lazygit
+Vcs-Browser: https://salsa.debian.org/go-team/packages/lazygit
+Vcs-Git: https://salsa.debian.org/go-team/packages/lazygit.git
+Directory: pool/extra/l/lazygit
+Package-List:
+ lazygit deb vcs optional arch=any
+Files:
+ 1ab756b65fbcde71a6b305b2c95b7229 3426 lazygit_0.50.0+ds1-1.dsc
+ 425b99fbc3d5af2ad95f2434fde3009a 848497 lazygit_0.50.0+ds1.orig.tar.gz
+ 2853e26a03d11a9839e5c86b16a1000b 9180 lazygit_0.50.0+ds1-1.debian.tar.xz
+Checksums-Sha1:
+ 9c5751b1ff3e8bddee2c0f035a4f08674f9d390f 3426 lazygit_0.50.0+ds1-1.dsc
+ 8fc034215cceffe5592919c9a48d5b3e5995e6fb 848497 lazygit_0.50.0+ds1.orig.tar.gz
+ b87fa386de79d24b6e79a656b138fedca2229cfa 9180 lazygit_0.50.0+ds1-1.debian.tar.xz
+Checksums-Sha256:
+ a5570c43c805089b97a21183b16a848f48610e7c46be94329afa462d4efb9610 3426 lazygit_0.50.0+ds1-1.dsc
+ 2faa74307b08e35877eef87f5ac7b0621012aa820a779a9ccb628d4e3d4a06cc 848497 lazygit_0.50.0+ds1.orig.tar.gz
+ bbe7a6bb1aac4dd1a84dea14936be475611c0d279b8b54c4b610a796b2f7741c 9180 lazygit_0.50.0+ds1-1.debian.tar.xz
+Checksums-Sha512:
+ 43203605cccc3e5f9bfe2c0312fe038a802706b1ab64ec63286022663e7a2c9c0b12c3ba8ef05000651dd2766688fd9609cd1da98b140208ca665f8c4fc0ceb8 3426 lazygit_0.50.0+ds1-1.dsc
+ ca9b225db98f0a53c090d9de763fa145a4ba3feece03452be06800b5e76728336d2efba46a71e95fc4cdcabda088f816d3abeb11ffaf45ed4b437e350059bbe9 848497 lazygit_0.50.0+ds1.orig.tar.gz
+ dc247b9b15d6835f7452f96ee215f334f951df090c0f63cbccdb21256937f5afadb82c364ebab7df0045e195f9086f0305df58d8a7a918b4fb11d09063e30ee1 9180 lazygit_0.50.0+ds1-1.debian.tar.xz
+Go-Import-Path: github.com/jesseduffield/lazygit
+
+Package: lm-sensors
+Format: 3.0 (quilt)
+Binary: lm-sensors, libsensors-config, libsensors5, libsensors-dev, fancontrol
+Architecture: any all
+Version: 1:3.6.2-2
+Maintainer: Aurelien Jarno <aurel32@debian.org>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), bison, flex, libtest-cmd-perl <!nocheck>, pkgconf, systemd-dev
+Homepage: https://github.com/hramrach/lm-sensors
+Vcs-Browser: https://salsa.debian.org/aurel32/lm-sensors
+Vcs-Git: https://salsa.debian.org/aurel32/lm-sensors.git
+Directory: pool/extra/l/lm-sensors
+Package-List:
+ fancontrol deb utils optional arch=all
+ libsensors-config deb utils optional arch=all
+ libsensors-dev deb libdevel optional arch=any
+ libsensors5 deb libs optional arch=any
+ lm-sensors deb utils optional arch=linux-any
+Files:
+ aae1476a7c9ae626bc55e758ee4bd9a4 2165 lm-sensors_3.6.2-2.dsc
+ 44c733f509cd4a31494fd3e355152b0a 292327 lm-sensors_3.6.2.orig.tar.gz
+ 585f025e9a12e048cf91252299db7e88 34944 lm-sensors_3.6.2-2.debian.tar.xz
+Checksums-Sha1:
+ a9b84859121f69890b285b4b181ba55c4250e71d 2165 lm-sensors_3.6.2-2.dsc
+ 38047a000efa3440b00f1a6332594a4c51566bee 292327 lm-sensors_3.6.2.orig.tar.gz
+ 4fc85ea0fc913a97156c47d77c849ac8c8f329e6 34944 lm-sensors_3.6.2-2.debian.tar.xz
+Checksums-Sha256:
+ a086af761b4918ad23436c9b0e54aedf7be922df3bf339bbaa5bc5072f8b4f31 2165 lm-sensors_3.6.2-2.dsc
+ c6a0587e565778a40d88891928bf8943f27d353f382d5b745a997d635978a8f0 292327 lm-sensors_3.6.2.orig.tar.gz
+ a8fcfdaf67421f91bc8d033f47358796e4637bff606b23016377cd64df6d0168 34944 lm-sensors_3.6.2-2.debian.tar.xz
+Checksums-Sha512:
+ 106c5a609044b4d8acc84f0281d43fa3ce90c29f896f1feb903b4092aefc2a122d943f1c9e6f3eeab0c8a1772cd5a70bc21b1b4b371e076f3dcf8dcb1f6ddedf 2165 lm-sensors_3.6.2-2.dsc
+ a89ae984814f5224bf621727252042d2b84a5cc5c125dd7024ff1be223e4c269b1e7c23512e56b3f2f38c088d7c6e54df47af51d63740deb09c44f837060695a 292327 lm-sensors_3.6.2.orig.tar.gz
+ 1ddaa68bd35ac052e2c7df16849f28dd344618f3627723edfcc90645f9ee1906520e479d21289769b476f800d4048e79439a6bd74602150e9599b804e60fece5 34944 lm-sensors_3.6.2-2.debian.tar.xz
+
+Package: micro
+Format: 3.0 (quilt)
+Binary: micro
+Architecture: any
+Version: 2.0.14-1
+Maintainer: Utkarsh Gupta <utkarsh@debian.org>
+Uploaders: Nilesh Patra <nilesh@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-golang, golang-any, golang-github-blang-semver-dev, golang-github-dustin-go-humanize-dev, golang-github-go-errors-errors-dev, golang-github-mattn-go-isatty-dev, golang-github-mattn-go-runewidth-dev, golang-github-mitchellh-go-homedir-dev, golang-github-sergi-go-diff-dev, golang-github-smartystreets-goconvey-dev, golang-github-yuin-gopher-lua-dev, golang-github-zyedidia-glob-dev, golang-github-zyedidia-tcell-dev (>= 2.0.10), golang-layeh-gopher-luar-dev, golang-yaml.v2-dev, golang-github-zyedidia-clipper-dev, golang-github-zyedidia-terminal-dev (>= 0.0~git20230315.4b3bcf6), golang-github-flynn-json5-dev, golang-github-creack-pty-dev, golang-github-kballard-go-shellquote-dev, golang-github-xo-terminfo-dev, golang-github-stretchr-testify-dev, golang-github-robertkrimen-otto-dev
+Testsuite: autopkgtest-pkg-go
+Homepage: https://micro-editor.github.io
+Vcs-Browser: https://salsa.debian.org/go-team/packages/micro
+Vcs-Git: https://salsa.debian.org/go-team/packages/micro.git
+Directory: pool/extra/m/micro
+Package-List:
+ micro deb editors optional arch=any
+Files:
+ 9f491cfe9f9e06353b07f13d62908af9 2140 micro_2.0.14-1.dsc
+ ad213c977d5456717106683a8bcae85a 575795 micro_2.0.14.orig.tar.gz
+ 86646bba3d3d671d3b08d4c9db794af0 6520 micro_2.0.14-1.debian.tar.xz
+Checksums-Sha1:
+ ed86826abe88bb7d8e3907101ce023cf58048b50 2140 micro_2.0.14-1.dsc
+ 7b2ad351a05a3b8a4ca8ea5e304d3dbf61a40e66 575795 micro_2.0.14.orig.tar.gz
+ 71f0bdd97610f9c4c771593b2524d972cec94170 6520 micro_2.0.14-1.debian.tar.xz
+Checksums-Sha256:
+ ac1bb38e9503ec65ff207d767058471b75818344182525372c07413ab5ccad95 2140 micro_2.0.14-1.dsc
+ a371e5496e61d33b027f313a6cae1493686016942ebc5c4fa44b63e513e6a272 575795 micro_2.0.14.orig.tar.gz
+ 11fe5b2d630a30efc35be01dcc521a5c29fe9015f63852cdf87f0d7a91fc000a 6520 micro_2.0.14-1.debian.tar.xz
+Checksums-Sha512:
+ 826240be213d63520abb35958928b8705071feaccff4e6f25e3dc6eca05c5357843fd8caab9f6da303ae563d8918998d6deb4febdd8fa8041cef5d8ca373f144 2140 micro_2.0.14-1.dsc
+ 1caacceaf1068253ad4f79b80702c87db223bff9bd115608d5b25de6ef42d356ab1184aca143e5d75ae740b51103c0cd3239cbca6c7e75eda7f65444656b7461 575795 micro_2.0.14.orig.tar.gz
+ 6b3c0e75f1acb996fdb5d1e4426649a8aeca26379a309ab0f727daabbf0ac346e06e2c890d74e3b3dfe151fd51d1e59eeba992330103c6381d7d6d4724c84ec1 6520 micro_2.0.14-1.debian.tar.xz
+Go-Import-Path: github.com/zyedidia/micro
+
+Package: mosh
+Format: 3.0 (quilt)
+Binary: mosh
+Architecture: any
+Version: 1.4.0-1
+Maintainer: Keith Winstein <keithw@mit.edu>
+Uploaders: Alex Chernyakhovsky <achernya@debian.org>, Benjamin Barenblat <bbaren@debian.org>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 12), protobuf-compiler, libprotobuf-dev, pkg-config, libutempter-dev, zlib1g-dev, libncurses5-dev, libssl-dev, bash-completion, locales <!nocheck>, tmux <!nocheck>, less <!nocheck>
+Homepage: https://mosh.org
+Vcs-Browser: https://github.com/mobile-shell/mosh
+Vcs-Git: https://github.com/mobile-shell/mosh.git
+Directory: pool/extra/m/mosh
+Package-List:
+ mosh deb net optional arch=any
+Files:
+ 7d97106b900ba8ce658e31f26a798e60 2029 mosh_1.4.0-1.dsc
+ c34a647f8545565d79188acacaea7559 393465 mosh_1.4.0.orig.tar.gz
+ 6f4cf72054ffa4ab08c51a47ee5cfdbe 11484 mosh_1.4.0-1.debian.tar.xz
+Checksums-Sha1:
+ fa39f84dadc5583f707e7fd95f958eab48950be6 2029 mosh_1.4.0-1.dsc
+ b6e135529e5787b8c2acc16dd5e59b5bb1dd11d4 393465 mosh_1.4.0.orig.tar.gz
+ a381c8100c00436eaccb9ff35a6a2cf1bdf67217 11484 mosh_1.4.0-1.debian.tar.xz
+Checksums-Sha256:
+ a603819161174293921a7db979623eb436210534049fc616351f17ca3851e52a 2029 mosh_1.4.0-1.dsc
+ 872e4b134e5df29c8933dff12350785054d2fd2839b5ae6b5587b14db1465ddd 393465 mosh_1.4.0.orig.tar.gz
+ a9dbcda27106c8154c212dac99c02bf5426acace04361a2e1f97b9fddcb67b05 11484 mosh_1.4.0-1.debian.tar.xz
+Checksums-Sha512:
+ 7b43103a942e7f3dc5fa3074aa09eabed7b64b4c4382384fb550b947d0e6fe1bb5bb2771fa71ab2b50c2b254ebf9901ba852d40ba84bff6a4ce239b08cf1afe5 2029 mosh_1.4.0-1.dsc
+ 38c11f52ff1e42965b50a22bf6de80b0fa8ebbff841d825e760abf69c788a2bf5f34e6f7fc047574d595118334eef9edf8da5520b52cdde3ac1a79d7ad70312e 393465 mosh_1.4.0.orig.tar.gz
+ 7ace9deea2cef9636c1182e4ace7e8dce1e44b6af097a9ff78d140166d07ee88307feefd23a5237ed4fcf59fcf7deae81b8415022208b476b04a1de5a1a208af 11484 mosh_1.4.0-1.debian.tar.xz
+
+Package: mtr
+Format: 3.0 (quilt)
+Binary: mtr, mtr-tiny
+Architecture: any
+Version: 0.95-1.1
+Maintainer: Robert Woodcock <rcw@debian.org>
+Uploaders: Rhonda D'Vine <rhonda@debian.org>, Samuel Henrique <samueloph@debian.org>
+Standards-Version: 4.6.0
+Build-Depends: automake, debhelper-compat (= 13), libgtk-3-dev, libncurses-dev, libjansson-dev
+Homepage: https://www.bitwizard.nl/mtr/
+Vcs-Browser: https://salsa.debian.org/debian/mtr
+Vcs-Git: https://salsa.debian.org/debian/mtr.git
+Directory: pool/extra/m/mtr
+Package-List:
+ mtr deb net optional arch=any
+ mtr-tiny deb net optional arch=any
+Files:
+ 0bcc5673aa5a14ef483910b9eee1414e 1797 mtr_0.95-1.1.dsc
+ 130163d10e0624acbbb51189899f6bf2 144541 mtr_0.95.orig.tar.gz
+ 7f46fa9370c3477e8211717fc3580609 8064 mtr_0.95-1.1.debian.tar.xz
+Checksums-Sha1:
+ 5de53f615b770f6a904018185bf3e159344247bd 1797 mtr_0.95-1.1.dsc
+ eb9a3acde42417734764c0dd3fe03a40a2630913 144541 mtr_0.95.orig.tar.gz
+ 6361792d9d87101105da71d4077be83fc18e14ed 8064 mtr_0.95-1.1.debian.tar.xz
+Checksums-Sha256:
+ c09748327b8845a424ccb446bcdda762494214afccf671fc51a57866e447cf46 1797 mtr_0.95-1.1.dsc
+ 12490fb660ba5fb34df8c06a0f62b4f9cbd11a584fc3f6eceda0a99124e8596f 144541 mtr_0.95.orig.tar.gz
+ ea1da23c46a0805c6a1be7776c87aeb3610e0d173b19b8383ac8abe1f1f3ff8d 8064 mtr_0.95-1.1.debian.tar.xz
+Checksums-Sha512:
+ 4a086baa8d46e8b57b851643bbca89cc2a29a17913a863b2fca8d9070f285924c545481f83fc5a69cc847eefc370a191535569f55dc30489bb160e25bdf5a7f6 1797 mtr_0.95-1.1.dsc
+ a7d69e0c551a10ae80a650a34588119e6c6b124a8c2c93d3de29e5daa6ef99f9217d875529d443c3760cd6fd7bd04d1e9abe33ef12635826c66a98bd776c1690 144541 mtr_0.95.orig.tar.gz
+ 92f12276c28f1f0e033e9acf48e129c1c9e8117935174e85208be2b46b77a3203e86dc3eb405d93dd453940f2168963f04cb851eda063541c672e8d720eb5068 8064 mtr_0.95-1.1.debian.tar.xz
+
+Package: ncdu
+Format: 3.0 (quilt)
+Binary: ncdu
+Architecture: any
+Version: 1.22-1
+Maintainer: Christian Göttsche <cgzones@googlemail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), libncurses-dev, pkgconf
+Homepage: https://dev.yorhel.nl/ncdu/
+Vcs-Browser: https://salsa.debian.org/cgzones/ncdu
+Vcs-Git: https://salsa.debian.org/cgzones/ncdu.git
+Directory: pool/extra/n/ncdu
+Package-List:
+ ncdu deb admin optional arch=any
+Files:
+ 61bfb23b3c988deecbfc0d53fb93ead1 2035 ncdu_1.22-1.dsc
+ a31b8c464500e2c29962d8e955c8bdee 157835 ncdu_1.22.orig.tar.gz
+ 522d14c6affc0bbf3d5203d85db47007 833 ncdu_1.22.orig.tar.gz.asc
+ bcb3fb9938d65548d5e738dbd1ef1eea 8040 ncdu_1.22-1.debian.tar.xz
+Checksums-Sha1:
+ cbb99e044c118f03f6c332a6da3a2dd19111b3ab 2035 ncdu_1.22-1.dsc
+ f4ec71d0099bb38f9fd713c4230b46c787af49b3 157835 ncdu_1.22.orig.tar.gz
+ 2ebed581dad621ef325a7da7613737e906a0e4c8 833 ncdu_1.22.orig.tar.gz.asc
+ ab4afc426ef7aa4b73a11b580f8ac22bb2c24c60 8040 ncdu_1.22-1.debian.tar.xz
+Checksums-Sha256:
+ 476cba2a5a0fc376f8b52fe27dd0a8da926ab52b4ec244dc7303b6c89952d58b 2035 ncdu_1.22-1.dsc
+ 8af3431c09769f2a6e75f2260707d51792f9043db49ca6c3f940adfdc12fe063 157835 ncdu_1.22.orig.tar.gz
+ 5b58f5c1f0b9704e87ecb2dc1b98c1d8aaca502fe1bb184a39063a3ee0690d49 833 ncdu_1.22.orig.tar.gz.asc
+ 52940d4946529e8a54fa6b378a1beb86eda12b82e67f901d83ca58399c283924 8040 ncdu_1.22-1.debian.tar.xz
+Checksums-Sha512:
+ a0bb020d9fde49ab439798b2b5a752afe6f4905c3170ea789d52b38de5837b0f1e7efaccbc0193c20038a7935ed8aa60624860b7650c2bff55f172474b2a8915 2035 ncdu_1.22-1.dsc
+ 646393d1894bc18cb75cbdcc01020c10e75ccd32109f58295a100ba3d518844dd5cbc1ae8966e49bd6294911e7ae7a8ac44f869599af3a1b0597fae38e7ae4df 157835 ncdu_1.22.orig.tar.gz
+ 3147e1d6bf52c050b1938f39eda307ab755850c8b30a31f6890bf311efeddf14e976b827e9152f578f41a32ddc057742ffca918b5a6f0cae54e94273e96b0928 833 ncdu_1.22.orig.tar.gz.asc
+ 0c2d99169f49e030f48d71dcd08dfa54826ed3be62e280e5d5506e4355dfddf20f088fe88d3d0b8d347a1ecbb27a414c2121ce1d1446bb16fde7f3f3a28c99e7 8040 ncdu_1.22-1.debian.tar.xz
+
+Package: nethogs
+Format: 3.0 (quilt)
+Binary: nethogs
+Architecture: any
+Version: 0.8.8-1
+Maintainer: Paulo Roberto Alves de Oliveira (aka kretcheu) <kretcheu@gmail.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libncurses-dev, libpcap0.8-dev, python3-setuptools, pybuild-plugin-pyproject
+Homepage: https://github.com/raboof/nethogs
+Vcs-Browser: https://salsa.debian.org/debian/nethogs
+Vcs-Git: https://salsa.debian.org/debian/nethogs.git
+Directory: pool/extra/n/nethogs
+Package-List:
+ nethogs deb net optional arch=any
+Files:
+ 7dc81f00771d178f1cac80ee2b0dbde2 1920 nethogs_0.8.8-1.dsc
+ c6000ea8add8417d5fe99f199276b622 272792 nethogs_0.8.8.orig.tar.gz
+ 4d7384b516f816bdcfe41bc0eff85556 4316 nethogs_0.8.8-1.debian.tar.xz
+Checksums-Sha1:
+ e71623d499805bcb8be24ee54e987171ac1022cb 1920 nethogs_0.8.8-1.dsc
+ 41b4d10315b6083afce57c31db878c1096767cd2 272792 nethogs_0.8.8.orig.tar.gz
+ 643ed11ff26399dc73d1476d3b9e9a211bc480b1 4316 nethogs_0.8.8-1.debian.tar.xz
+Checksums-Sha256:
+ 05f954bb3361c9f348d97ef3d33e813942017e0a98a903351753b8141c84868d 1920 nethogs_0.8.8-1.dsc
+ 111ade20cc545e8dfd7ce4e293bd6b31cd1678a989b6a730bd2fa2acc6254818 272792 nethogs_0.8.8.orig.tar.gz
+ c7dfd0f5cb041beee9cf97d0d2b09837862d5f9885efd02a736244a00fe042d8 4316 nethogs_0.8.8-1.debian.tar.xz
+Checksums-Sha512:
+ a8ea150d89953f658143c9b18d419562dbe6b5f4bfaa40ff7fe4230ca0a2163aa65f0f628f78edb516f0aca6d6765d85f29091696133c23fa0c0f443413aa914 1920 nethogs_0.8.8-1.dsc
+ df076204c329f48161b01b51f89a6e7946b83ef330349e0df39e0358b9d3d973be9cdb64eb86ab9a83fb4f9389865a7859739de6a896374952ec2a08b2084b0d 272792 nethogs_0.8.8.orig.tar.gz
+ 863879a0a75e0d7c72f748dd814690b81c75e37633e8c5d210b8f77a4cd9ecc58cc0719c21e91c899f859a8ee710d63607a7e2187c1cd731a51b4f0260abf76f 4316 nethogs_0.8.8-1.debian.tar.xz
+
+Package: nnn
+Format: 3.0 (quilt)
+Binary: nnn
+Architecture: any
+Version: 5.0-1
+Maintainer: SZ Lin (林上智) <szlin@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libncurses-dev, libreadline-dev, pkgconf
+Testsuite: autopkgtest
+Homepage: https://github.com/jarun/nnn
+Vcs-Browser: https://salsa.debian.org/debian/nnn
+Vcs-Git: https://salsa.debian.org/debian/nnn.git
+Directory: pool/extra/n/nnn
+Package-List:
+ nnn deb misc optional arch=any
+Files:
+ 22c6a6cfbd492057409542376168bbc6 1815 nnn_5.0-1.dsc
+ 7179441463af5e323161fc8a9aa436ab 258474 nnn_5.0.orig.tar.gz
+ 4cc574484632583849b1ae20442c6d66 4732 nnn_5.0-1.debian.tar.xz
+Checksums-Sha1:
+ 6103f1594a75a1b56bad2c979b326c49f5338c80 1815 nnn_5.0-1.dsc
+ ee6a5b81e4d1f41dd067525c756d4dfa4ff1a3b5 258474 nnn_5.0.orig.tar.gz
+ 4a883fd22e7af6f47b1dc60755e02a1e5237c956 4732 nnn_5.0-1.debian.tar.xz
+Checksums-Sha256:
+ 0cac5b7e82b89d5a8588f8a9e3dd8945467ae923b72650b67021ff63fdc1d340 1815 nnn_5.0-1.dsc
+ 31e8fd85f3dd7ab2bf0525c3c0926269a1e6d35a5343a6714315642370d8605a 258474 nnn_5.0.orig.tar.gz
+ d1a1e60091a619d30f7eb9727803600708a46f869769800172bd80fbf34f91d8 4732 nnn_5.0-1.debian.tar.xz
+Checksums-Sha512:
+ 20509f3959cb3c3006f0821a135478c86ba47c80912b9b7a68c46edbfa4a5d1a114c0b32b9f32e26188504f44d211a12ca10ac701ee16858256504fd46f9b904 1815 nnn_5.0-1.dsc
+ 648889de4e636882bf92d45a9fe273288858d76a28e34c6fcb27fc3d1e1b576eaec7e611f55a7f809a067ebf5a09c3a209ad84f44e2da528cfce71ed98a7a999 258474 nnn_5.0.orig.tar.gz
+ 601e9ae29c699b16d2344081bd27c5537d72db1e29412a8f06402b2c0c894b44e37e3c8ce13d0d37a900d3fc7d543c227a74dba24092f5773a10d65486998186 4732 nnn_5.0-1.debian.tar.xz
+
+Package: nvtop
+Format: 3.0 (quilt)
+Binary: nvtop
+Architecture: any
+Version: 3.2.0-1
+Maintainer: Debian NVIDIA Maintainers <pkg-nvidia-devel@lists.alioth.debian.org>
+Uploaders:  Maxime Schmitt <maxime.schmitt91@gmail.com>, Andreas Beckmann <anbe@debian.org>,
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), cmake, libdrm-dev, libgtest-dev, libncurses-dev, libsystemd-dev, pkgconf
+Homepage: https://github.com/Syllo/nvtop
+Vcs-Browser: https://salsa.debian.org/nvidia-team/nvtop
+Vcs-Git: https://salsa.debian.org/nvidia-team/nvtop.git
+Directory: pool/extra/n/nvtop
+Package-List:
+ nvtop deb utils optional arch=any
+Files:
+ 329e51dd216e6aad0a0646b8bdf6b7e6 2022 nvtop_3.2.0-1.dsc
+ a4c0fcd4a4737ca682c2bf19da7c0bdb 299547 nvtop_3.2.0.orig.tar.gz
+ 2e91e0d2b15d0fce28ead93b7b03f9e0 4816 nvtop_3.2.0-1.debian.tar.xz
+Checksums-Sha1:
+ 6101191c7bd0576df009d6039ad07f27c7dcf939 2022 nvtop_3.2.0-1.dsc
+ cfd8b31a80784657b41ec25f1dc2022f3b27bd0f 299547 nvtop_3.2.0.orig.tar.gz
+ b739f99dbe791928e5ec003cc79d6e2d1122e8f3 4816 nvtop_3.2.0-1.debian.tar.xz
+Checksums-Sha256:
+ f5d6845cd652efb2a433fbe23d7d4dee13b1f628e536f9dd5d4fef92def5e562 2022 nvtop_3.2.0-1.dsc
+ d26df685455023cedc4dda033862dcddb67402fbdb685da70da78492f73c41d0 299547 nvtop_3.2.0.orig.tar.gz
+ 4c983ea6be7b619d547397d881f7f02f243dd42f82d0bb3172e91dcd90393c03 4816 nvtop_3.2.0-1.debian.tar.xz
+Checksums-Sha512:
+ 0b06a50535789125d1df4511b3daf215a56802d2ba8dee3b86a6ad1b9704c257af7f34721e9aa2739e83066c0747ce9359f23aac53c9ddfa1187558af0af9a44 2022 nvtop_3.2.0-1.dsc
+ 582b849c6d157321439344922c26ce8d74b9d44254f952e0c4737ea24893c16f1b61610426c4fcd2dfdcd03c81f857e2847c24d7b32f38562210f7ac3d50a7b0 299547 nvtop_3.2.0.orig.tar.gz
+ ee97ca7c5469850a3e5cfe7f13638a0c46b31993165cb849256739cc5c54414103d7e7da991330118bb4fb4060c6a635c24a564c741ec439ceb7bba998bde272 4816 nvtop_3.2.0-1.debian.tar.xz
+
+Package: powertop
+Format: 3.0 (quilt)
+Binary: powertop
+Architecture: linux-any
+Version: 2.15-4
+Maintainer: Kan-Ru Chen (陳侃如) <koster@debian.org>
+Uploaders: Ross Vandegrift <rvandegrift@debian.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), libncurses-dev, libnl-3-dev, libnl-genl-3-dev, libpci-dev, pkgconf, autoconf-archive
+Homepage: https://github.com/fenrus75/powertop
+Vcs-Browser: https://salsa.debian.org/debian/powertop
+Vcs-Git: https://salsa.debian.org/debian/powertop.git
+Directory: pool/extra/p/powertop
+Package-List:
+ powertop deb utils optional arch=linux-any
+Files:
+ 6b384a1dcd793b7b7cf1808a7114a28c 1980 powertop_2.15-4.dsc
+ a8008e2b16fb648c03faeec3c1047521 302891 powertop_2.15.orig.tar.gz
+ 99ac9ffa60134f9c25f18917c5492e8d 10296 powertop_2.15-4.debian.tar.xz
+Checksums-Sha1:
+ d60e9550d6f7cdac4264b05b9782dc71c3fbaf79 1980 powertop_2.15-4.dsc
+ 57d9bbfb5e06a89c503c4bff2029157aae20760e 302891 powertop_2.15.orig.tar.gz
+ 58c3ac37c79e369118534161037a0c8b064752b7 10296 powertop_2.15-4.debian.tar.xz
+Checksums-Sha256:
+ 34d7b3ba70295f524a0588aecb332ee218580c11078785f38124f5574677c943 1980 powertop_2.15-4.dsc
+ e58ab3fd7b8ff5f4dd0d17f11848817e7d83c0a6918145ac81de03b5dccf8f49 302891 powertop_2.15.orig.tar.gz
+ 4e1baeb8ec005c72840a37d8cd7d30ac0dafd09b7f310d8742894bfc373e6dec 10296 powertop_2.15-4.debian.tar.xz
+Checksums-Sha512:
+ d38dcf4255b2e4256dc743fd2eddbb3a3f5f7c68b3cb25dd2175521994b7debfbafe30f7c7363bf8f30c0fbe96b2ed6f95048a7933ffba1b23836c7165a06cf1 1980 powertop_2.15-4.dsc
+ de4ca3ea25697d2cd5f05c41c82c326ad3e2d21cbf38ddb9b3af40c0d862a70781ca45d9ef7b735ad6def0cb580e4fa153eb4a6e6598e204fc931b30d85ecf41 302891 powertop_2.15.orig.tar.gz
+ d80625ddfb9a4fb420da7764ab87d6c4997a2eb44c4999913e9df56d3b9a65eecd5bcc00fcd5283ab4b2f2f8365f613329954b1887fb08acfac7e1724e8b321c 10296 powertop_2.15-4.debian.tar.xz
+
+Package: pv
+Format: 3.0 (quilt)
+Binary: pv
+Architecture: any
+Version: 1.9.31-1
+Maintainer: Antoine Beaupré <anarcat@debian.org>
+Uploaders: Thomas Ward <teward@ubuntu.com>
+Standards-Version: 4.6.0.1
+Build-Depends: debhelper-compat (= 13), tmux, valgrind-if-available [!mips64el !armhf]
+Homepage: https://www.ivarch.com/programs/pv.shtml
+Vcs-Browser: https://salsa.debian.org/debian/pv
+Vcs-Git: https://salsa.debian.org/debian/pv.git
+Directory: pool/extra/p/pv
+Package-List:
+ pv deb utils optional arch=any
+Files:
+ 970881b6ac63d4aa5bf6be7e94a4106b 1261 pv_1.9.31-1.dsc
+ 4c49163f39f123bf914385cad105cee1 403289 pv_1.9.31.orig.tar.gz
+ 2faac379683df3531d107489a3d2bee0 5884 pv_1.9.31-1.debian.tar.xz
+Checksums-Sha1:
+ e26ac1aee90fff624919d18a11c332a6096a4017 1261 pv_1.9.31-1.dsc
+ df78e80e3e937685935c8afdd7f8d9afcb40be1c 403289 pv_1.9.31.orig.tar.gz
+ 1dc0fdb4200050c91200472d480c7bdd62e36739 5884 pv_1.9.31-1.debian.tar.xz
+Checksums-Sha256:
+ 6c9463ac8c145a95fc3785679c437950c04575c0ffe6c60e989c6110d465bbb0 1261 pv_1.9.31-1.dsc
+ 043ed84bae6abe268bb3d9ac8e6ceaa6e6df3ba52961b4d0f97cf76ecdecb7dd 403289 pv_1.9.31.orig.tar.gz
+ cd339040edc47805b982f854fdca02df9fdda0f7311665b3e36cbc20a8b88064 5884 pv_1.9.31-1.debian.tar.xz
+Checksums-Sha512:
+ f5874ab2100172325c28008f9ff1d73631e512a6bf78b265119717ebdc065163918549d053e368a5f0365cfb6d88d0049dd0c7698ac08c3357532269d42527bb 1261 pv_1.9.31-1.dsc
+ 85c79e27fff5c359f599e28bc2ed531e2b488007bd21157db074cdbf134872ce524bbd75c720566bbe046c85977bbd8f25b2596095c6a262cf516651a17d9ebc 403289 pv_1.9.31.orig.tar.gz
+ a2d9fd983a3c3c5d150642e19ed862d53978282385e0ca975729252026123640434c20a6da7e6007c8b270a2b62f774f2ff244f00425527613ccb1fbbe80a5d7 5884 pv_1.9.31-1.debian.tar.xz
+
+Package: qrencode
+Format: 3.0 (quilt)
+Binary: qrencode, libqrencode4, libqrencode-dev
+Architecture: any
+Version: 4.1.1-2
+Maintainer: NIIBE Yutaka <gniibe@fsij.org>
+Standards-Version: 4.5.1
+Build-Depends: debhelper (>= 13~), pkgconf, libpng-dev, libsdl2-dev, debhelper-compat (= 13)
+Testsuite: autopkgtest
+Testsuite-Triggers: build-essential, cmake, libpng-dev
+Homepage: https://fukuchi.org/works/qrencode/index.html.en
+Vcs-Browser: https://salsa.debian.org/debian/qrencode
+Vcs-Git: https://salsa.debian.org/debian/qrencode.git
+Directory: pool/extra/q/qrencode
+Package-List:
+ libqrencode-dev deb libdevel optional arch=any
+ libqrencode4 deb libs optional arch=any
+ qrencode deb utils optional arch=any
+Files:
+ 68f8e008f2478be8c786b6ab2aef1b24 1483 qrencode_4.1.1-2.dsc
+ de7185bcab635a34730e1b73d4efa705 461562 qrencode_4.1.1.orig.tar.bz2
+ abff7436aba4ac22665eefa04b042078 6184 qrencode_4.1.1-2.debian.tar.xz
+Checksums-Sha1:
+ 8f01ad5111fdbe63d007902f29f7a00bea3e49cb 1483 qrencode_4.1.1-2.dsc
+ 497097254017dd263a60339028507d0b5faedeb0 461562 qrencode_4.1.1.orig.tar.bz2
+ 385118e6bfb4d644100d71f114717c6bd941ce32 6184 qrencode_4.1.1-2.debian.tar.xz
+Checksums-Sha256:
+ cb1ebd09c6e1eb0d93f5344aecaa8c518760ab388890f8588070faff49e2d260 1483 qrencode_4.1.1-2.dsc
+ e455d9732f8041cf5b9c388e345a641fd15707860f928e94507b1961256a6923 461562 qrencode_4.1.1.orig.tar.bz2
+ 3f97d63aac63706ecbbc8024549161a824d83303a462203e25a1ed7571a309e4 6184 qrencode_4.1.1-2.debian.tar.xz
+Checksums-Sha512:
+ c470802fb99047da5847c7c8ae9206403945ca2a196ca5949b6fd067da9ce39d3c305e9bdc86df7f4cc9c0318bbfc881e6a87085d3831f276d9dec89a9d63b63 1483 qrencode_4.1.1-2.dsc
+ 981b3242c213e1b40ac88711912dd8c27ea11f3437d1a04b6b226499a6e991a8f0b3b10f818bcc104812192a1dac4ce05f16ecd847a50cb03d4859b84bad89b8 461562 qrencode_4.1.1.orig.tar.bz2
+ 0f3a99fd4a19215498be22f75ff935e51fcb7383cf5c86ac7031bb79f66694af4db0b044b1c4eda66e4681f125e944b5fdc94cf322ca19c71b8fc4ed8fc93193 6184 qrencode_4.1.1-2.debian.tar.xz
+
+Package: ranger
+Format: 3.0 (quilt)
+Binary: ranger
+Architecture: all
+Version: 1.9.4-2
+Maintainer: Vern Sun <s5unty@gmail.com>
+Uploaders: Mo Zhou <lumin@debian.org>
+Standards-Version: 4.5.0
+Build-Depends: debhelper-compat (= 13), dh-python, flake8, pylint, python3-all, python3-pytest, python3-setuptools, shellcheck
+Testsuite: autopkgtest
+Testsuite-Triggers: perl, procps, screen
+Homepage: https://ranger.github.io
+Vcs-Browser: https://salsa.debian.org/debian/ranger
+Vcs-Git: https://salsa.debian.org/debian/ranger.git
+Directory: pool/extra/r/ranger
+Package-List:
+ ranger deb utils optional arch=all
+Files:
+ 8d9725f8df128765a2f0c7db60fec4a4 2244 ranger_1.9.4-2.dsc
+ b63f1a53f97bf9c74e5856769351eb0a 280165 ranger_1.9.4.orig.tar.gz
+ e4d8d4e861ef7f49e3d38c2d9f2a3188 833 ranger_1.9.4.orig.tar.gz.asc
+ df797e40ffd20e7e3a0fb0bb0e31b388 12860 ranger_1.9.4-2.debian.tar.xz
+Checksums-Sha1:
+ d2509feaabd472375844cf1a963441ca5915c69b 2244 ranger_1.9.4-2.dsc
+ 0b63364ef42f27730c8368a3ca75363ce96d622e 280165 ranger_1.9.4.orig.tar.gz
+ 8e79f774cc10811cacd22ec448f7482088d3433e 833 ranger_1.9.4.orig.tar.gz.asc
+ f43bb92d52266ebce13f55b26362887654d96cea 12860 ranger_1.9.4-2.debian.tar.xz
+Checksums-Sha256:
+ a33317bbe5a7b3acf35e0506333579fa3c0f43f61c49315bd329ebbd5267a049 2244 ranger_1.9.4-2.dsc
+ 7ad75e0d1b29087335fbb1691b05a800f777f4ec9cba84faa19355075d7f0f89 280165 ranger_1.9.4.orig.tar.gz
+ 3010f8eb0e0d43205713e9e2876f2a894078f6efd7c8a5acd67f35853b797a1c 833 ranger_1.9.4.orig.tar.gz.asc
+ e7405514052fcf20dd497f0540ad67fd93686be8db693e1fc584e374505f9c01 12860 ranger_1.9.4-2.debian.tar.xz
+Checksums-Sha512:
+ 4e1f5c65e1508ce04b0b7dfad8e3266011c171db41e0c35dff806aae7a939dd9a0f1f361b5e81d7a4f09749bf69e67571157418ccc15e0ba223c22bcdd192b4d 2244 ranger_1.9.4-2.dsc
+ 18cd1d66838a5f85176e6b7502521a7e449aaa0b12e97d62142d39f980c529c5b97a50f6fb8a65adb64612fa80450b1e13047327f7bcc005a494af4ab321e4d4 280165 ranger_1.9.4.orig.tar.gz
+ 58963aaf6086008331fec661ac4c952bcbe36fbbafb4ed71cf8dd1d85ee9fdbf528412e43c0ceffcdd3b4e2361648f8a12b5043dc6108465854291db37c3c3f2 833 ranger_1.9.4.orig.tar.gz.asc
+ 8a0c10d6b72312ea94ce2b266bb364ae311c6907ffb955acd64a1aa78fbeb37f73d3a88a3bbdd69dbb84a7ccbc10ea679c444ad52882e04b00885395e1364e1e 12860 ranger_1.9.4-2.debian.tar.xz
+
+Package: rsync
+Format: 3.0 (quilt)
+Binary: rsync
+Architecture: any
+Version: 3.5.0+ds1-0+deb13u2
+Maintainer: Samuel Henrique <samueloph@debian.org>
+Uploaders: Paul Slootman <paul@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), libacl1-dev, libpopt-dev, liblz4-dev, libxxhash-dev (>= 0.8), libzstd-dev (>= 1.4), zlib1g-dev, libssl-dev, python3:native, python3-cmarkgfm:native, acl <!nocheck>, attr <!nocheck>
+Testsuite: autopkgtest
+Testsuite-Triggers: @builddeps@, adduser, build-essential, diffoscope, fakeroot, openssh-server, shunit2
+Homepage: https://rsync.samba.org/
+Vcs-Browser: https://salsa.debian.org/debian/rsync
+Vcs-Git: https://salsa.debian.org/debian/rsync.git
+Directory: pool/extra/r/rsync
+Package-List:
+ rsync deb net optional arch=any
+Files:
+ 4bb25f98af1c963ec7d1a2a0691f0a71 2201 rsync_3.5.0+ds1-0+deb13u2.dsc
+ 535745943fddf1b8113773a00fcedb06 1135808 rsync_3.5.0+ds1.orig.tar.xz
+ d4ed10dd710f78bfc571645546a2fe92 91120 rsync_3.5.0+ds1-0+deb13u2.debian.tar.xz
+Checksums-Sha1:
+ 83076a3fe0da6842ef8a763ddd2a353170c51fa0 2201 rsync_3.5.0+ds1-0+deb13u2.dsc
+ a7825c2f75be948bc1c9ad145f4273ca9a074751 1135808 rsync_3.5.0+ds1.orig.tar.xz
+ be3c1e21bd18aed9a6d48dc583054bf4ff45cbcb 91120 rsync_3.5.0+ds1-0+deb13u2.debian.tar.xz
+Checksums-Sha256:
+ b0e48635fb856621184c8c8ec468db43018f8ba7260b666ff9bc8c0ddef05bc8 2201 rsync_3.5.0+ds1-0+deb13u2.dsc
+ d5de0c8a95b00e0f50038ba04526bcbd5fe4f3ff97b4035bb97b084398bfbb60 1135808 rsync_3.5.0+ds1.orig.tar.xz
+ 01a96c672e41ad50a03b3f8db243cd0c182c9cf5319079aacd2fb660d30bbe0b 91120 rsync_3.5.0+ds1-0+deb13u2.debian.tar.xz
+Checksums-Sha512:
+ 614882877d064811c2135f5269d753d506646f7ba9d0538886690dc0a77b2c22d93759a3b3e15af6b0989971cb4e912006e679c06300b56b8dcc3ca96ad29acf 2201 rsync_3.5.0+ds1-0+deb13u2.dsc
+ 27cfd071485fb007662d6aa32e58ed13d7f7131f26878d5a69dde10138d19da5b0d42e5b87808d47f65a2b7dbfa24f0a0bda4bd0d562aaf0a0bbc0df8ae91fde 1135808 rsync_3.5.0+ds1.orig.tar.xz
+ c2e791edfdd4a8535ae31479c20ffd83bf8680ff20eab91013085ace1c44a3e60122937550c3fb4707f813a7e61e7b991304eb1ed6a6d4126b2c2e5fb9452586 91120 rsync_3.5.0+ds1-0+deb13u2.debian.tar.xz
+
+Package: rust-bat
+Format: 3.0 (quilt)
+Binary: librust-bat-dev, bat
+Architecture: any
+Version: 0.25.0-2
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Paride Legovini <paride@debian.org>, Helen Koike <helen@koikeco.de>, Sylvestre ledru <sylvestre@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, dh-shell-completions
+Build-Depends-Arch: cargo:native, rustc:native (>= 1.74), libstd-rust-dev, librust-ansi-colours-1+default-dev (>= 1.2-~~), librust-anyhow-1+default-dev (>= 1.0.86-~~), librust-bincode-1+default-dev, librust-bytesize-1+default-dev (>= 1.3.0-~~), librust-clap-4+cargo-dev (>= 4.4.12-~~), librust-clap-4+default-dev (>= 4.4.12-~~), librust-clap-4+wrap-help-dev (>= 4.4.12-~~), librust-clircle-0.6-dev (>= 0.6.1-~~), librust-console-0.15+default-dev (>= 0.15.10-~~), librust-content-inspector-0.2+default-dev (>= 0.2.4-~~), librust-encoding-rs-0.8+default-dev (>= 0.8.35-~~), librust-etcetera-0.8+default-dev, librust-flate2-1+default-dev, librust-git2-dev (<< 0.21-~~), librust-git2-dev (>= 0.19-~~), librust-globset-0.4+default-dev, librust-grep-cli-0.1+default-dev (>= 0.1.11-~~), librust-home-0.5+default-dev (>= 0.5.9-~~), librust-indexmap-2+default-dev (>= 2.3.0-~~), librust-indexmap-2+serde-dev (>= 2.3.0-~~), librust-itertools-0.13+default-dev, librust-nu-ansi-term-0.50+default-dev, librust-once-cell-1+default-dev (>= 1.20-~~), librust-path-abs-0.5-dev, librust-plist-1+default-dev (>= 1.7.0-~~), librust-regex-1+default-dev (>= 1.10.6-~~), librust-semver-1+default-dev, librust-serde-1+default-dev, librust-serde-derive-1+default-dev, librust-serde-with-3+macros-dev (>= 3.12.0-~~), librust-serde-yaml-0.9+default-dev (>= 0.9.28-~~), librust-shell-words-1+default-dev (>= 1.1.0-~~), librust-syntect-5+parsing-dev (>= 5.2.0-~~), librust-syntect-5+plist-load-dev (>= 5.2.0-~~), librust-syntect-5+regex-onig-dev (>= 5.2.0-~~), librust-syntect-5+yaml-load-dev (>= 5.2.0-~~), librust-thiserror-1+default-dev, librust-toml-0.8+default-dev (>= 0.8.19-~~), librust-toml-0.8+preserve-order-dev (>= 0.8.19-~~), librust-unicode-width-0.1+default-dev (>= 0.1.13-~~), librust-walkdir-2+default-dev (>= 2.5-~~), librust-wild-2+default-dev (>= 2.2-~~)
+Testsuite: autopkgtest
+Testsuite-Triggers: dh-cargo, librust-assert-cmd-2+default-dev, librust-expect-test-1+default-dev, librust-nix-0.29+term-dev, librust-predicates-3+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serial-test-2-dev, librust-tempfile-3+default-dev, librust-wait-timeout-0.2+default-dev, rustc
+Homepage: https://github.com/sharkdp/bat
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/bat
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/bat]
+Directory: pool/extra/r/rust-bat
+Package-List:
+ bat deb utils optional arch=any
+ librust-bat-dev deb utils optional arch=any
+Files:
+ c3ab0ec4917b77b3b757f2bcce82f160 4312 rust-bat_0.25.0-2.dsc
+ 1da5ec81c0754292370e3d3abe0bf88f 1289126 rust-bat_0.25.0.orig.tar.gz
+ 322d8635727b021ee96d4fa3ed2a08b3 8700 rust-bat_0.25.0-2.debian.tar.xz
+Checksums-Sha1:
+ 3a513e7ced89a5cbed644c1ef214e9f6cf0fa811 4312 rust-bat_0.25.0-2.dsc
+ e5859e8fbaf70cfe72c859300d3ad08e76032591 1289126 rust-bat_0.25.0.orig.tar.gz
+ b3501b44e371ee73265f02c772a8c1c95564350a 8700 rust-bat_0.25.0-2.debian.tar.xz
+Checksums-Sha256:
+ 9f68670471bd930e0874ab08a2244b642ba4612548c44d645cc9580f56ce8c77 4312 rust-bat_0.25.0-2.dsc
+ cae4a0c5a90a266608fb2a9f90936039dec635118b5c6c416a3d07226a6d595d 1289126 rust-bat_0.25.0.orig.tar.gz
+ cf9eace04626694f18fddfe75034c490453085f99858791ad7a45bb16b0dfb90 8700 rust-bat_0.25.0-2.debian.tar.xz
+Checksums-Sha512:
+ e02915fb5685d2a472002d33480b26a40b982d10bfbde5c8bbc919f45774dd11434c4d3e3cf877ad27a7160422cbcf2ecd77fb025d30cc8ff344961cceccd1fe 4312 rust-bat_0.25.0-2.dsc
+ 96f9e141be8454a9638fc9e72f265fae83e5a73a5e46947f931a9ecac87e988eef1677c57d126b4634ade400e0ff7c78822214bd1a3755e803c1eef1ce84c96d 1289126 rust-bat_0.25.0.orig.tar.gz
+ 0dfb887e7966964c24024ef72f157c22959b859b9bb4b04dc17e42d6d16e88636c7d07501f157bb783c7721b77c585e2d147f810a27421ff3e61b6d0093d5200 8700 rust-bat_0.25.0-2.debian.tar.xz
+
+Package: rust-du-dust
+Format: 3.0 (quilt)
+Binary: du-dust
+Architecture: any
+Version: 1.2.0-2
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Sylvestre Ledru <sylvestre@debian.org>, Alexander Kjäll <alexander.kjall@gmail.com>, NoisyCoil <noisycoil@tutanota.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, dh-shell-completions
+Build-Depends-Arch: cargo:native, rustc:native, libstd-rust-dev, librust-ansi-term-0.12+default-dev, librust-chrono-0.4+default-dev, librust-clap-4+default-dev (>= 4.4-~~), librust-clap-complete-4+default-dev (>= 4.4-~~), librust-clap-mangen-0.2+default-dev, librust-config-file-0.2+default-dev, librust-ctrlc-3+default-dev (>= 3.4-~~), librust-directories-5+default-dev, librust-lscolors-0.20+ansi-term-dev, librust-lscolors-0.20+default-dev, librust-portable-atomic-1+default-dev (>= 1.4-~~), librust-rayon-1+default-dev, librust-regex-1+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-stfu8-0.2+default-dev, librust-sysinfo-0.30+default-dev, librust-terminal-size-0.4+default-dev, librust-thousands-0.2+default-dev, librust-unicode-width-0.1+default-dev
+Homepage: https://github.com/bootandy/dust
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/du-dust
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/du-dust]
+Directory: pool/extra/r/rust-du-dust
+Package-List:
+ du-dust deb utils optional arch=any
+Files:
+ 37fe21a62b6e13c1081df2f575caa4db 2327 rust-du-dust_1.2.0-2.dsc
+ 42b5aab7a7d07bde6030dfa1807d47b5 116522 rust-du-dust_1.2.0.orig.tar.gz
+ 1e6f284653782e878d1d6d27eba9c535 3692 rust-du-dust_1.2.0-2.debian.tar.xz
+Checksums-Sha1:
+ ddaaa4e0974e3b9c7efa49aa452d1d967e6854d7 2327 rust-du-dust_1.2.0-2.dsc
+ 5a4bd2f4f27e556bc5569a2a5765503a3529a498 116522 rust-du-dust_1.2.0.orig.tar.gz
+ a73ff40111ed5cda34e88f6cb64bdae2af31b465 3692 rust-du-dust_1.2.0-2.debian.tar.xz
+Checksums-Sha256:
+ 15c97f5ca47078db48e84e6657969a16d90a4b4745e94a92d86cb82f1f7e9997 2327 rust-du-dust_1.2.0-2.dsc
+ 2d70c1bd0f51804e912349472cfd02f079ccabbc5d2d2feb94a71a197750a3db 116522 rust-du-dust_1.2.0.orig.tar.gz
+ 852a20cadae8773650f8f4a5bde37fd212e2f11955c53d02847b6f10926eccd7 3692 rust-du-dust_1.2.0-2.debian.tar.xz
+Checksums-Sha512:
+ f3bc9d91b88ae2d9d8d944abb9d34bdc2722cc56205e26157bea9c738ac52cdf78b2322d5ab875cf2b86d5f40316d74112182fa4c5f7074f5914c89855522f91 2327 rust-du-dust_1.2.0-2.dsc
+ 31aab588f1b6af890309bd711897cf25c0452feeef28128a0dc6d0e1c3751886b841f75bafddbe7d8b48f7fb520585e597e73c9775a72f72488142c452a47868 116522 rust-du-dust_1.2.0.orig.tar.gz
+ 6a5a576f9d92031a691f5af87dffb4c0f78d0e584c42fbf8e8142808c9fe6bbad7fef332c097941d6dbfb42e941630debba052d3632ff8cad33457d9548ddb1b 3692 rust-du-dust_1.2.0-2.debian.tar.xz
+
+Package: rust-eza
+Format: 3.0 (quilt)
+Binary: librust-eza-dev, eza
+Architecture: any
+Version: 0.21.0-1
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Ximin Luo <infinity0@debian.org>, Sylvestre Ledru <sylvestre@debian.org>, kpcyrd <git@rxv.cc>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, debhelper (>= 13), pandoc, bash-completion, fish-common, pkgconf
+Build-Depends-Arch: cargo:native, rustc:native (>= 1.81.0), libstd-rust-dev, librust-ansi-width-0.1+default-dev, librust-backtrace-0.3+default-dev, librust-chrono-0.4+clock-dev, librust-dirs-5+default-dev, librust-git2-0-dev, librust-glob-0.3+default-dev, librust-libc-0.2+default-dev, librust-locale-0.2+default-dev, librust-log-0.4+default-dev, librust-natord-plus-plus-2+default-dev, librust-nu-ansi-term-0.50+default-dev (>= 0.50.1-~~), librust-nu-ansi-term-0.50+derive-serde-style-dev (>= 0.50.1-~~), librust-nu-ansi-term-0.50+serde-dev (>= 0.50.1-~~), librust-number-prefix-0.4+default-dev, librust-once-cell-1+default-dev, librust-palette-0.7+std-dev, librust-path-clean-1+default-dev (>= 1.0.1-~~), librust-percent-encoding-2+default-dev (>= 2.3.1-~~), librust-phf-0.11+default-dev (>= 0.11.2-~~), librust-phf-0.11+macros-dev (>= 0.11.2-~~), librust-plist-1-dev (>= 1.7.0-~~), librust-proc-mounts-0.3+default-dev, librust-rayon-1+default-dev (>= 1.10.0-~~), librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-norway-0.9+default-dev, librust-terminal-size-0.4+default-dev, librust-timeago-0.4-dev, librust-unicode-width-0+default-dev, librust-uutils-term-grid-0.6+default-dev, librust-uzers-0.12+default-dev (>= 0.12.1-~~), librust-zoneinfo-compiled-0.5+default-dev (>= 0.5.1-~~)
+Testsuite: autopkgtest
+Testsuite-Triggers: dh-cargo, librust-criterion-0.5+default-dev, librust-criterion-0.5+html-reports-dev, librust-trycmd-0.14+default-dev, rustc
+Homepage: https://github.com/eza-community/eza
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/eza
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/eza]
+Directory: pool/extra/r/rust-eza
+Package-List:
+ eza deb utils optional arch=any
+ librust-eza-dev deb rust optional arch=any
+Files:
+ 636bdfe1a183b35224a8cda68c233d77 3633 rust-eza_0.21.0-1.dsc
+ 95c3c7af722c3765e5c0deac41c36aac 211920 rust-eza_0.21.0.orig.tar.gz
+ c6ea3267374ab8cbec3429fe2dd13ebb 10528 rust-eza_0.21.0-1.debian.tar.xz
+Checksums-Sha1:
+ c9c855256a9d1154a57f580abafbe499fee4e4cc 3633 rust-eza_0.21.0-1.dsc
+ 9fcdc3262e788d22f5a490fa3d5d55bbf26a8dc3 211920 rust-eza_0.21.0.orig.tar.gz
+ ed3899a81972d5700ab20fe96d0ea6a00f573132 10528 rust-eza_0.21.0-1.debian.tar.xz
+Checksums-Sha256:
+ 7e665e5df96fd1e231a8e1e365be8a1ff6736e5881c52e663bb459a1620e6a2b 3633 rust-eza_0.21.0-1.dsc
+ 2b0168caadbc3caa4a8a0f63bffc38931aa13c8e324b294ec93839187c626ff1 211920 rust-eza_0.21.0.orig.tar.gz
+ 1c85f829dd3a71e85fffe0828045b54966384b07de73a3769c9a83bcde530618 10528 rust-eza_0.21.0-1.debian.tar.xz
+Checksums-Sha512:
+ f0bad9ea8b663f3bfbf88898e16a9718607117e019823b501ac1f53cd5cc4acec22a29ece3bde3ee5c519594cfd21ec8e617d8538b14e6fad83d1cd5f21c7b44 3633 rust-eza_0.21.0-1.dsc
+ 23ae7cd41aa2b62da94ed2fdd1d82b3c56fd4fb1398bf4d6f82f0c0cf7976696bd4f9746b8c569f25b9b207f63472e2d524b942f23f8ff8bc7cfae8d236cd813 211920 rust-eza_0.21.0.orig.tar.gz
+ e20f25bfd9d52d3cdd59a7da1927c26f73f4b8ffa043ff09dbbcaa37ab303279d9ef01af3d14751d91a5f74efdfabf22b28696fd6c8572f88d24458618aa09b3 10528 rust-eza_0.21.0-1.debian.tar.xz
+
+Package: rust-gping
+Format: 3.0 (quilt)
+Binary: gping
+Architecture: any
+Version: 1.19.0-3
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Matthias Geiger <werdahias@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo
+Build-Depends-Arch: cargo:native, rustc:native, libstd-rust-dev, librust-anyhow-1+default-dev, librust-chrono-0.4+default-dev (>= 0.4.39-~~), librust-clap-4+default-dev (>= 4.5.23-~~), librust-clap-4+derive-dev (>= 4.5.23-~~), librust-clap-mangen-0.2+default-dev, librust-const-format-0.2+default-dev, librust-crossterm-0.27+default-dev, librust-idna+default-dev (<< 2-~~), librust-itertools-0.13+default-dev, librust-pinger-2+default-dev, librust-ratatui-0+crossterm-dev (>= 0.28-~~), librust-shadow-rs-1+default-dev, librust-shadow-rs-1-dev
+Homepage: https://github.com/orf/gping
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/gping
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/gping]
+Directory: pool/extra/r/rust-gping
+Package-List:
+ gping deb utils optional arch=any
+Files:
+ 5cd1acfad4553a52fc87cff30121861d 1923 rust-gping_1.19.0-3.dsc
+ 98f71d8639f7d7e34b8f6c73fc4f888a 20607 rust-gping_1.19.0.orig.tar.gz
+ 747fd603072555132714d4911c199248 4972 rust-gping_1.19.0-3.debian.tar.xz
+Checksums-Sha1:
+ 4674c00e4c70baf1b444f990821b541cdccdd698 1923 rust-gping_1.19.0-3.dsc
+ 421430db07995f8b11199f5d99e71ba7b4dac5bb 20607 rust-gping_1.19.0.orig.tar.gz
+ 513896471aff3807fd523ae378525c74cc1f4b02 4972 rust-gping_1.19.0-3.debian.tar.xz
+Checksums-Sha256:
+ dcb576cf72d2e0baf36943e8064b232849008ca425a9fc7359f81a973b54b14d 1923 rust-gping_1.19.0-3.dsc
+ e889da4d7f9fe550d07ff2bcb73e477fd5b01d1d0fff17a3bbffc73145f14fc7 20607 rust-gping_1.19.0.orig.tar.gz
+ 8178929e464510d44eb330daee828e4916ba1e1b33b63892e81f688ef9db2285 4972 rust-gping_1.19.0-3.debian.tar.xz
+Checksums-Sha512:
+ de54a45d57f3d3b9c13e6e5719ec471f2c2c774250b2adbfbb03344440c192541a40447a102eae38e8043bae176eca35ad18f658269d5f884188c432fb9e80c2 1923 rust-gping_1.19.0-3.dsc
+ cbbf2632870a9afbf0ba785969e29543e698fa5aeb0b9dd7f0e85fb6cd313bba066f33961bf0855c28cb3246bbd54e62062b3ee19be0e88c02ce79d532580149 20607 rust-gping_1.19.0.orig.tar.gz
+ 2a99309f0cb22d23f8846e1c62c61e6716f4dbae8c52cd2f66c9a6d1f6d98ca52062c98698e9e6eb7b432304986571736e7de12653272e9e92e092042e4a38c5 4972 rust-gping_1.19.0-3.debian.tar.xz
+
+Package: rust-hexyl
+Format: 3.0 (quilt)
+Binary: librust-hexyl-dev, hexyl
+Architecture: any
+Version: 0.8.0-2
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Wolfgang Silbermayr <wolfgang@silbermayr.at>
+Standards-Version: 4.4.1
+Build-Depends: debhelper (>= 11), dh-cargo (>= 18), cargo:native, rustc:native, libstd-rust-dev, librust-ansi-term-0.12+default-dev, librust-atty-0.2+default-dev, librust-clap-2+color-dev, librust-clap-2+default-dev, librust-clap-2+suggestions-dev, librust-clap-2+wrap-help-dev, librust-libc-0.2+default-dev, help2man
+Testsuite: autopkgtest
+Testsuite-Triggers: dh-cargo
+Homepage: https://github.com/sharkdp/hexyl
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/hexyl
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/hexyl]
+Directory: pool/extra/r/rust-hexyl
+Package-List:
+ hexyl deb utils optional arch=any
+ librust-hexyl-dev deb utils optional arch=any
+Files:
+ 96c42c65b51d4bedb91a0a1cefd0cd9c 2399 rust-hexyl_0.8.0-2.dsc
+ 850c21205e7cb32ce38c2ee4e94f2e57 22939 rust-hexyl_0.8.0.orig.tar.gz
+ 507b5af80da0f877365a841251818e6d 3236 rust-hexyl_0.8.0-2.debian.tar.xz
+Checksums-Sha1:
+ e3d327833663f704332dbaca982a656c968b8897 2399 rust-hexyl_0.8.0-2.dsc
+ 474d538896069e4e506b5d44eb3da142eb7e7f10 22939 rust-hexyl_0.8.0.orig.tar.gz
+ e99885386dc23de2bdc4af82bfea6419e665a2c4 3236 rust-hexyl_0.8.0-2.debian.tar.xz
+Checksums-Sha256:
+ e7d47510348e3d4d2d993d07d827dc143b03b9a38b143a5d88db982bdca1e7c7 2399 rust-hexyl_0.8.0-2.dsc
+ 3713303deef288951ebfc11ffe0bfa18725a7099cbfed5e231c4a470ce53376a 22939 rust-hexyl_0.8.0.orig.tar.gz
+ 513a06ac4c06008e70c1735aad578cdaa73984fdf39700b277cc27a8c0354024 3236 rust-hexyl_0.8.0-2.debian.tar.xz
+Checksums-Sha512:
+ 9ad74a61bb9bf759a9f984431849412758caafb63986cadd302107b3a183275fbaeb0726f9a5ffd2e8cf09ec3941a94e0173ddf5673a0b268cc2abc839bd4156 2399 rust-hexyl_0.8.0-2.dsc
+ 8a7d53858470b5305643bf1f9b4e792d5c7eddc296718bab5e7715af1c0a9fff0f29710cb09970a2c3a768202596431a2bb1667567a5c7aecffb48c449ea0df5 22939 rust-hexyl_0.8.0.orig.tar.gz
+ b162f8d2bd9545e01e44c06a2d8f4758e48c6e5a75fce6ff1a52eb958643eb7e50a51d7a6ec64d84a451551665931a31cd530ed084e54362a03be90283fac6a0 3236 rust-hexyl_0.8.0-2.debian.tar.xz
+
+Package: rust-hyperfine
+Format: 3.0 (quilt)
+Binary: hyperfine
+Architecture: any
+Version: 1.19.0-1
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Sylvestre Ledru <sylvestre@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, cargo:native, rustc:native (>= 1.76.0), libstd-rust-dev, librust-anyhow-1+default-dev, librust-clap-4+cargo-dev, librust-clap-4+color-dev, librust-clap-4+default-dev (>= 4.4.12-~~), librust-clap-4+error-context-dev, librust-clap-4+help-dev, librust-clap-4+suggestions-dev, librust-clap-4+usage-dev, librust-clap-4+wrap-help-dev, librust-clap-complete-4+default-dev (>= 4.2.1-~~), librust-colored-2+default-dev (>= 2.1-~~), librust-csv-1+default-dev (>= 1.3-~~), librust-indicatif-0.17+default-dev, librust-libc-0.2+default-dev, librust-nix-0.29+default-dev, librust-nix-0.29+zerocopy-dev, librust-rand-0.8+default-dev, librust-rust-decimal-1+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-shell-words-1+default-dev, librust-statistical-1+default-dev, librust-thiserror-1+default-dev, bash-completion, help2man
+Homepage: https://github.com/sharkdp/hyperfine
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/hyperfine
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/hyperfine]
+Directory: pool/extra/r/rust-hyperfine
+Package-List:
+ hyperfine deb utils optional arch=any
+Files:
+ b2347d1c4703d8fa26504d622f3ad558 2916 rust-hyperfine_1.19.0-1.dsc
+ caa7fb53b57e05489341e3a19f5d0b72 184626 rust-hyperfine_1.19.0.orig.tar.gz
+ 923971b4d35ddcb6124261e184d023f3 4288 rust-hyperfine_1.19.0-1.debian.tar.xz
+Checksums-Sha1:
+ 9a54318aa4138d501a62ae0ccc94420b2f9a14c2 2916 rust-hyperfine_1.19.0-1.dsc
+ 057741d34ff5354ab046482b88318f2c7c5c6c04 184626 rust-hyperfine_1.19.0.orig.tar.gz
+ db00204a93bba97020b5361224e40d2eae488bc7 4288 rust-hyperfine_1.19.0-1.debian.tar.xz
+Checksums-Sha256:
+ 18325134daf2d3c57e86de565bcc52c0d156dfdf6aa306f4afc42a12de87949d 2916 rust-hyperfine_1.19.0-1.dsc
+ 1b9ed60550a9126c3f4ab05528d8b89bd130c4fa2735f0b902c5271a4e44f51e 184626 rust-hyperfine_1.19.0.orig.tar.gz
+ 925d0d4d33334a4c78faf485846f7d0be52e548ba7ab2c2a612b253f9d5b8593 4288 rust-hyperfine_1.19.0-1.debian.tar.xz
+Checksums-Sha512:
+ ef16e718cb4495c397c1450b709b4d58523a3792903c8ea93f12511a409ac333ef1ded29365ddff80c327765954a2598069be9130cbdc22438e44822f46a5048 2916 rust-hyperfine_1.19.0-1.dsc
+ 5845034c5b9eacbcc0f4c1d0e53018ff714ea63f8a058536daf9f9a5b81df8bfcd21f2a53d1392abf92395026327a1f06ce5492cd49da0d6e42de4a1d23b88fc 184626 rust-hyperfine_1.19.0.orig.tar.gz
+ 95eb3369af53a5a7b97c240ac3253d7953464b2538d8c477bb1dce02a6c1d2aac03ece6576a5143e5c87a6b8eb230fb7be8bb47dc5e6e0210c3529c2f42d3b40 4288 rust-hyperfine_1.19.0-1.debian.tar.xz
+
+Package: rust-procs
+Format: 3.0 (quilt)
+Binary: procs
+Architecture: any
+Version: 0.14.10-2
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  NoisyCoil <noisycoil@tutanota.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, asciidoctor, dh-shell-completions
+Build-Depends-Arch: cargo:native, rustc:native (>= 1.74), libstd-rust-dev, librust-anyhow-1+default-dev, librust-byte-unit-5+default-dev (>= 5.1-~~), librust-chrono-0.4+clock-dev, librust-clap-4+default-dev (>= 4.4-~~), librust-clap-4+derive-dev (>= 4.4-~~), librust-clap-complete-4+default-dev (>= 4.4-~~), librust-console-0.15+default-dev, librust-directories-5+default-dev, librust-dockworker-0.7+default-dev, librust-getch-0.3+default-dev (>= 0.3.1-~~), librust-libc-0.2+default-dev, librust-minus-5+default-dev (>= 5.6-~~), librust-minus-5+search-dev (>= 5.6-~~), librust-minus-5+static-output-dev (>= 5.6-~~), librust-once-cell-1+default-dev, librust-pager-0.16+default-dev (>= 0.16.1-~~), librust-procfs-0.17+default-dev, librust-regex-1+default-dev (>= 1.11-~~), librust-serde-1+default-dev, librust-serde-derive-1+default-dev, librust-termbg-0.6+default-dev (>= 0.6.2-~~), librust-tokio-1+default-dev, librust-tokio-1+rt-dev, librust-toml-0.8+default-dev, librust-unicode-width-0.1+default-dev, librust-uzers-0.12+default-dev, librust-which-6+default-dev
+Homepage: https://github.com/dalance/procs
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/procs
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/procs]
+Directory: pool/extra/r/rust-procs
+Package-List:
+ procs deb utils optional arch=any
+Files:
+ 651baca1d5365d5aa3b614e1bb794d98 2486 rust-procs_0.14.10-2.dsc
+ 408ddb13528898337efccc37d1ef28c0 86918 rust-procs_0.14.10.orig.tar.gz
+ 81bdb2226a761a45c63b325d8716fcdc 6028 rust-procs_0.14.10-2.debian.tar.xz
+Checksums-Sha1:
+ ee16db48c35fdb2e76f989099630d9bd7ed32ea0 2486 rust-procs_0.14.10-2.dsc
+ 2e8143c3fb1b985171bc9d2e34e40190b601b3c2 86918 rust-procs_0.14.10.orig.tar.gz
+ 2d7ea509c97a25782e245deac323111053d69697 6028 rust-procs_0.14.10-2.debian.tar.xz
+Checksums-Sha256:
+ 3a08155e31847d8f56ef1ce8304f813266eda4418def47540bb66f9e2b0a7761 2486 rust-procs_0.14.10-2.dsc
+ f6a2677982576e9810579c303d631e4a9a9ae00bf7d80e5a5578feecb4b35be8 86918 rust-procs_0.14.10.orig.tar.gz
+ 09829e9c9ec976c7fa920bceaa693df06de82914477ee5b49ea70e91b112c2bc 6028 rust-procs_0.14.10-2.debian.tar.xz
+Checksums-Sha512:
+ 0c6d026d357c2bc717c5f5508a34b399e24d8fa550a4e23286f1cb0b4274b510aa47d9ef8b42d771210c63e9da26813f87ad8995e7945addef9900616570f416 2486 rust-procs_0.14.10-2.dsc
+ 51e071157cf091571c4c599c503eea435289013757d9095430e549a27d2cef6fec754e3ce219ee365e4838239bf53d0995fc9432251c2fa9853328f5772a247f 86918 rust-procs_0.14.10.orig.tar.gz
+ 96126bf3cce0dddd1574263fcc573369fd1cbf142d2b876bf2bfabacdfe07462e151c6115ac7c1a7a19d2f58a85dc00d13c501448ddee1ee6a8cea1f03f7446e 6028 rust-procs_0.14.10-2.debian.tar.xz
+
+Package: rust-sd
+Format: 3.0 (quilt)
+Binary: sd
+Architecture: any
+Version: 1.0.0-3
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Blair Noctis <n@sail.ng>
+Standards-Version: 4.6.2
+Build-Depends: debhelper (>= 12), dh-cargo (>= 25), cargo:native, rustc:native (>= 1.70.0), libstd-rust-dev, librust-ansi-term-0.12+default-dev (>= 0.12.1-~~), librust-clap-4+default-dev (>= 4.4.6-~~), librust-clap-4+deprecated-dev (>= 4.4.6-~~), librust-clap-4+derive-dev (>= 4.4.6-~~), librust-clap-4+wrap-help-dev (>= 4.4.6-~~), librust-is-terminal-0.4+default-dev (>= 0.4.9-~~), librust-memmap2-0+default-dev (>= 0.5-~~), librust-rayon-1+default-dev (>= 1.7-~~), librust-regex-1+default-dev (>= 1.10.2-~~), librust-tempfile-3+default-dev (>= 3.8.0-~~), librust-thiserror+default-dev (>= 1.0.49-~~), librust-unescape-0.1+default-dev
+Homepage: https://github.com/chmln/sd
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/sd
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/sd]
+Directory: pool/extra/r/rust-sd
+Package-List:
+ sd deb utils optional arch=any
+Files:
+ 3e356b3f5b14c4bd34a8089ce9557614 1903 rust-sd_1.0.0-3.dsc
+ 3cdf751f480950873c1f05a90605086f 29371 rust-sd_1.0.0.orig.tar.gz
+ 3ec01f13c81f6e22290aebbfccdf48eb 3492 rust-sd_1.0.0-3.debian.tar.xz
+Checksums-Sha1:
+ a63a772b12d81ba4d2df6ddfe4ae815eed8a5c66 1903 rust-sd_1.0.0-3.dsc
+ aafd719d2b308be09f73e1abae38456a9806b249 29371 rust-sd_1.0.0.orig.tar.gz
+ 835de810ece6e2da6ae6397f36671911969e60e4 3492 rust-sd_1.0.0-3.debian.tar.xz
+Checksums-Sha256:
+ 762d14350807b861a3f8084dfab957f84245f72f6c0b4292943b012f627de7cd 1903 rust-sd_1.0.0-3.dsc
+ 70613c41881ca1e5b69e6bb110f2ac499739c03a151b00e41e16090974b826a8 29371 rust-sd_1.0.0.orig.tar.gz
+ 18b6eef5373127abc11feac162dab353411e8fda7c88a6cfe4b21fe5fead25b9 3492 rust-sd_1.0.0-3.debian.tar.xz
+Checksums-Sha512:
+ 858034edf8eb3f591c971e750fb843722a1ff061075a94cc5dda3f641b7af1b8aa882c45dca635b02aaea676ee04c6bb01a77a846852fceff7f111bb9e873571 1903 rust-sd_1.0.0-3.dsc
+ f1aa5f0f547c61ede1d3550956d732dc6b55b40e9a68b2d12ad221e85953578ccdc47183d232645cd4cad170ef69063a13fb540ea94fdbe097f28ea5dcbcb0bc 29371 rust-sd_1.0.0.orig.tar.gz
+ cd258136aaa1d2646c3cf6c1c46bb2b4908e4088c5a0408e2c26913ce5cd62a9b0f7a020df069cf68c7e3af23025b23ad9ab86cce18816b24f034d70b72c4e57 3492 rust-sd_1.0.0-3.debian.tar.xz
+
+Package: rust-tealdeer
+Format: 3.0 (quilt)
+Binary: tealdeer
+Architecture: any
+Version: 1.7.2-1+deb13u1
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders: Blair Noctis <ncts@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, help2man
+Build-Depends-Arch: cargo:native, rustc:native (>= 1.75), libstd-rust-dev, librust-anyhow-1+default-dev, librust-app-dirs2-2+default-dev, librust-clap-4+cargo-dev, librust-clap-4+color-dev, librust-clap-4+derive-dev, librust-clap-4+error-context-dev, librust-clap-4+help-dev, librust-clap-4+std-dev, librust-clap-4+usage-dev, librust-clap-4+wrap-help-dev, librust-log-0.4+default-dev, librust-pager-0.16+default-dev, librust-reqwest-0.12+blocking-dev (>= 0.12.5-~~), librust-reqwest-0.12+native-tls-dev (>= 0.12.5-~~), librust-serde-1+default-dev (>= 1.0.21-~~), librust-serde-derive-1+default-dev (>= 1.0.21-~~), librust-toml-0.8+default-dev (>= 0.8.19-~~), librust-walkdir-2+default-dev (>= 2.0.1-~~), librust-yansi-1+default-dev, librust-zip-2+deflate-dev (>= 2.3.0-~~)
+Homepage: https://github.com/tealdeer-rs/tealdeer/
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/tealdeer
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/tealdeer]
+Directory: pool/extra/r/rust-tealdeer
+Package-List:
+ tealdeer deb utils optional arch=any
+Files:
+ 181d3362233fe7e3c9d6941181502ed9 2224 rust-tealdeer_1.7.2-1+deb13u1.dsc
+ 7de496c1326d91f335c5b25a147ae568 48003 rust-tealdeer_1.7.2.orig.tar.gz
+ 17a66ed8fcca04f410ea8943862f740a 4348 rust-tealdeer_1.7.2-1+deb13u1.debian.tar.xz
+Checksums-Sha1:
+ 61a7ba56c0badeb5c10f0f20087288697e7c718b 2224 rust-tealdeer_1.7.2-1+deb13u1.dsc
+ 942bfa91b3fcdcac06598eb83a7f74fb10736b21 48003 rust-tealdeer_1.7.2.orig.tar.gz
+ 941b7e204a63ff9d0f7d9732f3850779cf8cf088 4348 rust-tealdeer_1.7.2-1+deb13u1.debian.tar.xz
+Checksums-Sha256:
+ 8f006c70750796cfebebcde42a178a09e23e1df1b8fd4a74ade23bcd2b874246 2224 rust-tealdeer_1.7.2-1+deb13u1.dsc
+ c9bbd8612f926f91467172341a79b133aa8d93152dbe8707a8068c500d904b30 48003 rust-tealdeer_1.7.2.orig.tar.gz
+ 6c06ee89ddf0cfc80f2c1a9b9279a74c4a038e84c55b81ea121289f2f5a4c55b 4348 rust-tealdeer_1.7.2-1+deb13u1.debian.tar.xz
+Checksums-Sha512:
+ 437847f5873b70f13e4f54b7c50d6aa321bae0619f68e516571221558baa550f437d61664c6f940d16e03b5374f27475714a699eb332f9d732a3bf2ee06f3465 2224 rust-tealdeer_1.7.2-1+deb13u1.dsc
+ fa67dad08dc33a5d29c9133dab7557c1405b8e9f2312f1a61078ca8fc68bf9fbde76e438eb7fad8e552843ec600ec30d711934ed603ef1597dc49f9862af38c4 48003 rust-tealdeer_1.7.2.orig.tar.gz
+ 8d6a9ac09dc66704fed8f196b0278927276b68b3ece9848b89146121349100a3959de56fbdcb490a70adad8b89cf56b0d68c10ae3c0f5562527917ba76b6d381 4348 rust-tealdeer_1.7.2-1+deb13u1.debian.tar.xz
+
+Package: rust-tokei
+Format: 3.0 (quilt)
+Binary: librust-tokei-dev, tokei
+Architecture: any
+Version: 12.1.2-6
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Sylvestre Ledru <sylvestre@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, help2man
+Build-Depends-Arch: cargo:native, rustc:native, libstd-rust-dev, librust-aho-corasick-1+default-dev (>= 1.1-~~), librust-clap-2+default-dev (>= 2.33.3-~~), librust-crossbeam-channel-0.5+default-dev, librust-dashmap+default-dev (>= 4.0.1-~~), librust-dashmap+serde-dev (>= 4.0.1-~~), librust-dirs-5+default-dev, librust-encoding-rs-io-0.1+default-dev (>= 0.1.7-~~), librust-env-logger-0+default-dev (>= 0.8.2-~~), librust-grep-searcher-0.1+default-dev (>= 0.1.7-~~), librust-ignore-0.4+default-dev (>= 0.4.17-~~), librust-log-0.4+default-dev (>= 0.4.11-~~), librust-num-format-0.4+default-dev, librust-once-cell-1+default-dev (>= 1.5.2-~~), librust-parking-lot-0.12+default-dev, librust-rayon-1+default-dev (>= 1.5.0-~~), librust-regex-1+default-dev (>= 1.4.3-~~), librust-serde-1+default-dev (>= 1.0.118-~~), librust-serde-1+derive-dev (>= 1.0.118-~~), librust-serde-1+rc-dev (>= 1.0.118-~~), librust-serde-json-1+default-dev (>= 1.0.61-~~), librust-tera-1+default-dev (>= 1.6.1-~~), librust-terminal-size-0+default-dev (>= 0.3-~~), librust-toml-0.5+default-dev (>= 0.5.8-~~)
+Testsuite: autopkgtest
+Testsuite-Triggers: dh-cargo, librust-git2-dev, librust-regex-1+default-dev, librust-tempfile-3+default-dev, rustc
+Homepage: https://tokei.rs
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/tokei
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/tokei]
+Directory: pool/extra/r/rust-tokei
+Package-List:
+ librust-tokei-dev deb rust optional arch=any
+ tokei deb utils optional arch=any
+Files:
+ b032060b60f152c661e2f2e7dfdb9f6d 3308 rust-tokei_12.1.2-6.dsc
+ 1cacd081f5383ceb52e338c635b43fae 45185 rust-tokei_12.1.2.orig.tar.gz
+ 715f70b202ffdac9e0429ef0ff617696 5956 rust-tokei_12.1.2-6.debian.tar.xz
+Checksums-Sha1:
+ 5426fef6f3b51fe913532db69d550e2c9a55b85e 3308 rust-tokei_12.1.2-6.dsc
+ 2fcd5a2b905b15dd61e28bd7c48ec81f0bb546a7 45185 rust-tokei_12.1.2.orig.tar.gz
+ 952014b09006f65637d98ef5d95a45fbe91a1d9c 5956 rust-tokei_12.1.2-6.debian.tar.xz
+Checksums-Sha256:
+ cd0aeb4947c70ebccd4b559a7614880dcf280d632df86cf280a1a756bdba41e3 3308 rust-tokei_12.1.2-6.dsc
+ a41f915e075a8a98ad64a5f7be6b7cc1710fc835c5f07e4a3efcaeb013291c00 45185 rust-tokei_12.1.2.orig.tar.gz
+ 1e58dec8fcd8d22d837c29ee4f2198ee2e140fdb32cbe5c740263402f16b8e2f 5956 rust-tokei_12.1.2-6.debian.tar.xz
+Checksums-Sha512:
+ ce11d951e1a76d680e9c176af1684e29fc28cb004b87b5c237c8b7268a01e3c8c93b79ddab326aa8ff5a00b5abe5a057f96124e4837beaa07ec9e3ecc4b87108 3308 rust-tokei_12.1.2-6.dsc
+ b242f706230ed9b7c8cefa504f0067d3dd91b7aeadba0322d7c4ed79766e377273ff3c9183966a57ac40a6aa5903157b7b78e1acd778ba0326035c0667347024 45185 rust-tokei_12.1.2.orig.tar.gz
+ cfa9ee2cdd94f818b195d76664681af7704c5fb3cffcba339ad1a7e0c97b8c627f8ec33eafd7c4103516b77acd9a2cf7d4c0b7c7c283ecc0f209c2eb3228a0c0 5956 rust-tokei_12.1.2-6.debian.tar.xz
+
+Package: rust-zoxide
+Format: 3.0 (quilt)
+Binary: zoxide
+Architecture: any
+Version: 0.9.7-1
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:  Sylvestre Ledru <sylvestre@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-sequence-cargo, cargo:native, rustc:native, libstd-rust-dev, librust-anyhow-1+default-dev (>= 1.0.32-~~), librust-bincode-1+default-dev, librust-clap-4+default-dev, librust-clap-4+derive-dev, librust-clap-complete-4+default-dev, librust-clap-complete-fig-4+default-dev, librust-color-print-0.3+default-dev, librust-dirs+default-dev (>= 4.0.0-~~), librust-dirs+default-dev (<< 6.0-~~), librust-dunce-1+default-dev (>= 1.0.1-~~), librust-fastrand+default-dev (>= 1.9.0-~~), librust-glob-0.3+default-dev, librust-nix-0+fs-dev, librust-nix-0+user-dev, librust-ouroboros-0+default-dev, librust-rinja-0.3-dev (>= 0.3.2-~~), librust-serde-1+default-dev (>= 1.0.116-~~), librust-serde-1+derive-dev (>= 1.0.116-~~), help2man
+Homepage: https://github.com/ajeetdsouza/zoxide
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/zoxide
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/zoxide]
+Directory: pool/extra/r/rust-zoxide
+Package-List:
+ zoxide deb utils optional arch=any
+Files:
+ f9fcb0a43fc0655980bb31b82fc72b3c 2705 rust-zoxide_0.9.7-1.dsc
+ a1dbf5f0592c83df7e32846e317bb375 2008632 rust-zoxide_0.9.7.orig.tar.gz
+ f54585cbda00cadacd39a6a18595cc65 4036 rust-zoxide_0.9.7-1.debian.tar.xz
+Checksums-Sha1:
+ 87ff1e425e97b2a0ef90bf96e8929f0db793e211 2705 rust-zoxide_0.9.7-1.dsc
+ 4da8e66cf004cf318f472bd0b62d02c9e29c8467 2008632 rust-zoxide_0.9.7.orig.tar.gz
+ 6fbc1dcbeffccb1329ebaf68db9b78d434036a5f 4036 rust-zoxide_0.9.7-1.debian.tar.xz
+Checksums-Sha256:
+ 938f37df04a00cb7f49b9006b3e8a165dccc1cf2d489a2363f77b7b2086087e3 2705 rust-zoxide_0.9.7-1.dsc
+ 7f308a490629807e55784c12821865cacf474412cfe32166ffffd1277f628b77 2008632 rust-zoxide_0.9.7.orig.tar.gz
+ ed8e5f81091076b45fe718a8489e4975d02d33da0dc7071b25751e9d6de345e5 4036 rust-zoxide_0.9.7-1.debian.tar.xz
+Checksums-Sha512:
+ 327fa0ced3840bc7e5e8be64fce735051cf9d65c069621eb8c2a6103348404424e300503ab9254c37bf40d53604574f9c2af371f6fb41c4957eb965423c39622 2705 rust-zoxide_0.9.7-1.dsc
+ c6294696e63b3fa884424b1378f74719ef62b0261be9325160a02cacbe609645b31a37be35d8b3a8b68feb21a3333034803855f668c949169f6715c9c3019d62 2008632 rust-zoxide_0.9.7.orig.tar.gz
+ 755abd15cce2ff34a74a58212dd947e461ddc4d811c0f595d1855d905f453febb3cc4a7e04e80d0a01c4e54e752470b058e78eda6c68cddb222ca2dc4234c192 4036 rust-zoxide_0.9.7-1.debian.tar.xz
+
+Package: smartmontools
+Format: 3.0 (quilt)
+Binary: smartmontools
+Architecture: any
+Version: 7.4-3
+Maintainer: Dmitry Smirnov <onlyjob@debian.org>
+Uploaders: Florian Maier <contact@marsmenschen.com>, Jonathan Dowland <jmtd@debian.org>,
+Standards-Version: 4.6.0
+Build-Depends: autoconf, automake, debhelper-compat (= 13), freebsd-glue [kfreebsd-any], libcam-dev [kfreebsd-any], libcap-ng-dev [linux-any], libselinux1-dev [linux-any], libusb2-dev [kfreebsd-any], libsystemd-dev [linux-any], pkgconf
+Homepage: https://www.smartmontools.org/
+Vcs-Browser: https://salsa.debian.org/debian/smartmontools
+Vcs-Git: https://salsa.debian.org/debian/smartmontools.git
+Directory: pool/extra/s/smartmontools
+Package-List:
+ smartmontools deb utils optional arch=any
+Files:
+ d700f206376ee0d042aab9e55e844d27 2150 smartmontools_7.4-3.dsc
+ 865fc5ba985c85271bd1f8eb6edf1750 809336 smartmontools_7.4.orig.tar.xz
+ 71759597282c4700c54e67755519a5da 37612 smartmontools_7.4-3.debian.tar.xz
+Checksums-Sha1:
+ 6f2b865f0ef49dfa0c2726afb441546c6d01e511 2150 smartmontools_7.4-3.dsc
+ 625a79f2e8a4e544eeff427c20d3341d07cc7a44 809336 smartmontools_7.4.orig.tar.xz
+ 1044a1e58af3f0f47408d1a70a57bba1ac56b310 37612 smartmontools_7.4-3.debian.tar.xz
+Checksums-Sha256:
+ f412e784ea01700bc555dbe6666239bc0d38e5c11e3269db7e04f6fad19b8f81 2150 smartmontools_7.4-3.dsc
+ 0b509b802d7c34aa1d3ceba21bf57169fddcc76badff33655dbc5d09f48e3e56 809336 smartmontools_7.4.orig.tar.xz
+ 5cb1450dad00bde6423faf79343a88a675b2168d354f912ba39850c67eb235c9 37612 smartmontools_7.4-3.debian.tar.xz
+Checksums-Sha512:
+ eca4ddb2db96dff123a82ad4d3f7dc1f59b7d3ae000b7252ed29b8bdcef7ae138bd513abeba2a4201e8b1a989075fd6bf99884f7a39488b0d5c60d5ddf42c6df 2150 smartmontools_7.4-3.dsc
+ 23991f093b18439f199c6873ea3c570941a28291c1fec56dff5237acccc90b3f73d03ffe1d9673226654b06208e42ababc918f3b16e73d789588a011633a98a5 809336 smartmontools_7.4.orig.tar.xz
+ 976e80e22da20813c3d672e31ec71d75ca72787962ce548c35fa61b5dbd43e7a2187e2ab1f5ccacf0c63de0a3542876ab735f57923c040eb66fbe358ffda6b69 37612 smartmontools_7.4-3.debian.tar.xz
+
+Package: speedtest-cli
+Format: 3.0 (quilt)
+Binary: speedtest-cli
+Architecture: all
+Version: 2.1.3-3
+Maintainer: Jonathan Carter <jcc@debian.org>
+Standards-Version: 4.6.1
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-setuptools
+Homepage: https://github.com/sivel/speedtest-cli/
+Vcs-Browser: https://salsa.debian.org/python-team/packages/speedtest-cli
+Vcs-Git: https://salsa.debian.org/python-team/packages/speedtest-cli.git
+Directory: pool/extra/s/speedtest-cli
+Package-List:
+ speedtest-cli deb utils optional arch=all
+Files:
+ 9940fa31564867cf36cd2b7bf8090987 1985 speedtest-cli_2.1.3-3.dsc
+ 08c431f2f398880745c4f0564962b9e2 24771 speedtest-cli_2.1.3.orig.tar.gz
+ 89327bc0658905e6e9d3833c921d93cc 3588 speedtest-cli_2.1.3-3.debian.tar.xz
+Checksums-Sha1:
+ 38d6f0111e8f456f3bfd48111725f64450520f67 1985 speedtest-cli_2.1.3-3.dsc
+ 0408c3d6466a08dcad442b93cc3b7c340c602f28 24771 speedtest-cli_2.1.3.orig.tar.gz
+ cbd3967dffa9c55d420b4d2f0cfbdd7f7060f2a0 3588 speedtest-cli_2.1.3-3.debian.tar.xz
+Checksums-Sha256:
+ ab0193747069de0d1f975633b8a83c723705e82026ca3d1272486684ef644a01 1985 speedtest-cli_2.1.3-3.dsc
+ 45e3ca21c3ce3c339646100de18db8a26a27d240c29f1c9e07b6c13995a969be 24771 speedtest-cli_2.1.3.orig.tar.gz
+ d3c7da5de03a33f7598aa1ce1355c1a89c51c1dd120a6e9f2594825453c515db 3588 speedtest-cli_2.1.3-3.debian.tar.xz
+Checksums-Sha512:
+ b239b35cbd3315cfb0d48310d127202c11892e5911f0f922934fded8c74de196fa9b68a86a9837617ef80570683500befbd6e630e36118741b0de5c61b8248e9 1985 speedtest-cli_2.1.3-3.dsc
+ e2ecd9b4eea95e3641045c3da217ec5a39846b26c1f773fdd31c6ffe3cb5e35341320fc1992f865af48afd1a704c4d4224f9ec4048abb69131ee2f32385ae94c 24771 speedtest-cli_2.1.3.orig.tar.gz
+ f411217d707d6f8d8ec46a3ae5a3976f95230325eeb8fceb7d9ef12398c2bba7826dbee46f958e4bb0b3be677510e25e7f6d514d3e0973d4124f094e3e0d0c9f 3588 speedtest-cli_2.1.3-3.debian.tar.xz
+
+Package: tree
+Format: 3.0 (quilt)
+Binary: tree
+Architecture: any
+Version: 2.2.1-1
+Maintainer: Florian Ernst <florian@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13)
+Testsuite: autopkgtest
+Testsuite-Triggers: clitest
+Homepage: http://oldmanprogrammer.net/source.php?dir=projects/tree
+Vcs-Browser: https://salsa.debian.org/debian/tree-packaging
+Vcs-Git: https://salsa.debian.org/debian/tree-packaging.git
+Directory: pool/extra/t/tree
+Package-List:
+ tree deb utils optional arch=any
+Files:
+ 1e305613e5ac73eaef0d4b3fc82a23db 1869 tree_2.2.1-1.dsc
+ 6a0a8e8a0904efdba1faff9f8399cb88 65505 tree_2.2.1.orig.tar.gz
+ 1c86c3d4f104be9d8c19f6743a97b998 9108 tree_2.2.1-1.debian.tar.xz
+Checksums-Sha1:
+ a19e83cbe0c42f7ed612345ddb8c4221a1217bec 1869 tree_2.2.1-1.dsc
+ 17caabcce65f80975a0442ad049176d9099cd45e 65505 tree_2.2.1.orig.tar.gz
+ 5281b5c29ef3ded6eaec4fbf336d2ad9a442c36e 9108 tree_2.2.1-1.debian.tar.xz
+Checksums-Sha256:
+ 812efddbe39e86a1377cc744e5e198f1333442fe417cb14f44075cd6cb311187 1869 tree_2.2.1-1.dsc
+ 68ac45dc78c0c311ada06200ffc3c285e74223ba208061f8d15ffac25e44b2ec 65505 tree_2.2.1.orig.tar.gz
+ cea317d7c9e7a748ea759a5bc9e2c485b5f010bfc88fe606024626b68b4c6cf6 9108 tree_2.2.1-1.debian.tar.xz
+Checksums-Sha512:
+ 08a75f516972c8a5374d181a761770458267523fc7612909c1cf87fa3757bccd4c26b7974c0fd35cd10fee974a9cab2bb3daa50eff9d366b12f81a9641123380 1869 tree_2.2.1-1.dsc
+ 198282730a41c0311eca4d7e1d2db45fc7b42bf12d2f5a7ef47e295715f416df6812bb20e3af8c2550281894cd961f4c569080a4914c6d478d3d18d364435da9 65505 tree_2.2.1.orig.tar.gz
+ 6fc092a9c446f79bb3dbbaf9624cd43a650dc24348df0e04be50c36441fdafb1844352cbe1310387119e169569e5d6cbdf037562d5c0af223561e42008124cd7 9108 tree_2.2.1-1.debian.tar.xz
+
+Package: trippy
+Format: 3.0 (quilt)
+Binary: trippy
+Architecture: any
+Version: 0.12.2+dfsg-1
+Maintainer: Blair Noctis <ncts@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-shell-completions
+Build-Depends-Arch: cargo, rustc (>= 1.75), libstd-rust-dev, librust-anyhow-dev, librust-arrayvec-dev, librust-bitflags-dev, librust-caps-dev, librust-chrono-dev, librust-clap-dev, librust-clap-complete-dev, librust-clap-mangen-dev, librust-comfy-table-dev, librust-crossbeam-dev, librust-crossterm-dev, librust-csv-dev, librust-derive-more-dev, librust-dns-lookup-dev, librust-encoding-rs-io-dev, librust-etcetera-dev, librust-hex-literal-dev, librust-hickory-resolver-dev, librust-humantime-dev, librust-indexmap-dev, librust-insta-dev, librust-ipnetwork-dev, librust-itertools-dev, librust-maxminddb-dev, librust-mockall-dev, librust-nix-dev, librust-parking-lot-dev, librust-paste-dev, librust-petgraph-dev, librust-pretty-assertions-dev, librust-rand-dev, librust-ratatui-dev, librust-serde-dev, librust-serde-json-dev, librust-serde-with-dev, librust-socket2-dev, librust-strum-dev, librust-sys-locale-dev, librust-tracing-chrome-dev, librust-test-case-dev, librust-thiserror-dev, librust-tokio-dev, librust-tokio-util-dev, librust-toml-dev (>= 0.8), librust-tracing-dev, librust-tracing-subscriber-dev, librust-widestring-dev
+Homepage: https://github.com/fujiapple852/trippy
+Vcs-Browser: https://salsa.debian.org/debian/trippy
+Vcs-Git: https://salsa.debian.org/debian/trippy.git
+Directory: pool/extra/t/trippy
+Package-List:
+ trippy deb net optional arch=any
+Files:
+ c8173aac3513b8f2f4f1dc613f0452c1 2415 trippy_0.12.2+dfsg-1.dsc
+ 1e7edab196e289d575dcd826be2dcf52 308756 trippy_0.12.2+dfsg.orig.tar.xz
+ d4e343c10a320f89d388358a9991a5c7 5300 trippy_0.12.2+dfsg-1.debian.tar.xz
+Checksums-Sha1:
+ c369d3239f4483dda66fee111d08b1212504f583 2415 trippy_0.12.2+dfsg-1.dsc
+ c398be7b8c5c6926dfd13e773da9c576a87c9049 308756 trippy_0.12.2+dfsg.orig.tar.xz
+ e180cd6ad23fea5ab1ac554c6c7bcc9cc6d4012d 5300 trippy_0.12.2+dfsg-1.debian.tar.xz
+Checksums-Sha256:
+ 835320b39048c49567fb461c2b0bdef44ab5a05f124cf78697d18d6af296a273 2415 trippy_0.12.2+dfsg-1.dsc
+ 26c85080300358add38ed5f738f9d689e6f47fcc40d947eb09fe51615aba559e 308756 trippy_0.12.2+dfsg.orig.tar.xz
+ f89b7e3a3f969f700e51fe819b03a6ea2b49757177ded85d67497492f127ebb5 5300 trippy_0.12.2+dfsg-1.debian.tar.xz
+Checksums-Sha512:
+ af936f9eb2cbc919195c4b79d5b740cd4d584a969514b7b183800bed4ecef6fdc6c6d5796e7de3a818e56e89d383b79237400bbc8bd3c599c75423b073e286e1 2415 trippy_0.12.2+dfsg-1.dsc
+ cdd66fd01eef3a06bbf27b960b51d383c45323dea1259a45205f937b79c1b5d40284080037f97647b3ea2e38449edfa92e3f8ecfe936011591f4dab984948cbb 308756 trippy_0.12.2+dfsg.orig.tar.xz
+ 926aadf26e7ef13d824305dda1955248895f3cb1dce5dbd82f628427d7f9444d505a1f9e1b698cb9db9410a569481e094028e5de07b7e4767fb99bd98c3683c9 5300 trippy_0.12.2+dfsg-1.debian.tar.xz
+
+Package: vnstat
+Format: 3.0 (quilt)
+Binary: vnstat, vnstati
+Architecture: any
+Version: 2.13-1
+Maintainer: Christian Göttsche <cgzones@googlemail.com>
+Uploaders: Rob Savoury <savoury@savos.tech>
+Standards-Version: 4.7.0
+Build-Depends: check <!nocheck>, debhelper-compat (= 13), dh-cruft, libgd-dev, libsqlite3-dev
+Testsuite: autopkgtest
+Homepage: https://humdi.net/vnstat/
+Vcs-Browser: https://salsa.debian.org/debian/vnstat
+Vcs-Git: https://salsa.debian.org/debian/vnstat.git
+Directory: pool/extra/v/vnstat
+Package-List:
+ vnstat deb net optional arch=any
+ vnstati deb net optional arch=any
+Files:
+ 119f2081b27994e6378b7c99ac7f1067 2200 vnstat_2.13-1.dsc
+ c5a0b17b6585fca6f7d51999c7085330 336647 vnstat_2.13.orig.tar.gz
+ 4cad9f5ee87013c680acb9f266dd5c1a 833 vnstat_2.13.orig.tar.gz.asc
+ 8402bc24e4a8f094a1a1359c3f1ea4ca 12136 vnstat_2.13-1.debian.tar.xz
+Checksums-Sha1:
+ 4290a9e996bdcb3b305e2b7841021067c9f59348 2200 vnstat_2.13-1.dsc
+ 6ec461f5689e4d8f554e3bf2be57558ea837391f 336647 vnstat_2.13.orig.tar.gz
+ b1ce2fcc85446fc987632047d5f711dcb24b2687 833 vnstat_2.13.orig.tar.gz.asc
+ 791078a7a9af246504e346863d426c4c02a7b4ff 12136 vnstat_2.13-1.debian.tar.xz
+Checksums-Sha256:
+ 5def4b33164c4598aff36b4732ca3cfd089a5cbe8c476b0236334c1c9e35ad4f 2200 vnstat_2.13-1.dsc
+ c9fe19312d1ec3ddfbc4672aa951cf9e61ca98dc14cad3d3565f7d9803a6b187 336647 vnstat_2.13.orig.tar.gz
+ 3c0969521805fc2a6f101275bf4b68d077db2593bb81e9d0b38815b8ab103293 833 vnstat_2.13.orig.tar.gz.asc
+ 3b5f253bbc0b92d27a60a586578d060cdeac6c887ec2dfb05f8f64d131c74f38 12136 vnstat_2.13-1.debian.tar.xz
+Checksums-Sha512:
+ f424f942c5354eb109f2265705ec3d4835b0cf320577ffc75d88bb80dde6ac493483044db8d627c1a624b44f7b018265057419d34f8efb8be57e3eb8cf73527e 2200 vnstat_2.13-1.dsc
+ 9b5d7b5085ab2ae39fd6b0d59afe56eb927b6e4ca1ca30ee7710afe2a412c4a1a8d756e095e9c3c81d182e3d6bb2efcd9a2a266e0048cac249477a09c1368969 336647 vnstat_2.13.orig.tar.gz
+ 36503ce73f3ed57e576cc83528df9815549e39aec6790c3e566fd41c885a940cc9e64f195090ed4ed314bca0eb25d05bfc9e7451cc7a6ebc11dbe01a3051a833 833 vnstat_2.13.orig.tar.gz.asc
+ f2b8dd39ad26fecaaf5b8d34c82ffd84362902a5b89b748d6811bc5445ff28677d33d834e8a5d494abbbd84040e1f2ee8e0938215516bf19ed870cc36a91f93f 12136 vnstat_2.13-1.debian.tar.xz
+
+Package: yq
+Format: 3.0 (quilt)
+Binary: yq
+Architecture: all
+Version: 3.4.3-2
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders:  Christoph Martin <martin@uni-mainz.de>,
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), dh-sequence-python3, help2man, jq, python3-all, python3-argcomplete, python3-pip, python3-pytest, python3-setuptools-scm, python3-tomlkit, python3-xmltodict, python3-yaml
+Testsuite: autopkgtest-pkg-pybuild
+Homepage: https://github.com/kislyuk/yq
+Vcs-Browser: https://salsa.debian.org/python-team/packages/yq
+Vcs-Git: https://salsa.debian.org/python-team/packages/yq.git
+Directory: pool/extra/y/yq
+Package-List:
+ yq deb utils optional arch=all
+Files:
+ 2842524151d460a165b3c5a1024d5d10 2078 yq_3.4.3-2.dsc
+ c523141a0d1793077d1ec57a31bde34d 27205 yq_3.4.3.orig.tar.gz
+ 9629656d21eddf1756eb957e1fa8231f 2596 yq_3.4.3-2.debian.tar.xz
+Checksums-Sha1:
+ 472ec232de3b8dd92814ae306ae8ede6b08ce33c 2078 yq_3.4.3-2.dsc
+ c98fc63eb416a54f868dfb605a596c4af81f3641 27205 yq_3.4.3.orig.tar.gz
+ 5876f726f53bf890e1e4bf8a5b42fae56515a128 2596 yq_3.4.3-2.debian.tar.xz
+Checksums-Sha256:
+ 74bfbee034eaff28b0fac1c3139c277a85ba7282a71034d78035fb750bfda4c2 2078 yq_3.4.3-2.dsc
+ f5ca6c080e52ab37e0e9c7c03fb75971a72cafc31ddd49e6cc8ee9f7e9fb89ac 27205 yq_3.4.3.orig.tar.gz
+ 0b34404cbbf358c7113e3ee3b8797e0be948276264e169b1ac76067e7e921659 2596 yq_3.4.3-2.debian.tar.xz
+Checksums-Sha512:
+ 9e03d9408f3c96745f0dc8924ac0a78f2771bbf19ca9d8cf9c96281c01deeb74bc7227339e913d7d2bddddbab74ee3644d05f845c7e483b8f139b7dbeca9532e 2078 yq_3.4.3-2.dsc
+ f63922a4480e3b7308cd86d899a66d365b779d0d13c5f83625df5894f2a870f1302dd8ce315d68f2afbd0acf887b4c0f9442e23d4a828a644551fc417cdfc9c5 27205 yq_3.4.3.orig.tar.gz
+ 79bf357f3ff9c835847ef936fa6d28c59f37a5ab922a9756c39f23de2a4a8db749caa85d226e237c3e08e63a807bb85f62652432182deaaa61d74b32599d7be0 2596 yq_3.4.3-2.debian.tar.xz
+

@@ -1,0 +1,374 @@
+Package: aetheris-archive-keyring
+Architecture: all
+Version: 2026.12.09
+Priority: important
+Section: misc
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 15
+Filename: pool/main/a/aetheris-archive-keyring/aetheris-archive-keyring_2026.12.09_all.deb
+Size: 2052
+MD5sum: 2464200aee39495e9c6b0ad2d69318b9
+SHA1: d6a23fd62ab114a7112cf8aa2fd4375b569ce5d8
+SHA256: deabbdab8fc06467b15a3a092d14f4f7539ce2a68d1733e4bcf800f3c757d27e
+SHA512: 1e24506e6e37760856673862ba242d6435b8ac7976bb1218df49f52b2ee796e2313ea22bfce447265545d532b88bf7bdb682f2ba28814cc28771bb24c35d8780
+Description: Aetheris repository signing key and source
+ Installs the public key that signs the Aetheris package repository and the
+ apt source that points to it, so `aether update` receives Aetheris updates
+ and apt refuses any package index that the Aetheris key did not sign.
+
+Package: aetheris-dev
+Architecture: all
+Version: 0.3.8
+Priority: optional
+Section: metapackages
+Source: aetheris-editions
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 9
+Depends: aetheris-home, aetheris-embedded, build-essential, cmake, git, pkg-config, gdb, clang, lldb, rustc, cargo
+Filename: pool/main/a/aetheris-editions/aetheris-dev_0.3.8_all.deb
+Size: 2972
+MD5sum: 934b10f4b7c72cd9ac5c7afa3de131ba
+SHA1: 11b52b30fc2380ce7a23b5f164cf493bb39c495d
+SHA256: c7cf1dc39a01800a8fea6ba780ea6af62c0bba0f4b133023461fe201736fb514
+SHA512: 5cc1ef4d700eb2a06de226bbea8b2388b69e2a5640fdf1e879a1dfc6dc05ff708269ebb33fb9ceed25d0f89620123649b8f2b46f3d3bd7cd5ae1fbf753e39223
+Description: Aetheris Developer edition
+ Aetheris Home with compilers, debugging tools, version control, and Rust.
+
+Package: aetheris-embedded
+Architecture: all
+Version: 0.3.8
+Priority: optional
+Section: metapackages
+Source: aetheris-editions
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 9
+Depends: gcc-arm-none-eabi, gcc-avr, avr-libc, avrdude, arduino, arduino-core-avr, arduino-builder, thonny, openocd, gdb-multiarch, stlink-tools, dfu-util, esptool, picocom, minicom, sdcc, cmake, ninja-build, kicad, openscad, qelectrotech, pulseview, verilator, iverilog, gtkwave, qemu-system-arm, mbpoll, python3-pyvisa, python3-pyvisa-py, python3-serial, curl, octave, octave-control, octave-signal, octave-instrument-control, scilab, code, pipx
+Suggests: rustup
+Filename: pool/main/a/aetheris-editions/aetheris-embedded_0.3.8_all.deb
+Size: 3476
+MD5sum: fac6b18d41cfa69f369369edcd98ab12
+SHA1: 1c5ab2dece26eafb79ff8324fadab8aad69d3753
+SHA256: 9779346eb123385f3e79118416984c51e79007c8504712f5730c688ddbbd3421
+SHA512: fe736ca1cda857aa9e941735771e1328d682dc956ae8717b9ebd8d44716a5a77401c38662c883db5a1d5bcf2d3a8257b2c89ebaec65b42d0014cb4a04e38058d
+Description: Aetheris embedded systems development tools
+ ARM, AVR, Arduino and Thonny toolchains, ESP flashing, debug probes, PCB and
+ electrical design, HDL and logic analysis, Modbus and VISA instrumentation,
+ numerical/control engineering tools, Microsoft VS Code, PlatformIO Core,
+ QEMU, and pipx.
+ Rustup is suggested as an alternative Rust toolchain manager; it conflicts
+ with Debian's rustc and cargo packages used by the Developer edition.
+ ESP-IDF, the current Arduino IDE 2 release, OpenPLC Editor, and licensed MATLAB require separately managed vendor or
+ per-user installation; see docs/HARDWARE.md.
+
+Package: aetheris-full
+Architecture: all
+Version: 0.3.8
+Priority: optional
+Section: metapackages
+Source: aetheris-editions
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 9
+Depends: aetheris-dev, aetheris-sec
+Filename: pool/main/a/aetheris-editions/aetheris-full_0.3.8_all.deb
+Size: 2904
+MD5sum: baef80629a4ef834a3323ed9c8439337
+SHA1: 2b1245bd1e78a7fa5cdcaccd3bdc960506de4fc4
+SHA256: 384f853cf0884d8b6e729d80a1022dda4016436d33f17a617ecb5e8569be6c72
+SHA512: 5005779d5363a24fb72f6e0af14084617e353dbc388c20cb8ffff6b2044d0f7faa82d9bda8c3da6247d30d38f1e1eb8f109dbf15e79a946f6a4fd6f3008caaa3
+Description: Aetheris Full edition
+ Combines the Aetheris Developer and Security Lab editions.
+
+Package: aetheris-home
+Architecture: all
+Version: 0.3.8
+Priority: optional
+Section: metapackages
+Source: aetheris-editions
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 9
+Depends: aetheris-rust-tools, aetheris-security, aetheris-theme, aetheris-installer, aetheris-welcome, aetheris-tools, task-kde-desktop, sddm, dolphin, konsole, plasma-nm, systemd-resolved, firefox-esr, thunderbird, plasma-browser-integration, libreoffice-writer, libreoffice-calc, libreoffice-impress, libreoffice-kf6, libreoffice-style-breeze, okular, okular-extra-backends, kate, ark, 7zip, unrar-free, unzip, kfind, kcalc, kcharselect, kclock, kweather, merkuro, vlc, haruna, elisa, audacity, kdenlive, obs-studio, gwenview, kolourpaint, gimp, inkscape, krita, kde-spectacle, skanpage, kdegraphics-thumbnailers, ffmpegthumbs, kio-extras, plasma-discover, plasma-discover-backend-flatpak, flatpak, kde-config-flatpak, kdeconnect, qbittorrent, keepassxc, partitionmanager, filelight, timeshift, plasma-systemmonitor, kinfocenter, kwalletmanager, kde-config-sddm, cups, print-manager, system-config-printer, pipewire-audio, fastfetch, htop, btop, git, curl, neovim, qt-style-kvantum, qt-style-kvantum-themes, arc-kde, breeze-gtk-theme, kde-config-gtk-style, arc-theme, numix-gtk-theme, numix-icon-theme-circle, suru-icon-theme, elementary-icon-theme, bibata-cursor-theme, oxygencursors, fonts-inter, fonts-firacode, fonts-cascadia-code, plasma-workspace-wallpapers, clamav, clamtk, firejail, firetools, unattended-upgrades, secure-delete, bleachbit, wireguard-tools, fswebcam, build-essential, git-lfs, gh, cmake, ninja-build, pkg-config, gdb, clang, python3-pip, python3-venv, pipx, nodejs, npm, golang-go, rustc, cargo, meld, sqlitebrowser, shellcheck, jq, sqlite3, ripgrep, fd-find, tmux
+Suggests: tor, torsocks
+Filename: pool/main/a/aetheris-editions/aetheris-home_0.3.8_all.deb
+Size: 3816
+MD5sum: 39ab55b59c18a8264c03b16f74285f33
+SHA1: bd7edb46a0c66f863ccd2f03014239ae421c992a
+SHA256: 5a04ee5f56320304ff30d7e1e69e1901f40757638654218bac4c5784d50df81d
+SHA512: 7394a14184674130cd07a848b1b403e15db5a815d793f621bcafe9215c8a36755116c2d4a0c4b869daae1ad42dcaa1d7c5bb6824e183464c37882bc386e80bf3
+Description: Aetheris Home edition
+ Everyday Aetheris desktop with the project tools, security baseline,
+ installer, welcome application, and KDE Plasma desktop, plus a complete
+ application set: web and mail, office suite, media playback and editing,
+ graphics, Flatpak-enabled software centre, phone integration, backups,
+ disk and system tools.
+
+Package: aetheris-sec
+Architecture: all
+Version: 0.3.8
+Priority: optional
+Section: metapackages
+Source: aetheris-editions
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 9
+Depends: aetheris-home, apparmor-utils, nftables, auditd, lynis, bubblewrap, aide, opensnitch, python3-opensnitch-ui, rkhunter, chkrootkit, apparmor-profiles, apparmor-profiles-extra, debsecan
+Filename: pool/main/a/aetheris-editions/aetheris-sec_0.3.8_all.deb
+Size: 3008
+MD5sum: 292a2819ef079ff7ee32363e1ba518c7
+SHA1: 3208ac49d084374786a628c5b6a6bcbc52bef066
+SHA256: b397033241ab422f2d20f4067970f921137541f0f3d97f957a8efc0216175c04
+SHA512: 25784965c277369b2ae38dea46c5d7bda601cfd7e58b2047c5ce140f565538439fb88c6e3bd518cd811bf10ca89f5df02839a1b8719807b88b6a84d0085dc021
+Description: Aetheris Security Lab edition
+ Aetheris Home with defensive security monitoring and audit tools.
+
+Package: aetheris-installer
+Architecture: all
+Version: 0.1.4
+Priority: optional
+Section: admin
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 169
+Depends: calamares, calamares-settings-debian, polkitd, pkexec
+Filename: pool/main/a/aetheris-installer/aetheris-installer_0.1.4_all.deb
+Size: 125540
+MD5sum: 7f47bec8874345655eb31a8e1961d33a
+SHA1: b189fc462ed9b9be83d241dfac2c07e10076e4f5
+SHA256: a6442204ae2b196be7636b5eb85a966be41397f3f7d3a2f059da094ee7fc56b9
+SHA512: 1a2b411ef681b28b13fec53540ed67b2755aabd3d80a1beb7e738d886827551fcbe633eda63747239507286bf7f5c3349109b8059cc536f24a8dd1a7ed7fb9f1
+Description: Aetheris branded Calamares installer
+ Installs the Aetheris Calamares workflow and launcher for Debian 13 live media.
+
+Package: aetheris-security
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: admin
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 54
+Depends: aetheris-rust-tools, bubblewrap, nftables, systemd, udev, udisks2, util-linux
+Recommends: fswebcam, libnotify-bin, unattended-upgrades
+Filename: pool/main/a/aetheris-security/aetheris-security_0.2.0_all.deb
+Size: 10632
+MD5sum: 519d9e438f1f798ec384a434cb27e307
+SHA1: daadfa6a1b3c85e6279b526106062b8e2bf2da9d
+SHA256: 9689e01c5de6f936e74613bc98277722534c303d8f21c90adca303d65a8d9f6d
+SHA512: 2bc36a9b429e565f8887bc702646c969751c4dbab1deced758e1b2b222e4d91125a2fb510b90751fc766e343edfcec5b0f344f5f42f7ca0a1140cc805b994fc8
+Description: Aetheris security baseline configuration
+ Sysctl defaults, an nftables firewall, and Forensic Live safeguards for
+ reducing kernel information exposure, sandboxing workloads, and limiting unsolicited network access.
+ .
+ Also provides aetheris-antitheft (opt-in, offline: logs and photographs
+ repeated failed sign-ins and shows a lost-device notice) and daily
+ automatic security updates.
+
+Package: aetheris-theme
+Architecture: all
+Version: 0.3.3
+Priority: optional
+Section: x11
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 5278
+Depends: grub2-common, initramfs-tools, plasma-workspace, plymouth, plymouth-themes, sddm, papirus-icon-theme, breeze-icon-theme, fonts-noto-core, fonts-noto-color-emoji, fonts-jetbrains-mono, breeze-cursor-theme, zsh, zsh-autosuggestions, zsh-syntax-highlighting
+Filename: pool/main/a/aetheris-theme/aetheris-theme_0.3.3_all.deb
+Size: 4880480
+MD5sum: 86ea9a6c00868ea055b189f78b5c8262
+SHA1: 034913cd873534aec44d9c78eef9a29639f53dc4
+SHA256: 35677fa9d71ab1eb51bf7afb95297555fe181b521d3ee60c3f1b3eba20539b6d
+SHA512: 1a328e2c129080d7b08885b81a7f7ad592373f25f11eaf4d006a2451e4f6e409c3032ebac74e2769e371ea4c42cd7a71602d199bd1a4da806aec24c0a7207d57
+Description: Aetheris boot, login, desktop and terminal identity
+ Original Aetheris logo, GRUB menu, Plymouth splash, SDDM login theme, colour
+ scheme and wallpaper.
+
+Package: aetheris-backup
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 15
+Depends: python3, rsync
+Filename: pool/main/a/aetheris-tools/aetheris-backup_0.2.0_all.deb
+Size: 4360
+MD5sum: b938389820186d02d068e4bd4f2a558b
+SHA1: b6a633ac04f386319d8f7d1e22ce8fc737c360b4
+SHA256: 682f77c0739ce54a5b869b245377a5d5611620897edcd42e24754dde12d8ed5b
+SHA512: d3d5e88e51bba8481291192101556b74cc9a4d08e6a27fd6fdb89126b3db16e91747e13dd2a708dde0d193adda98ccc47faa8063fdce6f851194017b7bc944ab
+Description: snapshot backups of your files to a USB drive
+ Each snapshot is a complete browsable copy; unchanged files are shared with
+ the previous snapshot so new backups only use space for what changed.
+ Restores never overwrite existing files.
+
+Package: aetheris-battery
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 14
+Depends: python3
+Filename: pool/main/a/aetheris-tools/aetheris-battery_0.2.0_all.deb
+Size: 3732
+MD5sum: d0b7bd16a840b77614d88cb403ca35c8
+SHA1: 5cc70609c93d68be75171bf9780b7e4eb89e4d6f
+SHA256: 438576a73d30863f29833c64d37e142e9b272d06be12d46d857189dc2c9d2a29
+SHA512: eedb9cea77eb76a2b7a19213892c54ff4c9cd58c8e73e9b321323586f95a7750fe44480aac603182ee384ee6280f9371d2dc8c80ec6e26c66a9a4111cc1e3c01
+Description: battery health in plain words
+ Shows battery wear, cycle count, capacity versus new, charge or drain rate
+ and time left, straight from the kernel's power-supply data.
+
+Package: aetheris-control
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 34
+Depends: python3, python3-tk, libkscreen-bin, libkf6config-bin, wireplumber, network-manager, systemd
+Recommends: bluez, power-profiles-daemon, powerdevil, plasma-workspace
+Filename: pool/main/a/aetheris-tools/aetheris-control_0.2.0_all.deb
+Size: 9216
+MD5sum: 0c0dbf6f39d7ead2016ee7af437549ad
+SHA1: 670cd660d44a25fb970947f1ef1d33d873ea2606
+SHA256: 4172b88c8df9961440b84b9d2f1e9ab7b1e40a9d2f8d717f18e6508400640c35
+SHA512: d7ed22f80fb6f86c8d7b9da393ca6fa39de8d4d4d93c3bfeb678361337397a9cc6cb4847cb6235d3fc778eb6b7aaa44e03c4f9957c1700438eabba654e3891d6
+Description: one easy way to control screens, sound, wireless and power
+ Aetheris Control sets up extra screens (extend, mirror, built-in or external
+ only), text size, resolution and rotation, and controls brightness, volume,
+ microphone, Wi-Fi, Bluetooth, airplane mode, power mode, night light and the
+ Aetheris look, from simple commands or a small window.
+
+Package: aetheris-datasaver
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 14
+Depends: python3, network-manager, iproute2, sudo
+Filename: pool/main/a/aetheris-tools/aetheris-datasaver_0.2.0_all.deb
+Size: 3812
+MD5sum: fb097b9c1886c1fdf925a6e2058059f0
+SHA1: 494636fd9319bc69b7b1731b839450ca015445b3
+SHA256: fb40c1105b2423bd47864fd01b3250f2f67ee4efe1b572c56ea141a7736e7b76
+SHA512: 7fb4f03bda4e58cc046e1b39827c7387431ebf5c31e5731af456f465bb6731f8d4f3312dc77692d800abcda301efc239685067fe3ece42ba142fe5b8d63a02ca
+Description: protect your mobile data bundle
+ Marks the current connection as metered, pauses background package
+ downloads, and shows how much data the computer has used.
+
+Package: aetheris-focus
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 17
+Depends: python3, sudo, systemd
+Filename: pool/main/a/aetheris-tools/aetheris-focus_0.2.0_all.deb
+Size: 3868
+MD5sum: ca5f0a7f44818a0e91674148e5fc5a38
+SHA1: dcc1d555dc5119744101e976d4c7053461fa9d01
+SHA256: 9e67dc611e1e1565956c6770999fbd5640af982039faf4bf2b8c6336322c4929
+SHA512: 4a73675d04bb7bd72e1e9d8b6f095409a340dd2f56a61406910b945daeeaf719928316f7a04196319b26a16f6f5b597c51e36387a885c731261b284b98443aa6
+Description: block distracting websites for a while
+ Blocks a list of sites computer-wide for a number of minutes and unblocks
+ them automatically afterwards.
+
+Package: aetheris-hotspot
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 14
+Depends: python3, network-manager
+Recommends: qrencode
+Filename: pool/main/a/aetheris-tools/aetheris-hotspot_0.2.0_all.deb
+Size: 3796
+MD5sum: b908b340eabc7aa65dcc9b4807941e41
+SHA1: a0ab158078c717b491f11b357dbf565915304a5f
+SHA256: 7c329a056aff3c8f7a7e7e6402dec927c37058c1d73ec286c64243c59c3cc5ca
+SHA512: 025d95848a8266b5ea146e4d141446b70a422e442144cc9d1a8ae5ee282c6593857a17276280ec16d94de3792f69f5751cdcd848b5bef8093959874f263b3e8f
+Description: share this computer's internet over Wi-Fi with a QR code
+ Starts a Wi-Fi hotspot with an easy-to-read password and shows a QR code
+ that phones scan to join.
+
+Package: aetheris-netwatch
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 13
+Depends: python3, iproute2
+Filename: pool/main/a/aetheris-tools/aetheris-netwatch_0.2.0_all.deb
+Size: 3768
+MD5sum: 85d5b0ca5220e36c7dc4d8ed38c74943
+SHA1: 36a2cf6d5a92022730fdfe48209798ab190a383a
+SHA256: ca0b1c6b69eeb2c7496405dc9e46c9588f50b2663b89b9f968763ba72328a815
+SHA512: 86eddde22f712a1c2ad9d9d583b2ecfc0a812acff2de73a29783ab8efed5b0c12d81e791487678a7c64a550139e51604a1bd90ac8e624eff81e65f277a3d1923
+Description: see which apps are using the internet
+ Lists the applications with open internet connections and where they
+ connect, once or refreshing live.
+
+Package: aetheris-privacy
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Source: aetheris-tools
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 17
+Depends: python3
+Filename: pool/main/a/aetheris-tools/aetheris-privacy_0.2.0_all.deb
+Size: 4952
+MD5sum: ddc88784aae19dd4ed2a9dcb10d1cdcd
+SHA1: c9729dec9419d17ce8c9350097a9f6f3e085bd2d
+SHA256: 61b1c2e631580098039546ce6bca1c676d744587f16d7ed9fecfd7b920b44cb1
+SHA512: ba6004a0ff05ebd4e11f5e5f874f1204572e17d9b4430164d0da11986f0f884207097035781ba5c1c99bf537479e5d98f57fc3c040dd434bdc90135458a68cf8
+Description: find passwords, tokens and keys left exposed
+ Scans your files for private keys and credential files other users can read,
+ keys without a passphrase, and API tokens written into files, and can make
+ exposed files private. Secrets are masked and nothing leaves the computer.
+
+Package: aetheris-tools
+Architecture: all
+Version: 0.2.0
+Priority: optional
+Section: utils
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 8
+Depends: aetheris-control, aetheris-battery, aetheris-datasaver, aetheris-netwatch, aetheris-privacy, aetheris-backup, aetheris-focus, aetheris-hotspot
+Filename: pool/main/a/aetheris-tools/aetheris-tools_0.2.0_all.deb
+Size: 2012
+MD5sum: 811e4a05246824616627965b9c09a3a3
+SHA1: 86792c28a1f22c03b2846d0e57c3e4c7946adef2
+SHA256: f68a8705e1c23ebce7c3487c665ed5f48adcca690bfcaa982360569a6de73b90
+SHA512: 2ffe94aa11e39a947e54edc2522bf2c5fd848973e6bd5dff9c915e9128db1f7c2cf9a816d737a6ad2f925fcedc50dc940e7d0a391e671ac8eb986d2f7576c119
+Description: Aetheris everyday tools (all of them)
+ Installs every Aetheris tool: Aetheris Control, battery health, data-bundle
+ saver, network watch, privacy check, snapshot backups, focus mode and
+ Wi-Fi hotspot sharing.
+
+Package: aetheris-welcome
+Architecture: all
+Version: 0.3.5
+Priority: optional
+Section: kde
+Maintainer: Seleste Technologies <info@seltec.dev>
+Installed-Size: 90
+Depends: aetheris-rust-tools, konsole, python3, python3-tk, systemsettings, curl, git, gh, libnotify-bin
+Filename: pool/main/a/aetheris-welcome/aetheris-welcome_0.3.5_all.deb
+Size: 20724
+MD5sum: c2d14995fddd5b073b1c50cea925427c
+SHA1: f354ec90e5ccd220a3c03bfea852b6f727ba3ebf
+SHA256: e0c14579100e6022258031fd94a56872f518816e29a58304b5b1a85eaaaeff39
+SHA512: e5d92cb59cf091add66ba8b888905a281eb9d85dc72e2b212507b56fcb97f8355175db812da3b44cb6d331aaafed845aac54e2dd4912d1e475ae2f8d5c8054e8
+Description: Aetheris Center and the aether command
+ Introduces the Aetheris desktop, reports basic system information, and links
+ users to desktop settings and the terminal.
+
